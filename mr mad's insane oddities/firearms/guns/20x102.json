@@ -13,7 +13,7 @@
   "price_postapoc": "745 USD",
   "material": "steel",
   "ammo": "20x102",
-  "range": 135,
+  "range": 145,
   "ranged_damage": {
     "damage_type": "bullet",
     "amount": -5
