@@ -1,7 +1,7 @@
 {
     "id": "u_sniper",
     "type": "GUNMOD",
-    "name": { "str": "underslung barret m82" },
+    "name": { "str": "underslung ulr mini .50 bmg" },
     "description": "this ungodly attachment allows you to mount a sniper rifle under your primary weapon. ",
     "weight": "1500 g",
     "volume": "750 ml",
@@ -16,6 +16,7 @@
       "ammo": "50",
       "skill": "rifle",
       "dispersion": 280,
+      "range": 80  
       "durability": 10,
       "clip_size": 1,
       "modes": [ [ "DEFAULT", "single", 1 ]]
