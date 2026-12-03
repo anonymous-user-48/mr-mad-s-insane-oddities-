@@ -8,6 +8,6 @@
       { "item": "Anzio 20mm", "charges-min": 1, "charges-max": 3 },
       { "item": "20x102mag" },
       { "item": "20x102mag", "prob": 50 },
-      { "group": "on_hand_20mm" }
+      { "group": "on_hand_20mm" },
     ]
   },
