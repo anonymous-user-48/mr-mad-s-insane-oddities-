@@ -1,7 +1,7 @@
 {
     "id": "u_sniper",
     "type": "GUNMOD",
-    "name": { "str": "underslung ulr mini .50 bmg" },
+    "name": { "str": "underbarrel ulr mini .50 bmg" },
     "description": "this ungodly attachment allows you to mount a sniper rifle under your primary weapon. ",
     "weight": "1500 g",
     "volume": "750 ml",
