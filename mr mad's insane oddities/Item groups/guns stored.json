@@ -13,7 +13,7 @@
       { "group": "guns_shotgun_obscure", "prob": 1 },
       { "group": "guns_rifle_common", "prob": 75 },
       { "group": "guns_rifle_rare", "prob": 5 },
-      { "group": "guns_rifle_obscure", "prob": 1 }
-      { "group": "nested_20mm", "prob": 20 }
+      { "group": "guns_rifle_obscure", "prob": 1 },
+      { "group": "nested_20mm", "prob": 20 },
     ]
   },
