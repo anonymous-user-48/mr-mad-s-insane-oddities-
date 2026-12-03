@@ -5,7 +5,7 @@
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      { "item": "Anzio 20mm", "charges-min": 1, "charges-max": 3 },
+      { "item": "Anzio20mm", "charges-min": 1, "charges-max": 3 },
       { "item": "20x102mag" },
       { "item": "20x102mag", "prob": 50 },
       { "group": "on_hand_20mm" },
