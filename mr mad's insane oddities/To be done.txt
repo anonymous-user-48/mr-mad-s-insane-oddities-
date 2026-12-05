@@ -1,1 +1,13 @@
+[GUNS]
+(Add Lewis machine gun chambered in .30-06)
+(add ak-50)
+(Add .50 Beowulf upper for the M4 variants of rifles, respectively add .50 Beowulf ammunition and magazines.)
+
+[PROFESSIONS]
+(Add bionic boxer profession)
+(Add juggernaut profession)
+(Add a profession with the .20mm rifle)
+
+[ECT]
+(Add fuckit energy drink)
 
