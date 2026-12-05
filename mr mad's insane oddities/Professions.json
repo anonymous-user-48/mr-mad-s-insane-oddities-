@@ -1,1 +1,41 @@
-
+,
+  {
+    "type": "profession",
+    "id": "20mm_man",
+    "name": "big bore prepper",
+    "description": "Your bunker was the envy of every prepper forum, right up until the dead started pounding on the door. You held out as long as you could, but when the horde broke through, you made the call: you rigged the charges and blew the whole place, stockpile and all, to take them with it. Now it's rubble. You walked out with the clothes on your back, your 20mm anti-tank rifle, and a handful of rounds you've counted a hundred times. Everyone else would call it a catastrophe. You'd call it a setback. and you'd still say you were prepared, just not for this.",
+    "age": { "min": 20, "max": 35 },
+    "points": 6,
+    "skills": [
+      { "level": 4, "name": "gun" },
+      { "level": 4, "name": "rifle" },
+    ],
+    "items": {
+      "both": {
+        "items": [
+          "pants_army",
+          "undershirt",
+          "jacket_army",
+          "gloves_liner",
+          "gloves_tactical",
+          "socks",
+          "boots_combat",
+          "wristwatch",
+          "canteen",
+          "molle_pack"
+        ],
+        "entries": [
+          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "knife_combat", "container-item": "sheath" },
+          { "item": "20x102mag", },
+          {
+            "item": "Anzio20mm",
+            "ammo-item": "20x102_tpc",
+            "charges": 27,
+          },
+        ]
+      },
+      "male": [ "boxer_shorts" ],
+      "female": [ "boy_shorts", "sports_bra" ]
+    }
+  },
