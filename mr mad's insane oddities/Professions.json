@@ -29,7 +29,7 @@
           { "item": "20x102mag" },
           {
             "item": "Anzio20mm",
-            "ammo-item": "20x102_tpc",
+            "ammo-item": "20x102",
             "charges": 27,
           },
         ]
