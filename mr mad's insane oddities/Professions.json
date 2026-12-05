@@ -27,10 +27,11 @@
           { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
           { "item": "knife_combat", "container-item": "sheath" },
           { "item": "20x102mag" },
+          { "item": "20x102", "charges": 27, },  
           {
             "item": "Anzio20mm",
             "ammo-item": "20x102",
-            "charges": 27,
+            "charges": 3,
           },
         ]
       },
