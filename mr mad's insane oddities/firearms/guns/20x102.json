@@ -33,6 +33,7 @@
     [ "20x102", [ "20x102mag" ] ]
   ],
   "flags": [
-    "NEVER_JAMS"
+    "NEVER_JAMS",
+    "MOUNTED_GUN"
   ]
 }
