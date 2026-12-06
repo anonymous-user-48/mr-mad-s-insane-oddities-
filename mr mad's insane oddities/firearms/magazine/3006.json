@@ -1,3 +1,4 @@
+[
 {
     "id": "lewis47",
     "looks_like": "stanag30",
@@ -5,7 +6,7 @@
     "name": { "str": "47 round pan magazine" },
     "description": "A bulky 47 round pan magazine for use with the lewis machinegun.",
     "weight": "793 g",
-    "volume": "780",
+    "volume": "780 ml",
     "price": "200 USD",
     "price_postapoc": "30 USD",
     "to_hit": -2,
@@ -41,3 +42,4 @@
     "reload_time": 200,
     "flags": [ "MAG_BULKY" ]
   },
+]
