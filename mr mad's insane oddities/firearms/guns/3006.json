@@ -5,7 +5,8 @@
   "name": {
     "str": "M1917 Lewis"
   },
-  "description": "A popular carbine, long used by the US military.  Though accurate, small, and lightweight, it is infamous for its unreliability when not properly maintained.",
+  "description": "},
+  "description": "A bulky, gas-operated light machine gun from the Great War, chambered in .30-06.  A finned aluminum radiator inside a tubular shroud draws air over the barrel, letting it sustain fire without overheating.   Heavy to carry, but a reliable source of suppressive fire.",
   "weight": "12700 g",
   "volume": "2610 ml",
   "barrel_volume": "460 ml",
