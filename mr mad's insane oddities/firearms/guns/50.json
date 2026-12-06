@@ -3,7 +3,7 @@
   "copy-from": "rifle_base",
   "type": "GUN",
   "name": {
-    "str_sp": "herrera ak-50"
+    "str_sp": "ak-50"
   },
   "description": "It is an experimental project built to emulate the function of a Barrett M82-style anti-materiel rifle in a Kalashnikov platform, the first of its kind.",
   "weight": "12500 g",
