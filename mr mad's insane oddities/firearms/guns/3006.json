@@ -1,0 +1,35 @@
+{
+  "id": "lewis",
+  "copy-from": "rifle_auto",
+  "type": "GUN",
+  "name": {
+    "str": "M1917 Lewis"
+  },
+  "description": "A popular carbine, long used by the US military.  Though accurate, small, and lightweight, it is infamous for its unreliability when not properly maintained.",
+  "weight": "12700 g",
+  "volume": "2610 ml",
+  "barrel_volume": "460 ml",
+  "price": "35000 USD",
+  "price_postapoc": "347 USD",
+  "ascii_picture": "m4a1",
+  "material": [
+    "steel"
+  ],
+  "color": "dark_gray",
+  "ammo": "3006",
+  "ranged_damage": {
+    "damage_type": "bullet",
+    "amount": -2
+  },
+  "dispersion": 180,
+  "durability": 8,
+  "min_cycle_recoil": 1350,
+  "modes": [
+    [ "DEFAULT", "semi", 1 ],
+    [ "AUTO", "auto", 4 ]
+  ],
+  "magazine_well": "150 ml",
+  "magazines": [
+    [ "3006", [ "lewis47", "lewis97" ] ]
+  ]
+}
