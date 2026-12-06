@@ -30,7 +30,7 @@
   ],
   "magazine_well": "250 ml",
   "magazines": [
-    [ "50", [ "m107a1mag", "drum_mag50" ] ]
+    [ "50", [ "drum_mag50", "m107a1mag" ] ]
   ],
   "flags": [
     "NEVER_JAMS"
