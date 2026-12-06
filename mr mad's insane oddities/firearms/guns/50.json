@@ -1,0 +1,38 @@
+{
+  "id": "ak-50",
+  "copy-from": "rifle_base",
+  "type": "GUN",
+  "name": {
+    "str_sp": "herrera ak-50"
+  },
+  "description": "It is an experimental project built to emulate the function of a Barrett M82-style anti-materiel rifle in a Kalashnikov platform, the first of its kind.",
+  "weight": "12500 g",
+  "volume": "3500 ml",
+  "price": "6999 USD",
+  "price_postapoc": "350 USD",
+  "material": "steel",
+  "ammo": "50",
+  "range": 70,
+  "ranged_damage": {
+    "damage_type": "bullet",
+    "amount": -5
+  },
+  "dispersion": 120,
+  "barrel_volume": "1250 ml",
+  "modes": [
+    [ "DEFAULT", "semi", 1 ],
+    [ "AUTO", "auto", 3 ]
+  ],
+  "default_mods": [
+    "breacher_grip",
+    "red_dot_sight",
+    "muzzle_brake"
+  ],
+  "magazine_well": "250 ml",
+  "magazines": [
+    [ "50", [ "m107a1mag", "drum_mag50" ] ]
+  ],
+  "flags": [
+    "NEVER_JAMS"
+  ]
+}
