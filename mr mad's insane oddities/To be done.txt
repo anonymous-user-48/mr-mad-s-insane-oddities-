@@ -1,4 +1,8 @@
 [GUNS]
+( add pancor jackhammer )
+( add triple action thunder )
+( add lemat revolver)
+( add OICW XM29 program )
 (add chem launcher)
 (Add .50 Beowulf upper for the M4 variants of rifles, respectively add .50 Beowulf ammunition and magazines.)
 ( add 39 round magazine for the 1911)
