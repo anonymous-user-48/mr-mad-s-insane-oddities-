@@ -1,0 +1,26 @@
+[
+  {
+    "id": "50beowulf_fmj",
+    "type": "AMMO",
+    "name": { "str": ".50 Beowulf FMJ" },
+    "description": "A .50 Beowulf round with a 335gr full metal jacket bullet.  A heavy, short-range cartridge designed to hit hard from an AR-15 platform rifle.",
+    "weight": "40 g",
+    "volume": "250 ml",
+    "price": "200 cent",
+    "price_postapoc": "15 USD",
+    "material": [ "brass", "powder" ],
+    "symbol": "=",
+    "color": "yellow",
+    "count": 20,
+    "stack_size": 20,
+    "ammo_type": "50beowulf",
+    "casing": "50beowulf_casing",
+    "range": 40,
+    "damage": { "damage_type": "bullet", "amount": 62, "armor_penetration": 22 },
+    "dispersion": 45,
+    "recoil": 4000,
+    "loudness": 166,
+    "speed": 580,
+    "effects": [ "COOKOFF" ]
+  }
+]
