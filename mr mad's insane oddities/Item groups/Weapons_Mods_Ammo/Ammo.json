@@ -1,0 +1,12 @@
+[
+  {
+    "type": "item_group",
+    "id": "ammo_rare",
+    "//": "Adds to the base group, which the gun store draws from.",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "50beowulf_fmj", "prob": 15, "charges": [ 20, 60 ] },
+      { "item": "20x102", "prob": 5, "charges": [ 7, 21 ] }
+    ]
+  }
+]
