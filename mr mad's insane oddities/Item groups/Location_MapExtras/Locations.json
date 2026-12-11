@@ -1,0 +1,10 @@
+[
+  {
+    "type": "item_group",
+    "id": "museum_guns",
+    "//": "Museum displays.",
+    "items": [
+      { "group": "nested_lewis", "prob": 30 }
+    ]
+  }
+]
