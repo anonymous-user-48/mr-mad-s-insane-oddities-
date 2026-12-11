@@ -19,5 +19,5 @@
     "//": "Hunting gun safes.",
     "subtype": "collection",
     "items": [ { "item": { "group": "nested_20mm", "prob": 5 } ]
-  }
+  },
 ]
