@@ -1,0 +1,26 @@
+[
+  {
+    "type": "recipe",
+    "result": "50beowulf_mag10",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "skill_used": "fabrication",
+    "difficulty": 3,
+    "time": "3 m",
+    "autolearn": true,
+    "tools": [ [ [ "pliers", -1 ] ] ],
+    "components": [ [ [ "stanag30", 1 ] ] ]
+  },
+  {
+    "type": "recipe",
+    "result": "50beowulf_mag20",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "skill_used": "fabrication",
+    "difficulty": 3,
+    "time": "3 m",
+    "autolearn": true,
+    "tools": [ [ [ "pliers", -1 ] ] ],
+    "components": [ [ [ "stanag50", 1 ] ] ]
+  }
+]
