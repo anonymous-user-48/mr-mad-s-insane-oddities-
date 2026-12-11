@@ -10,5 +10,11 @@
     "type": "ammunition_type",
     "name": ".50 Beowulf",
     "default": "50beowulf_fmj"
+  },
+  {
+    "id": "zip9mm",
+    "type": "ammunition_type",
+    "name": "9x19mm zip gun",
+    "default": "zip9mm"
   }
 ]
