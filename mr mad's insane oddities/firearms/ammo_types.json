@@ -5,4 +5,10 @@
     "name": "20x102mm",
     "default": "20x102"
   },
+  {
+    "id": "50beowulf",
+    "type": "ammunition_type",
+    "name": ".50 Beowulf",
+    "default": "50beowulf_fmj"
+  }
 ]
