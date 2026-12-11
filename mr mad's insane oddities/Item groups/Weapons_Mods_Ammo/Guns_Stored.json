@@ -5,5 +5,19 @@
     "//": "Adds to the base game's gun safe group.",
     "subtype": "distribution",
     "items": [ { "group": "nested_20mm", "prob": 20 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_safe_pistols",
+    "//": "Pistols in gun safes and small fire safes.",
+    "subtype": "distribution",
+    "items": [ { "item": "zip_gun_sealed", "prob": 5 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_hunting_safe",
+    "//": "Hunting gun safes.",
+    "subtype": "collection",
+    "items": [ { "item": { "group": "nested_20mm", "prob": 5 } ]
   }
 ]
