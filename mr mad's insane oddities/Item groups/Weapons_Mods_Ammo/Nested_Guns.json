@@ -19,8 +19,7 @@
     "entries": [
       { "item": "retool_ar15_50beowulf" },
       { "item": "50beowulf_mag10" },
-      { "item": "50beowulf_mag20", "prob": 50 },
-      { "item": "50beowulf_fmj", "charges": [ 10, 20 ] }
+      { "item": "50beowulf_mag20", "prob": 50 }
     ]
   },
   {
