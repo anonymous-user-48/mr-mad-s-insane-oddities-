@@ -1,38 +1,50 @@
-{
-  "id": "ak-50",
-  "copy-from": "rifle_base",
-  "type": "GUN",
-  "name": {
-    "str_sp": "ak-50"
+[
+  {
+    "id": "ak-50",
+    "copy-from": "rifle_base",
+    "type": "GUN",
+    "name": { "str_sp": "ak-50" },
+    "description": "It is an experimental project built to emulate the function of a Barrett M82-style anti-materiel rifle in a Kalashnikov platform, the first of its kind.",
+    "weight": "12500 g",
+    "volume": "3500 ml",
+    "price": "6999 USD",
+    "price_postapoc": "350 USD",
+    "material": "steel",
+    "ammo": "50",
+    "range": 70,
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
+    "dispersion": 120,
+    "barrel_volume": "1250 ml",
+    "modes": [ [ "DEFAULT", "semi", 1 ], [ "AUTO", "auto", 3 ] ],
+    "default_mods": [ "breacher_grip", "red_dot_sight", "muzzle_brake" ],
+    "magazine_well": "250 ml",
+    "magazines": [ [ "50", [ "drum_mag50", "m107a1mag" ] ] ],
+    "flags": [ "NEVER_JAMS" ]
   },
-  "description": "It is an experimental project built to emulate the function of a Barrett M82-style anti-materiel rifle in a Kalashnikov platform, the first of its kind.",
-  "weight": "12500 g",
-  "volume": "3500 ml",
-  "price": "6999 USD",
-  "price_postapoc": "350 USD",
-  "material": "steel",
-  "ammo": "50",
-  "range": 70,
-  "ranged_damage": {
-    "damage_type": "bullet",
-    "amount": -5
-  },
-  "dispersion": 120,
-  "barrel_volume": "1250 ml",
-  "modes": [
-    [ "DEFAULT", "semi", 1 ],
-    [ "AUTO", "auto", 3 ]
-  ],
-  "default_mods": [
-    "breacher_grip",
-    "red_dot_sight",
-    "muzzle_brake"
-  ],
-  "magazine_well": "250 ml",
-  "magazines": [
-    [ "50", [ "drum_mag50", "m107a1mag" ] ]
-  ],
-  "flags": [
-    "NEVER_JAMS"
-  ]
-}
+  {
+    "id": "triple_action_thunder",
+    "copy-from": "pistol_base",
+    "type": "GUN",
+    "weapon_category": [ "PISTOLS", "MANUAL_ACTION" ],
+    "name": { "str": "Triple Action Thunder" },
+    "description": "A massive single-shot pistol chambered in .50 BMG, with a swing-down breech and a large muzzle brake.  Its short barrel sacrifices much of the cartridge's power, but it is still a cannon you can hold in your hands, if only barely.",
+    "weight": "5443 g",
+    "volume": "1500 ml",
+    "price": "2000 USD",
+    "price_postapoc": "90 USD",
+    "to_hit": -2,
+    "bashing": 12,
+    "material": "steel",
+    "ammo": "50",
+    "ranged_damage": { "damage_type": "bullet", "amount": -20 },
+    "dispersion": 300,
+    "handling": 25,
+    "reload": 400,
+    "barrel_volume": "500 ml",
+    "modes": [ [ "DEFAULT", "manual", 1 ] ],
+    "built_in_mods": [ "muzzle_brake_mod" ],
+    "clip_size": 1,
+    ],
+    "flags": [ "NEVER_JAMS", "RELOAD_ONE", "RELOAD_EJECT" ]
+  }
+]
