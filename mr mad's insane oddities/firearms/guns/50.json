@@ -36,7 +36,7 @@
     "bashing": 12,
     "material": "steel",
     "ammo": "50",
-    "ranged_damage": { "damage_type": "bullet", "amount": -20 },
+    "ranged_damage": { "damage_type": "bullet", "amount": -17 },
     "dispersion": 300,
     "handling": 25,
     "reload": 400,
