@@ -5,11 +5,4 @@
     "name": "20x102mm",
     "default": "20x102"
   },
-
- { 
-   "id": "50beowolf",
-   "type": "ammunition_type",
-   "name": "50 beowolf",
-   "default": "50beowolf"
- },
 ]
