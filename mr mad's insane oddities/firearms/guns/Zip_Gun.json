@@ -1,0 +1,47 @@
+[
+  {
+    "id": "zip_gun_sealed",
+    "type": "TOOL",
+    "category": "guns",
+    "name": { "str": "sealed zip gun" },
+    "description": "A 3D-printed, single-use machine pistol with a sealed 15-round magazine.  Activate it to ready it for firing.",
+    "weight": "500 g",
+    "volume": "500 ml",
+    "price": "100 USD",
+    "price_postapoc": "10 USD",
+    "bashing": 3,
+    "material": [ "plastic", "steel" ],
+    "symbol": "(",
+    "color": "dark_gray",
+    "use_action": {
+      "type": "transform",
+      "target": "zip_gun",
+      "target_charges": 15,
+      "target_ammo": "zip9mm",
+      "msg": "You ready the zip gun.",
+      "menu_text": "Ready"
+    }
+  },
+  {
+    "id": "zip_gun",
+    "copy-from": "pistol_base",
+    "type": "GUN",
+    "name": { "str": "zip gun" },
+    "description": "A crude 3D-printed machine pistol with some metal parts.  It fires its entire sealed magazine in one burst and cannot be reloaded.",
+    "weight": "500 g",
+    "volume": "500 ml",
+    "price": "100 USD",
+    "price_postapoc": "10 USD",
+    "to_hit": -2,
+    "bashing": 3,
+    "material": [ "plastic", "steel" ],
+    "color": "dark_gray",
+    "ammo": "zip9mm",
+    "dispersion": 600,
+    "durability": 4,
+    "clip_size": 15,
+    "modes": [ [ "DEFAULT", "auto", 15 ] ],
+    "valid_mod_locations": [  ],
+    "flags": [ "NO_UNLOAD", "NO_RELOAD" ]
+  }
+]
