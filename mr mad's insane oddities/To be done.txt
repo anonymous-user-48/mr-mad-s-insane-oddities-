@@ -1,6 +1,5 @@
 [GUNS]
 ( add pancor jackhammer )
-( add triple action thunder )
 ( add lemat revolver)
 ( add OICW XM29 program )
 (add chem launcher)
@@ -16,6 +15,9 @@
 
 [ECT]
 (Add fuckit energy drink)
+
+[spawning]
 ( add the lewis machine gun to spawns) 
 (add ak-50 to spawns)
+(add triple action thunder to spawns)
 
