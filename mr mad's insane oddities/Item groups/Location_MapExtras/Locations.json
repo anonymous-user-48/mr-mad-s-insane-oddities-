@@ -6,5 +6,12 @@
     "items": [
       { "group": "nested_lewis", "prob": 30 }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "cop_evidence",
+    "//": "Police evidence lockers.",
+    "subtype": "distribution",
+    "entries": [ { "item": "zip_gun_sealed", "prob": 8 } ]
   }
 ]
