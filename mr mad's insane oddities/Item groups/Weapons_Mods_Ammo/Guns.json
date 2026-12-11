@@ -29,7 +29,8 @@
     "//": "Gun store rifle displays.",
     "items": [
       { "group": "nested_20mm", "prob": 3 },
-      { "group": "nested_50beowulf_store", "prob": 10 }
+      { "group": "nested_50beowulf_store", "prob": 10 },
+      { "item": "ak-50", "prob": 5, "charges-min": 0, "charges-max": 0 }
     ]
   },
   {
@@ -38,6 +39,14 @@
     "//": "Used by the shooting range, and also by other civilian locations.",
     "items": [
       { "group": "nested_20mm", "prob": 2 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_milspec",
+    "//": "Used by lab armories, and also by military locations.",
+    "items": [
+      { "item": "ak-50", "prob": 3, "charges-min": 0, "charges-max": 0 }
     ]
   }
 ]
