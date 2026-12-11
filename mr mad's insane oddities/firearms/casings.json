@@ -7,5 +7,15 @@
     "description": "An empty casing from a 20x102mm round.",
     "weight": "122 g",
     "volume": "38 ml"
+  },
+  {
+    "id": "50beowulf_casing",
+    "copy-from": "casing",
+    "looks_like": "223_casing",
+    "type": "GENERIC",
+    "name": { "str": ".50 Beowulf casing" },
+    "description": "An empty casing from a .50 Beowulf round.",
+    "weight": "12 g",
+    "volume": "7 ml"
   }
 ]
