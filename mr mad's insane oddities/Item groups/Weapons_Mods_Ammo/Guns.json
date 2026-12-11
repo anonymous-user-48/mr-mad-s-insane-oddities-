@@ -1,1 +1,43 @@
-
+[
+  {
+    "type": "item_group",
+    "id": "guns_pistol_common",
+    "//": "Civilian pistol spawns.",
+    "items": [
+      { "item": "zip_gun_sealed", "prob": 10 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "carried_guns_pistol_common",
+    "//": "Pistols carried by civilians.",
+    "items": [
+      { "item": "zip_gun_sealed", "prob": 10 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_pistol_common_display",
+    "//": "Gun store pistols.",
+    "items": [
+      { "item": "triple_action_thunder", "prob": 5, "charges-min": 0, "charges-max": 0 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_rifle_common_display",
+    "//": "Gun store rifle displays.",
+    "items": [
+      { "group": "nested_20mm", "prob": 3 },
+      { "group": "nested_50beowulf_store", "prob": 10 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "guns_rifle_common",
+    "//": "Used by the shooting range, and also by other civilian locations.",
+    "items": [
+      { "group": "nested_20mm", "prob": 2 }
+    ]
+  }
+]
