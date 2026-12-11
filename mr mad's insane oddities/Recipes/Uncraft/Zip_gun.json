@@ -1,0 +1,14 @@
+[
+  {
+    "type": "uncraft",
+    "result": "zip_gun_sealed",
+    "time": "1 m",
+    "components": [ [ [ "plastic_chunk", 6 ] ] ]
+  },
+  {
+    "type": "uncraft",
+    "result": "zip_gun",
+    "time": "1 m",
+    "components": [ [ [ "plastic_chunk", 6 ] ] ]
+  }
+]
