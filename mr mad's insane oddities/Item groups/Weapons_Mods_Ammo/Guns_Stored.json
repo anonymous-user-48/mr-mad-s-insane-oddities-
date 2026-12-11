@@ -18,6 +18,6 @@
     "id": "guns_hunting_safe",
     "//": "Hunting gun safes.",
     "subtype": "collection",
-    "items": [ { "item": { "group": "nested_20mm", "prob": 5 } ]
-  },
+    "items": [ { "item": { "group": "nested_20mm", "prob": 5 }} ]
+  }
 ]
