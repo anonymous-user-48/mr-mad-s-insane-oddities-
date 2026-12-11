@@ -1,0 +1,23 @@
+[
+  {
+    "id": "retool_ar15_50beowulf",
+    "type": "GUNMOD",
+    "name": { "str": ".50 Beowulf AR-15 conversion kit" },
+    "description": "A complete AR-15 upper assembly with a .50 Beowulf barrel and bolt.",
+    "weight": "1000 g",
+    "volume": "500 ml",
+    "integral_volume": "0 ml",
+    "integral_weight": "0 g",
+    "price": "600 USD",
+    "price_postapoc": "12 USD",
+    "material": "steel",
+    "symbol": ":",
+    "color": "green",
+    "location": "bore",
+    "mod_targets": [ "ar15", "m4a1", "m16a4", "h&k416a5", "m27iar" ],
+    "install_time": "1 m",
+    "ammo_modifier": [ "50beowulf" ],
+    "magazine_adaptor": [ [ "50beowulf", [ "50beowulf_mag10", "50beowulf_mag20" ] ] ],
+    "flags": [ "IRREMOVABLE" ]
+  }
+]
