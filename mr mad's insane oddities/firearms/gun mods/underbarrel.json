@@ -16,7 +16,7 @@
       "ammo": "50",
       "skill": "rifle",
       "dispersion": 280,
-      "range": 80  
+      "range": 80,  
       "durability": 10,
       "clip_size": 1,
       "modes": [ [ "DEFAULT", "single", 1 ]]
