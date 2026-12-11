@@ -1,0 +1,10 @@
+[
+  {
+    "id": "zip9mm",
+    "copy-from": "9mm",
+    "type": "AMMO",
+    "name": { "str": "9x19mm zip gun round" },
+    "description": "A caseless 9x19mm round sealed inside a 3D-printed zip gun. ",
+    "ammo_type": "zip9mm"
+  }
+]
