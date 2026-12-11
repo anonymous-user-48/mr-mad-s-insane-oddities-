@@ -1,0 +1,9 @@
+[
+  {
+    "type": "item_group",
+    "id": "mansion_gunsafe",
+    "//": "Mansion gun safes.",
+    "subtype": "collection",
+    "items": [ { "item": "zip_gun_sealed", "prob": 10 }, { "group": "nested_20mm", "prob": 5 } ]
+  }
+]
