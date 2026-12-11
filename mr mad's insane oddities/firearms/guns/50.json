@@ -44,7 +44,6 @@
     "modes": [ [ "DEFAULT", "manual", 1 ] ],
     "built_in_mods": [ "muzzle_brake_mod" ],
     "clip_size": 1,
-    ],
     "flags": [ "NEVER_JAMS", "RELOAD_ONE", "RELOAD_EJECT" ]
   }
 ]
