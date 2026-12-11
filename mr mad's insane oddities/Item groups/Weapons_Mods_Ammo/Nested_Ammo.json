@@ -1,0 +1,9 @@
+[
+  {
+    "id": "on_hand_20mm",
+    "type": "item_group",
+    "//": "a collection of ammo that would be found with a loaded gun.",
+    "subtype": "distribution",
+    "entries": [ { "item": "20x102", "prob": 100, "charges": [ 25, 37 ] } ]
+  }
+]
