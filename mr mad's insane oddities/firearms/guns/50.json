@@ -28,7 +28,7 @@
     "weapon_category": [ "PISTOLS", "MANUAL_ACTION" ],
     "name": { "str": "Triple Action Thunder" },
     "description": "A massive single-shot pistol chambered in .50 BMG, with a swing-down breech and a large muzzle brake.  Its short barrel sacrifices much of the cartridge's power, but it is still a cannon you can hold in your hands, if only barely.",
-    "weight": "5443 g",
+    "weight": "4762 g",
     "volume": "1500 ml",
     "price": "2000 USD",
     "price_postapoc": "90 USD",
