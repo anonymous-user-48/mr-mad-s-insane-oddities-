@@ -1,0 +1,39 @@
+[
+  {
+    "id": "50beowulf_mag10",
+    "looks_like": "stanag30",
+    "type": "MAGAZINE",
+    "name": { "str": ".50 Beowulf 10-round magazine" },
+    "description": "A STANAG magazine with reworked feed lips and follower, holding 10 rounds of .50 Beowulf.",
+    "weight": "245 g",
+    "volume": "500 ml",
+    "price": "50 USD",
+    "price_postapoc": "1 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": [ "50beowulf" ],
+    "capacity": 10,
+    "reliability": 8,
+    "flags": [ "MAG_COMPACT" ]
+  },
+  {
+    "id": "50beowulf_mag20",
+    "looks_like": "stanag30",
+    "type": "MAGAZINE",
+    "name": { "str": ".50 Beowulf 20-round magazine" },
+    "description": "A STANAG magazine with reworked feed lips and follower, holding 20 rounds of .50 Beowulf.",
+    "weight": "680 g",
+    "volume": "1 L",
+    "price": "90 USD",
+    "price_postapoc": "5 USD",
+    "material": "aluminum",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": [ "50beowulf" ],
+    "capacity": 20,
+    "reliability": 7,
+    "reload_time": 200,
+    "flags": [ "MAG_BULKY" ]
+  }
+]
