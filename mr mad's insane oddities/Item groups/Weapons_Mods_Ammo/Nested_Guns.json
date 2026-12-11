@@ -1,0 +1,37 @@
+[
+  {
+    "id": "nested_20mm",
+    "type": "item_group",
+    "//": "this is a distribution for the gun, reasonable number of backup clips, and some ammo to repack",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      { "item": "Anzio20mm", "charges-min": 1, "charges-max": 3 },
+      { "item": "20x102mag" },
+      { "item": "20x102mag", "prob": 50 },
+      { "group": "on_hand_20mm" }
+    ]
+  },
+  {
+    "id": "nested_50beowulf_store",
+    "type": "item_group",
+    "subtype": "collection",
+    "entries": [
+      { "item": "retool_ar15_50beowulf" },
+      { "item": "50beowulf_mag10" },
+      { "item": "50beowulf_mag20", "prob": 50 },
+      { "item": "50beowulf_fmj", "charges": [ 10, 20 ] }
+    ]
+  },
+  {
+    "id": "nested_lewis",
+    "type": "item_group",
+    "subtype": "collection",
+    "entries": [
+      { "item": "lewis" },
+      { "item": "lewis47" },
+      { "item": "lewis47", "prob": 50 },
+      { "item": "lewis97", "prob": 30 }
+    ]
+  }
+]
