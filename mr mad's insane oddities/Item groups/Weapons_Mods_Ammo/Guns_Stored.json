@@ -1,0 +1,9 @@
+[
+  {
+    "type": "item_group",
+    "id": "guns_safe_guns",
+    "//": "Adds to the base game's gun safe group.",
+    "subtype": "distribution",
+    "items": [ { "group": "nested_20mm", "prob": 20 } ]
+  }
+]
