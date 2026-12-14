@@ -17,5 +17,15 @@
     "description": "An empty casing from a .50 Beowulf round.",
     "weight": "12 g",
     "volume": "7 ml"
-  }
+  },
+  {
+    "id": "kolibri27_casing",
+    "copy-from": "casing",
+    "looks_like": "22_casing",
+    "type": "GENERIC",
+    "name": { "str": "2.7mm Kolibri casing" },
+    "description": "An empty casing from a 2.7mm Kolibri round, the smallest commercially produced centerfire cartridge.",
+    "weight": "1 g",
+    "volume": "1 ml"
+ }
 ]
