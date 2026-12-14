@@ -16,5 +16,11 @@
     "type": "ammunition_type",
     "name": "9x19mm zip gun",
     "default": "zip9mm"
+  },
+  {
+    "id": "kolibri27",
+    "type": "ammunition_type",
+    "name": "2.7mm Kolibri",
+    "default": "kolibri27"
   }
 ]
