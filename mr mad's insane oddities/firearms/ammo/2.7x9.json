@@ -15,7 +15,7 @@
     "stack_size": 50,
     "ammo_type": "kolibri27",
     "casing": "kolibri27_casing",
-    "range": 3,
+    "range": 8,
     "damage": { "damage_type": "bullet", "amount": 4, "armor_penetration": 0 },
     "dispersion": 150,
     "recoil": 0,
