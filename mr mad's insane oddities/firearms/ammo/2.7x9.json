@@ -2,7 +2,7 @@
   {
     "id": "kolibri27",
     "type": "AMMO",
-    "name": { "str": "2.7mm Kolibri" },
+    "name": { "str": "2.7x9mm Kolibri" },
     "description": "The smallest commercially produced centerfire cartridge, with a 3gr unjacketed lead bullet.  It has barely more power than an airgun pellet, and almost no recoil.",
     "weight": "1 g",
     "volume": "50 ml",
