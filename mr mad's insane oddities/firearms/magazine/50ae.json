@@ -1,10 +1,10 @@
 [
   {
-    "id": "Jericho_551_mag7",
+    "id": "WMaker_551_mag7",
     "looks_like": "deaglemag",
     "type": "MAGAZINE",
-    "name": { "str": "Desert Eagle .50 AE 7-round magazine" },
-    "description": "A standard 7-round steel box magazine for the Desert Eagle chambered in .50 AE.",
+    "name": { "str": " .551 Widowmaker 7-round magazine " },
+    "description": "A standard 7-round steel box magazine for the Widowmaker chambered in .551 Jericho.",
     "weight": "100 g",
     "volume": "250 ml",
     "price": "6750 cent",
@@ -18,11 +18,11 @@
     "flags": [ "MAG_COMPACT" ]
   },
   {
-    "id": "deagle_50ae_mag10",
+    "id": "Wmaker_551_mag10",
     "looks_like": "deaglemag",
     "type": "MAGAZINE",
-    "name": { "str": "Desert Eagle .50 AE 10-round magazine" },
-    "description": "An extended 10-round steel box magazine for the Desert Eagle chambered in .50 AE.",
+    "name": { "str": " .551 Widowmaker 10-round magazine" },
+    "description": "An extended 10-round steel box magazine for the Widowmaker chambered in .551 Jericho.",
     "weight": "140 g",
     "volume": "300 ml",
     "price": "90 USD",
@@ -36,11 +36,11 @@
     "flags": [ "MAG_COMPACT" ]
   },
   {
-    "id": "deagle_50ae_mag25",
+    "id": "Wmaker_551_mag25",
     "looks_like": "deaglemag",
     "type": "MAGAZINE",
-    "name": { "str": "Desert Eagle .50 AE 25-round magazine" },
-    "description": "A long 25-round box magazine for the Desert Eagle chambered in .50 AE.  It only fits a Desert Eagle with the carbine conversion kit installed.",
+    "name": { "str": ".551 Widowmaker 25-round drum magazine" },
+    "description": "A 25 round drum magazine forthe Widowmaker.",
     "weight": "420 g",
     "volume": "500 ml",
     "price": "200 USD",
