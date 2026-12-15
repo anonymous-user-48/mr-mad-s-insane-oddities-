@@ -1,6 +1,6 @@
 [
   {
-    "id": "Jericho_551",
+    "id": "WMaker",
     "copy-from": "pistol_base",
     "type": "GUN",
     "name": { "str_sp": "The Widowmaker" },
@@ -32,6 +32,6 @@
       [ "underbarrel", 1 ]
     ],
     "magazine_well": "500 ml",
-    "magazines": [ [ "551", [ "Wmaker_551_mag7", "Wmaker_551_mag10", "Wmaker_551_mag25" ] ] ]
+    "magazines": [ [ "551", [ "WMaker_551_mag7", "WMaker_551_mag10", "WMaker_551_mag25" ] ] ]
   }
 ]
