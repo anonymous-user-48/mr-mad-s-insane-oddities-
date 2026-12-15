@@ -22,5 +22,11 @@
     "type": "ammunition_type",
     "name": "2.7mm Kolibri",
     "default": "kolibri27"
+  },
+  {
+    "id": "50ae",
+    "type": "ammunition_type",
+    "name": ".50 AE",
+    "default": "50ae"
   }
 ]
