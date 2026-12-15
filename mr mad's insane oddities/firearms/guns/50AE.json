@@ -1,0 +1,37 @@
+[
+  {
+    "id": "deagle_50ae",
+    "copy-from": "pistol_base",
+    "type": "GUN",
+    "name": { "str_sp": "Desert Eagle .50 AE" },
+    "description": "The Desert Eagle chambered in the massive .50 Action Express.  It is a huge, heavy pistol better known for its menacing appearance than its practicality, but its weight helps tame the recoil.",
+    "weight": "2000 g",
+    "volume": "750 ml",
+    "price": "1500 USD",
+    "price_postapoc": "3500 cent",
+    "to_hit": -2,
+    "bashing": 12,
+    "material": [ "steel", "plastic" ],
+    "color": "light_gray",
+    "ammo": "50ae",
+    "ranged_damage": { "damage_type": "bullet", "amount": -1 },
+    "durability": 7,
+    "min_cycle_recoil": 1900,
+    "valid_mod_locations": [
+      [ "accessories", 2 ],
+      [ "barrel", 1 ],
+      [ "bore", 1 ],
+      [ "brass catcher", 1 ],
+      [ "grip", 1 ],
+      [ "mechanism", 4 ],
+      [ "muzzle", 1 ],
+      [ "rail", 1 ],
+      [ "sights", 1 ],
+      [ "sling", 1 ],
+      [ "stock", 1 ],
+      [ "underbarrel", 1 ]
+    ],
+    "magazine_well": "500 ml",
+    "magazines": [ [ "50ae", [ "deagle_50ae_mag7", "deagle_50ae_mag10" ] ] ]
+  }
+]
