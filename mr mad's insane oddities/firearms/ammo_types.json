@@ -24,9 +24,9 @@
     "default": "kolibri27"
   },
   {
-    "id": "50ae",
+    "id": "551",
     "type": "ammunition_type",
-    "name": ".50 AE",
-    "default": "50ae"
+    "name": ".551 Jericho",
+    "default": "551"
   }
 ]
