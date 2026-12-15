@@ -21,7 +21,7 @@
     "flags": [ "IRREMOVABLE" ]
   },
   {
-    "id": "jericho_carbine_kit",
+    "id": "Jericho_carbine_kit",
     "type": "GUNMOD",
     "looks_like": "retool_ar15_50beowulf",
     "name": { "str": "Jericho Carbine Conversion Kit" },
@@ -41,7 +41,7 @@
     "install_time": "20 m",
     "min_skills": [ [ "weapon", 3 ], [ "mechanics", 3 ] ],
     "dispersion_modifier": 30,
-    "magazine_adaptor": [ [ "551", [ "deagle_50ae_mag7", "deagle_50ae_mag10", "deagle_50ae_mag25" ] ] ],
+    "magazine_adaptor": [ [ "551", [ "Wmaker_551_mag7", "Wmaker_551_mag10", "Wmaker_551_mag25" ] ] ],
     "mode_modifier": [ [ "AUTO", "auto", 3 ] ],
     "flags": [ "INSTALL_DIFFICULT" ]
   }
