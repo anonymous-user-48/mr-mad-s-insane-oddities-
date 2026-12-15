@@ -1,10 +1,10 @@
 [
   {
-    "id": "deagle_50ae",
+    "id": "Jericho_552",
     "copy-from": "pistol_base",
     "type": "GUN",
-    "name": { "str_sp": "Desert Eagle .50 AE" },
-    "description": "The Desert Eagle chambered in the massive .50 Action Express.  It is a huge, heavy pistol better known for its menacing appearance than its practicality, but its weight helps tame the recoil.",
+    "name": { "str_sp": "arcadian arms 551 jericho" },
+    "description": "A massive, high-caliber semi-automatic pistol designed by arcadian arms chambered in 14×29mm (.551 Jericho). Featuring a heavy steel frame, oversized slide, and reinforced construction, the Jericho is built to handle an exceptionally powerful cartridge. Its intimidating profile, brutal stopping power make it a prized weapon among elite mercenaries and collectors. A true hand cannon, designed for those who consider ordinary pistols inadequate.",
     "weight": "2000 g",
     "volume": "750 ml",
     "price": "1500 USD",
@@ -13,7 +13,7 @@
     "bashing": 12,
     "material": [ "steel", "plastic" ],
     "color": "light_gray",
-    "ammo": "50ae",
+    "ammo": "551",
     "ranged_damage": { "damage_type": "bullet", "amount": -1 },
     "durability": 7,
     "min_cycle_recoil": 1900,
@@ -32,6 +32,6 @@
       [ "underbarrel", 1 ]
     ],
     "magazine_well": "500 ml",
-    "magazines": [ [ "50ae", [ "deagle_50ae_mag7", "deagle_50ae_mag10" ] ] ]
+    "magazines": [ [ "551", [ "deagle_50ae_mag7", "deagle_50ae_mag10" ] ] ]
   }
 ]
