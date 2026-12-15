@@ -27,5 +27,15 @@
     "description": "An empty casing from a 2.7mm Kolibri round, the smallest commercially produced centerfire cartridge.",
     "weight": "1 g",
     "volume": "1 ml"
+ },
+ {
+    "id": "50ae_casing",
+    "copy-from": "casing",
+    "looks_like": "44_casing",
+    "type": "GENERIC",
+    "name": { "str": ".50 AE casing" },
+    "description": "An empty casing from a .50 Action Express round.",
+    "weight": "15 g",
+    "volume": "6 ml"
  }
 ]
