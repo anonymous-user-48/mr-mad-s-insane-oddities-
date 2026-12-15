@@ -29,12 +29,12 @@
     "volume": "1 ml"
  },
  {
-    "id": "50ae_casing",
+    "id": "551_casing",
     "copy-from": "casing",
     "looks_like": "44_casing",
     "type": "GENERIC",
-    "name": { "str": ".50 AE casing" },
-    "description": "An empty casing from a .50 Action Express round.",
+    "name": { "str": ".551 Jericho casing" },
+    "description": "An empty casing from a .551 Jericho round.",
     "weight": "15 g",
     "volume": "6 ml"
  }
