@@ -19,5 +19,30 @@
     "ammo_modifier": [ "50beowulf" ],
     "magazine_adaptor": [ [ "50beowulf", [ "50beowulf_mag10", "50beowulf_mag20" ] ] ],
     "flags": [ "IRREMOVABLE" ]
+  },
+  {
+    "id": "deagle_carbine_kit",
+    "type": "GUNMOD",
+    "looks_like": "retool_ar15_50beowulf",
+    "name": { "str": "Desert Eagle Carbine Conversion Kit" },
+    "description": "A shoulder stock, extended receiver and reworked fire control group that turns a .50 AE Desert Eagle into a carbine.  It adds 3-round automatic fire, accepts the 25-round magazine, and lets the weapon take rifle scopes, foregrips and rifle barrel attachments.  Accuracy suffers slightly.",
+    "weight": "800 g",
+    "volume": "500 ml",
+    "integral_volume": "250 ml",
+    "price": "900 USD",
+    "price_postapoc": "15 USD",
+    "material": "steel",
+    "symbol": ":",
+    "color": "red",
+    "location": "mechanism",
+    "weapon_category": [ "RIFLES" ],
+    "mod_targets": [ "deagle_50ae" ],
+    "acceptable_ammo": [ "50ae" ],
+    "install_time": "20 m",
+    "min_skills": [ [ "weapon", 3 ], [ "mechanics", 3 ] ],
+    "dispersion_modifier": 30,
+    "magazine_adaptor": [ [ "50ae", [ "deagle_50ae_mag7", "deagle_50ae_mag10", "deagle_50ae_mag25" ] ] ],
+    "mode_modifier": [ [ "AUTO", "auto", 3 ] ],
+    "flags": [ "INSTALL_DIFFICULT" ]
   }
 ]
