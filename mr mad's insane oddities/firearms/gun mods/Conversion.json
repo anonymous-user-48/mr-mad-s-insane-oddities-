@@ -36,7 +36,7 @@
     "color": "red",
     "location": "mechanism",
     "weapon_category": [ "RIFLES" ],
-    "mod_targets": [ "" ],
+    "mod_targets": [ "Jericho_551" ],
     "acceptable_ammo": [ "551" ],
     "install_time": "20 m",
     "min_skills": [ [ "weapon", 3 ], [ "mechanics", 3 ] ],
