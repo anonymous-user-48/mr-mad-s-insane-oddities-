@@ -1,0 +1,27 @@
+[
+  {
+    "id": "50ae",
+    "type": "AMMO",
+    "name": { "str": ".50 AE" },
+    "description": ".50 Action Express ammunition with 300gr JHP bullets.  The most powerful cartridge commonly fired from a semi-automatic handgun.  It has excellent stopping power but suffers from extremely high recoil.",
+    "weight": "36 g",
+    "volume": "250 ml",
+    "price": "300 cent",
+    "price_postapoc": "9 USD",
+    "material": [ "brass", "powder" ],
+    "symbol": "=",
+    "color": "light_gray",
+    "count": 20,
+    "stack_size": 20,
+    "ammo_type": "50ae",
+    "casing": "50ae_casing",
+    "range": 15,
+    "//": "Hollowpoint bonus of 25%",
+    "damage": { "damage_type": "bullet", "amount": 58 },
+    "dispersion": 30,
+    "recoil": 1900,
+    "loudness": 166,
+    "speed": 450,
+    "effects": [ "COOKOFF" ]
+  }
+]
