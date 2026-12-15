@@ -8,5 +8,14 @@
       { "item": "50beowulf_fmj", "prob": 15, "charges": [ 20, 60 ] },
       { "item": "20x102", "prob": 5, "charges": [ 7, 21 ] }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "ammo_milspec",
+    "//": "Military specification ammo found at lab armories and military locations.",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "551J", "prob": 10, "charges": [ 10, 30 ] }
+    ]
   }
 ]

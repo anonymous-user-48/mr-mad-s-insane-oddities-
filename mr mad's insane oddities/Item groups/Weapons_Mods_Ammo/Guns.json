@@ -20,7 +20,8 @@
     "id": "guns_pistol_common_display",
     "//": "Gun store pistols.",
     "items": [
-      { "item": "triple_action_thunder", "prob": 5, "charges-min": 0, "charges-max": 0 }
+      { "item": "triple_action_thunder", "prob": 5, "charges-min": 0, "charges-max": 0 },
+      { "group": "nested_kolibri", "prob": 2 }
     ]
   },
   {
@@ -46,7 +47,10 @@
     "id": "guns_milspec",
     "//": "Used by lab armories, and also by military locations.",
     "items": [
-      { "item": "ak-50", "prob": 3, "charges-min": 0, "charges-max": 0 }
+      { "item": "ak-50", "prob": 3, "charges-min": 0, "charges-max": 0 },
+      { "group": "nested_widowmaker", "prob": 3 },
+      { "group": "nested_jericho_carbine_kit", "prob": 2 },
+      { "item": "u_sniper", "prob": 2 }
     ]
   }
 ]

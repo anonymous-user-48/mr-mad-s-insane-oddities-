@@ -2,7 +2,6 @@
   {
     "id": "nested_20mm",
     "type": "item_group",
-    "//": "this is a distribution for the gun, reasonable number of backup clips, and some ammo to repack",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
@@ -31,6 +30,39 @@
       { "item": "lewis47" },
       { "item": "lewis47", "prob": 50 },
       { "item": "lewis97", "prob": 30 }
+    ]
+  },
+  {
+    "id": "nested_kolibri",
+    "type": "item_group",
+    "//": "Kolibri pistol with two magazines and 40 rounds of 2.7x9mm Kolibri ammo.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "kolibri_pistol" },
+      { "item": "kolibri_mag", "count": [ 2, 2 ] },
+      { "item": "kolibri27", "charges": [ 40, 40 ] }
+    ]
+  },
+  {
+    "id": "nested_widowmaker",
+    "type": "item_group",
+    "//": "The Widowmaker with one extra 7-round magazine and roughly 25 rounds of .551 Jericho ammo.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "WMaker" },
+      { "item": "WMaker_551_mag7" },
+      { "item": "551J", "charges": [ 20, 30 ] }
+    ]
+  },
+  {
+    "id": "nested_jericho_carbine_kit",
+    "type": "item_group",
+    "//": "Jericho carbine conversion kit with a 25-round magazine, plus a 25% chance of two additional 25-round magazines.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "Jericho_carbine_kit" },
+      { "item": "WMaker_551_mag25" },
+      { "item": "WMaker_551_mag25", "prob": 25, "count": [ 2, 2 ] }
     ]
   }
 ]
