@@ -1,7 +1,7 @@
 [
   {
     "id": "WMaker_551_mag7",
-    "looks_like": "deaglemag",
+    "looks_like": "glock17_17",
     "type": "MAGAZINE",
     "name": { "str": " .551 Widowmaker 7-round magazine " },
     "description": "A standard 7-round steel box magazine for the Widowmaker chambered in .551 Jericho.",
@@ -19,7 +19,7 @@
   },
   {
     "id": "Wmaker_551_mag10",
-    "looks_like": "deaglemag",
+    "looks_like": "glock17_17",
     "type": "MAGAZINE",
     "name": { "str": " .551 Widowmaker 10-round magazine" },
     "description": "An extended 10-round steel box magazine for the Widowmaker chambered in .551 Jericho.",
@@ -37,7 +37,7 @@
   },
   {
     "id": "Wmaker_551_mag25",
-    "looks_like": "deaglemag",
+    "looks_like": "glock17_17",
     "type": "MAGAZINE",
     "name": { "str": ".551 Widowmaker 25-round drum magazine" },
     "description": "A 25 round drum magazine forthe Widowmaker.",
