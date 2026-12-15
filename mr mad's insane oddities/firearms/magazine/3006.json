@@ -41,5 +41,5 @@
     "reliability": 6,
     "reload_time": 200,
     "flags": [ "MAG_BULKY" ]
-  },
+  }
 ]

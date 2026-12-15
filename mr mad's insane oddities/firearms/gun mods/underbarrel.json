@@ -22,4 +22,5 @@
       "modes": [ [ "DEFAULT", "single", 1 ]]
     },
     "flags": [ "RELOAD_ONE" ]
-  },
+  }
+
