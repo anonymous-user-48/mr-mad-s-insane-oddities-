@@ -32,6 +32,6 @@
       [ "underbarrel", 1 ]
     ],
     "magazine_well": "500 ml",
-    "magazines": [ [ "551", [ "deagle_50ae_mag7", "deagle_50ae_mag10" ] ] ]
+    "magazines": [ [ "551", [ "Wmaker_551_mag7", "Wmaker_551_mag10", "Wmaker_551_mag25" ] ] ]
   }
 ]
