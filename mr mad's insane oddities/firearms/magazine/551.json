@@ -18,7 +18,7 @@
     "flags": [ "MAG_COMPACT" ]
   },
   {
-    "id": "Wmaker_551_mag10",
+    "id": "WMaker_551_mag10",
     "looks_like": "glock17_17",
     "type": "MAGAZINE",
     "name": { "str": " .551 Widowmaker 10-round magazine" },
@@ -36,7 +36,7 @@
     "flags": [ "MAG_COMPACT" ]
   },
   {
-    "id": "Wmaker_551_mag25",
+    "id": "WMaker_551_mag25",
     "looks_like": "glock17_17",
     "type": "MAGAZINE",
     "name": { "str": ".551 Widowmaker 25-round drum magazine" },
