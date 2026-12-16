@@ -1,33 +1,172 @@
-{
-  "id": "20x102",
-  "type": "AMMO",
-  "name": {
-    "str": "20x102 M55A2 TPC"
+[
+  {
+    "id": "20x102",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 M55A2 TPC"
+    },
+    "description": "The M55A2 cartridge is a 20mm projectile. The solid nose is made of aluminum alloy. The cartridge is used for practice firing, boresighting weapons, and testing new guns. 20mm ammunition is the smallest caliber classified as an autocannon round. These rounds are primarily designed to engage vehicles, buildings, and aircraft rather than individual personnel",
+    "weight": "260 g",
+    "volume": "400 ml",
+    "price": "60 USD",
+    "price_postapoc": "135 USD",
+    "material": [
+      "brass",
+      "powder"
+    ],
+    "symbol": "=",
+    "color": "dark_gray",
+    "count": 7,
+    "ammo_type": "20x102",
+    "casing": "20x102_casing",
+    "range": 135,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 184,
+      "armor_penetration": 35
+    },
+    "dispersion": 130,
+    "recoil": 6300,
+    "effects": [
+      "COOKOFF",
+      "NEVER_MISFIRES"
+    ]
   },
-  "description": "The M55A2 cartridge is a 20mm projectile. The solid nose is made of aluminum alloy. The cartridge is used for practice firing, boresighting weapons, and testing new guns. 20mm ammunition is the smallest caliber classified as an autocannon round. These rounds are primarily designed to engage vehicles, buildings, and aircraft rather than individual personnel",
-  "weight": "260 g",
-  "volume": "400 ml",
-  "price": "60 USD",
-  "price_postapoc": "135 USD",
-  "material": [
-    "brass",
-    "powder"
-  ],
-  "symbol": "=",
-  "color": "dark_gray",
-  "count": 7,
-  "ammo_type": "20x102",
-  "casing": "20x102_casing",
-  "range": 135,
-  "damage": {
-    "damage_type": "bullet",
-    "amount": 184,
-    "armor_penetration": 35
+  {
+    "id": "20x102_ap",
+    "copy-from": "20x102",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 AP"
+    },
+    "description": "A 20x102mm armor-piercing round with a hardened penetrator core.  It trades some of its raw damage for much better armor penetration.",
+    "price": "100 USD",
+    "price_postapoc": "225 USD",
+    "relative": {
+      "damage": {
+        "damage_type": "bullet",
+        "amount": -22,
+        "armor_penetration": 35
+      },
+      "dispersion": 10
+    },
+    "proportional": {
+      "recoil": 1.1
+    }
   },
-  "dispersion": 130,
-  "recoil": 6300,
-  "effects": [
-    "COOKOFF",
-    "NEVER_MISFIRES"
-  ]
-}
+  {
+    "id": "20x102_incendiary",
+    "copy-from": "20x102",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 incendiary"
+    },
+    "description": "A 20x102mm incendiary round.  The bullet carries a small incendiary charge that can set flammable targets alight.",
+    "price": "75 USD",
+    "price_postapoc": "170 USD",
+    "relative": {
+      "dispersion": 20
+    },
+    "extend": {
+      "effects": [
+        "INCENDIARY"
+      ]
+    }
+  },
+  {
+    "id": "20x102_explosive",
+    "copy-from": "20x102",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 explosive"
+    },
+    "description": "A 20x102mm explosive round.  The bullet carries a small explosive charge that detonates on impact, trading some of its punch for a blast.",
+    "price": "200 USD",
+    "price_postapoc": "400 USD",
+    "proportional": {
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.6,
+        "armor_penetration": 0.5
+      }
+    },
+    "extend": {
+      "effects": [
+        "EXPLOSIVE_SMALL",
+        "NO_PENETRATE_OBSTACLES"
+      ]
+    }
+  },
+  {
+    "id": "20x102_ap_reloaded",
+    "copy-from": "20x102_ap",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 AP, handmade"
+    },
+    "description": "Hand-loaded 20x102mm armor-piercing ammunition with a hardened penetrator core.  It trades some of its raw damage for much better armor penetration.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "20x102_incendiary_reloaded",
+    "copy-from": "20x102_incendiary",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 incendiary, handmade"
+    },
+    "description": "Hand-loaded 20x102mm incendiary ammunition.  The bullet carries a small incendiary charge that can set flammable targets alight.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "20x102_explosive_reloaded",
+    "copy-from": "20x102_explosive",
+    "type": "AMMO",
+    "name": {
+      "str": "20x102 explosive, handmade"
+    },
+    "description": "Hand-loaded 20x102mm explosive ammunition.  The bullet carries a small explosive charge that detonates on impact, trading some of its punch for a blast.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  }
+]

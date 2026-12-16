@@ -30,5 +30,60 @@
     "reversible": true,
     "using": [ [ "bullet_forming", 15 ], [ "ammo_bullet", 8 ] ],
     "components": [ [ [ "50beowulf_casing", 1 ] ], [ [ "lgrifle_primer", 1 ] ], [ [ "gunpowder", 12 ] ], [ [ "copper", 4 ] ] ]
+  },
+  {
+    "result": "20x102_ap_reloaded",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 8,
+    "skills_required": [ "gun", 7 ],
+    "time": "2 m",
+    "batch_time_factors": [ 60, 5 ],
+    "book_learn": [ [ "recipe_bullets", 7 ] ],
+    "charges": 1,
+    "reversible": true,
+    "using": [ [ "rifle_bullet_forming", 18 ], [ "ammo_bullet", 12 ] ],
+    "components": [ [ [ "20x102_casing", 1 ] ], [ [ "lgrifle_primer", 1 ] ], [ [ "gunpowder", 60 ] ], [ [ "copper", 16 ] ], [ [ "scrap", 2 ] ] ]
+  },
+  {
+    "result": "20x102_incendiary_reloaded",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 8,
+    "skills_required": [ "gun", 7 ],
+    "time": "2 m",
+    "batch_time_factors": [ 60, 5 ],
+    "book_learn": [ [ "recipe_bullets", 8 ] ],
+    "charges": 1,
+    "reversible": true,
+    "using": [ [ "rifle_bullet_forming", 18 ], [ "ammo_bullet", 12 ] ],
+    "components": [ [ [ "20x102_casing", 1 ] ], [ [ "lgrifle_primer", 1 ] ], [ [ "gunpowder", 60 ] ], [ [ "copper", 16 ] ], [ [ "incendiary", 40 ] ] ]
+  },
+  {
+    "result": "20x102_explosive_reloaded",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 8,
+    "skills_required": [ "gun", 7 ],
+    "time": "4 m",
+    "batch_time_factors": [ 60, 5 ],
+    "book_learn": [ [ "recipe_bullets", 8 ] ],
+    "charges": 1,
+    "reversible": true,
+    "using": [ [ "rifle_bullet_forming", 18 ], [ "ammo_bullet", 12 ] ],
+    "components": [
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "military_explosive", 4, "LIST" ], [ "stable_explosive", 4, "LIST" ] ],
+      [ [ "impact_fuze", 1 ] ]
+    ]
   }
 ]
