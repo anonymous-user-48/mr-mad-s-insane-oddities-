@@ -23,7 +23,7 @@
     "damage": {
       "damage_type": "bullet",
       "amount": 184,
-      "armor_penetration": 35
+      "armor_penetration": 25
     },
     "dispersion": 130,
     "recoil": 6300,
