@@ -151,5 +151,29 @@
         "group": "on_hand_20mm"
       }
     ]
+  },
+  {
+    "id": "nested_ash12",
+    "type": "item_group",
+    "//": "ASH-12 bullpup rifle with a spare magazine and some 12.7x55mm ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "ash12",
+        "charges-min": 1,
+        "charges-max": 20
+      },
+      {
+        "item": "ash12_mag"
+      },
+      {
+        "item": "ash12_mag",
+        "prob": 50
+      },
+      {
+        "group": "on_hand_12.7x55"
+      }
+    ]
   }
 ]

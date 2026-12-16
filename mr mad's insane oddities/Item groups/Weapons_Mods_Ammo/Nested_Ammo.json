@@ -5,5 +5,12 @@
     "//": "a collection of ammo that would be found with a loaded gun.",
     "subtype": "distribution",
     "entries": [ { "item": "20x102", "prob": 100, "charges": [ 25, 37 ] } ]
+  },
+  {
+    "id": "on_hand_12.7x55",
+    "type": "item_group",
+    "//": "a collection of 12.7x55mm ammo that would be found with a loaded gun.",
+    "subtype": "distribution",
+    "entries": [ { "item": "12.7x55", "prob": 100, "charges": [ 20, 40 ] } ]
   }
 ]

@@ -19,7 +19,11 @@
       { "item": "551J_explosive", "prob": 4, "charges": [ 5, 15 ] },
       { "item": "20x102_ap", "prob": 5, "charges": [ 10, 30 ] },
       { "item": "20x102_incendiary", "prob": 5, "charges": [ 10, 30 ] },
-      { "item": "20x102_explosive", "prob": 3, "charges": [ 10, 30 ] }
+      { "item": "20x102_explosive", "prob": 3, "charges": [ 10, 30 ] },
+      { "item": "12.7x55", "prob": 10, "charges": [ 10, 20 ] },
+      { "item": "12.7x55_ap", "prob": 5, "charges": [ 10, 20 ] },
+      { "item": "12.7x55_incendiary", "prob": 4, "charges": [ 10, 20 ] },
+      { "item": "12.7x55_explosive", "prob": 3, "charges": [ 10, 20 ] }
     ]
   }
 ]

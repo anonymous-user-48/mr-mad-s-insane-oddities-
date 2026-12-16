@@ -96,6 +96,10 @@
       {
         "group": "nested_arash",
         "prob": 2
+      },
+      {
+        "group": "nested_ash12",
+        "prob": 3
       }
     ]
   }
