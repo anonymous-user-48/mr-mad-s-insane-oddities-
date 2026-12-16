@@ -22,5 +22,14 @@
     "loudness": 40,
     "speed": 200,
     "effects": [ "COOKOFF" ]
+  },
+  {
+    "id": "kolibri27_reloaded",
+    "copy-from": "kolibri27",
+    "type": "AMMO",
+    "name": { "str": "2.7x9mm Kolibri, handmade" },
+    "description": "Hand-loaded 2.7x9mm Kolibri ammunition, with a tiny lead bullet and a light charge of powder.  It has barely more power than an airgun pellet, and almost no recoil.",
+    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

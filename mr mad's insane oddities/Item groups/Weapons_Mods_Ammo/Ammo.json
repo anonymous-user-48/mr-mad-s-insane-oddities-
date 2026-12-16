@@ -15,7 +15,8 @@
     "//": "Military specification ammo found at lab armories and military locations.",
     "subtype": "distribution",
     "entries": [
-      { "item": "551J", "prob": 10, "charges": [ 10, 30 ] }
+      { "item": "551J", "prob": 10, "charges": [ 10, 30 ] },
+      { "item": "551J_explosive", "prob": 4, "charges": [ 5, 15 ] }
     ]
   }
 ]
