@@ -5,10 +5,21 @@
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      { "item": "Anzio20mm", "charges-min": 1, "charges-max": 3 },
-      { "item": "20x102mag" },
-      { "item": "20x102mag", "prob": 50 },
-      { "group": "on_hand_20mm" }
+      {
+        "item": "Anzio20mm",
+        "charges-min": 1,
+        "charges-max": 3
+      },
+      {
+        "item": "20x102mag"
+      },
+      {
+        "item": "20x102mag",
+        "prob": 50
+      },
+      {
+        "group": "on_hand_20mm"
+      }
     ]
   },
   {
@@ -16,9 +27,16 @@
     "type": "item_group",
     "subtype": "collection",
     "entries": [
-      { "item": "retool_ar15_50beowulf" },
-      { "item": "50beowulf_mag10" },
-      { "item": "50beowulf_mag20", "prob": 50 }
+      {
+        "item": "retool_ar15_50beowulf"
+      },
+      {
+        "item": "50beowulf_mag10"
+      },
+      {
+        "item": "50beowulf_mag20",
+        "prob": 50
+      }
     ]
   },
   {
@@ -26,10 +44,20 @@
     "type": "item_group",
     "subtype": "collection",
     "entries": [
-      { "item": "lewis" },
-      { "item": "lewis47" },
-      { "item": "lewis47", "prob": 50 },
-      { "item": "lewis97", "prob": 30 }
+      {
+        "item": "lewis"
+      },
+      {
+        "item": "lewis47"
+      },
+      {
+        "item": "lewis47",
+        "prob": 50
+      },
+      {
+        "item": "lewis97",
+        "prob": 30
+      }
     ]
   },
   {
@@ -38,9 +66,23 @@
     "//": "Kolibri pistol with two magazines and 40 rounds of 2.7x9mm Kolibri ammo.",
     "subtype": "collection",
     "entries": [
-      { "item": "kolibri_pistol" },
-      { "item": "kolibri_mag", "count": [ 2, 2 ] },
-      { "item": "kolibri27", "charges": [ 40, 40 ] }
+      {
+        "item": "kolibri_pistol"
+      },
+      {
+        "item": "kolibri_mag",
+        "count": [
+          2,
+          2
+        ]
+      },
+      {
+        "item": "kolibri27",
+        "charges": [
+          40,
+          40
+        ]
+      }
     ]
   },
   {
@@ -49,9 +91,19 @@
     "//": "The Widowmaker with one extra 7-round magazine and roughly 25 rounds of .551 Jericho ammo.",
     "subtype": "collection",
     "entries": [
-      { "item": "WMaker" },
-      { "item": "WMaker_551_mag7" },
-      { "item": "551J", "charges": [ 20, 30 ] }
+      {
+        "item": "WMaker"
+      },
+      {
+        "item": "WMaker_551_mag7"
+      },
+      {
+        "item": "551J",
+        "charges": [
+          20,
+          30
+        ]
+      }
     ]
   },
   {
@@ -60,9 +112,44 @@
     "//": "Jericho carbine conversion kit with a 25-round magazine, plus a 25% chance of two additional 25-round magazines.",
     "subtype": "collection",
     "entries": [
-      { "item": "Jericho_carbine_kit" },
-      { "item": "WMaker_551_mag25" },
-      { "item": "WMaker_551_mag25", "prob": 25, "count": [ 2, 2 ] }
+      {
+        "item": "Jericho_carbine_kit"
+      },
+      {
+        "item": "WMaker_551_mag25"
+      },
+      {
+        "item": "WMaker_551_mag25",
+        "prob": 25,
+        "count": [
+          2,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nested_arash",
+    "type": "item_group",
+    "//": "Arash 20mm rifle with a spare magazine and some 20x102mm ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "arash20mm",
+        "charges-min": 1,
+        "charges-max": 5
+      },
+      {
+        "item": "arash20mag"
+      },
+      {
+        "item": "arash20mag",
+        "prob": 50
+      },
+      {
+        "group": "on_hand_20mm"
+      }
     ]
   }
 ]
