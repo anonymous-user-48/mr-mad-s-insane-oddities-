@@ -28,5 +28,11 @@
     "type": "ammunition_type",
     "name": ".551 Jericho",
     "default": "551J"
+  },
+  {
+    "id": "12.7x55",
+    "type": "ammunition_type",
+    "name": "12.7x55mm",
+    "default": "12.7x55"
   }
 ]

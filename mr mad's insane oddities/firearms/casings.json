@@ -37,5 +37,15 @@
     "description": "An empty casing from a .551 Jericho round.",
     "weight": "15 g",
     "volume": "6 ml"
- }
+ },
+  {
+    "id": "12.7x55_casing",
+    "copy-from": "casing",
+    "looks_like": "308_casing",
+    "type": "GENERIC",
+    "name": { "str": "12.7x55mm casing" },
+    "description": "An empty casing from a 12.7x55mm round.",
+    "weight": "18 g",
+    "volume": "12 ml"
+  }
 ]
