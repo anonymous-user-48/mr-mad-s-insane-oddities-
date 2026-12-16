@@ -10,10 +10,10 @@
     "time": "2 m",
     "batch_time_factors": [ 60, 5 ],
     "book_learn": [ [ "recipe_bullets", 2 ], [ "manual_pistol", 2 ] ],
-    "charges": 1,
+    "charges": 3,
     "reversible": true,
     "using": [ [ "bullet_forming", 2 ], [ "ammo_bullet", 1 ] ],
-    "components": [ [ [ "kolibri27_casing", 1 ] ], [ [ "smpistol_primer", 1 ] ], [ [ "gunpowder", 1 ] ], [ [ "copper", 1 ] ] ]
+    "components": [ [ [ "kolibri27_casing", 3 ] ], [ [ "smpistol_primer", 1 ] ], [ [ "gunpowder", 1 ] ], [ [ "copper", 1 ] ] ]
   },
   {
     "result": "551J_reloaded",
@@ -77,6 +77,13 @@
     "charges": 1,
     "reversible": true,
     "using": [ [ "bullet_forming", 6 ], [ "ammo_bullet", 5 ] ],
-    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 10 ] ], [ [ "copper", 3 ] ], [ [ "military_explosive", 1, "LIST" ], [ "stable_explosive", 1, "LIST" ] ], [ [ "impact_fuze", 1 ] ] ]
+    "components": [
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "military_explosive", 1, "LIST" ], [ "stable_explosive", 1, "LIST" ] ],
+      [ [ "impact_fuze", 1 ] ]
+    ]
   }
 ]
