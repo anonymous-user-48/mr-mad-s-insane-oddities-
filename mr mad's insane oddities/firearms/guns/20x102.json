@@ -50,8 +50,7 @@
     "name": {
       "str_sp": "Arash 20mm"
     },
-    "//": "Iranian semi-automatic anti-materiel rifle; cartridge reported as probably 20x102mm, magazine capacity unpublished so 5 rounds is a design call.",
-    "description": "An Iranian semi-automatic anti-materiel rifle chambered in 20x102mm.  Fired standing with the gun resting on the shoulder like a rocket launcher, its magazine sits behind the shooter, making reloading awkward.  Lighter and faster-firing than the Anzio, but harder to handle.",
+    "description": "An Iranian semi-automatic anti-materiel rifle chambered in 20x102mm.  Fired standing with the gun resting on the shoulder like a rocket launcher, its magazine sits behind the shooter with a bullpup design, making reloading awkward.  Lighter and faster-firing than the Anzio, but harder to handle.",
     "weight": "20000 g",
     "volume": "3500 ml",
     "price": "15000 USD",
