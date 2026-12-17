@@ -110,6 +110,10 @@
       {
         "group": "nested_pancor",
         "prob": 2
+      },
+      {
+        "group": "nested_rsh12",
+        "prob": 2
       }
     ]
   }

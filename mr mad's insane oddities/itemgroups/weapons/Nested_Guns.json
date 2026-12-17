@@ -195,5 +195,25 @@
         "prob": 50
       }
     ]
+  },
+  {
+    "id": "nested_rsh12",
+    "type": "item_group",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "rsh12",
+        "charges-min": 3,
+        "charges-max": 5
+      },
+      {
+        "item": "rsh12_speedloader5"
+      },
+      {
+        "item": "rsh12_speedloader5",
+        "prob": 50
+      }
+    ]
   }
 ]
