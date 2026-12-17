@@ -34,5 +34,11 @@
     "type": "ammunition_type",
     "name": "12.7x55mm",
     "default": "12.7x55"
+  },
+  {
+    "id": "20x28",
+    "type": "ammunition_type",
+    "name": "20x28mm grenade",
+    "default": "20x28_he"
   }
 ]

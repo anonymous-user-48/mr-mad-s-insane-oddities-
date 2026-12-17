@@ -215,5 +215,34 @@
         "prob": 50
       }
     ]
+  },
+  {
+    "id": "nested_xm29",
+    "type": "item_group",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "xm29_oicw",
+        "charges-min": 0,
+        "charges-max": 0
+      },
+      {
+        "item": "stanag30"
+      },
+      {
+        "item": "stanag30",
+        "prob": 50
+      },
+      {
+        "item": "223",
+        "charges-min": 60,
+        "charges-max": 90
+      },
+      {
+        "item": "20x28_he",
+        "charges-min": 6,
+        "charges-max": 12
+      }
+    ]
   }
 ]

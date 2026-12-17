@@ -1,0 +1,31 @@
+[
+  {
+    "id": "20x28_he",
+    "copy-from": "40x46mm_grenade",
+    "type": "AMMO",
+    "name": {
+      "str": "20x28mm HE grenade"
+    },
+    "description": "A 20x28mm high-explosive grenade for the XM29 OICW's launcher module. Much smaller than a 40mm grenade, with a correspondingly smaller blast.",
+    "weight": "100 g",
+    "volume": "60 ml",
+    "price": "80 USD",
+    "price_postapoc": "5 USD",
+    "ammo_type": "20x28",
+    "range": 80,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 50,
+      "armor_penetration": 10
+    },
+    "dispersion": 40,
+    "recoil": 1200,
+    "loudness": 110,
+    "extend": {
+      "effects": [
+        "AMMO_M433_HEDP",
+        "NO_PENETRATE_OBSTACLES"
+      ]
+    }
+  }
+]

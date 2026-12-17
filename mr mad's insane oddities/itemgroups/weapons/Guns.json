@@ -102,17 +102,15 @@
         "prob": 3
       },
       {
-        "item": "xm29_oicw",
-        "prob": 2,
-        "charges-min": 0,
-        "charges-max": 0
-      },
-      {
         "group": "nested_pancor",
         "prob": 2
       },
       {
         "group": "nested_rsh12",
+        "prob": 2
+      },
+      {
+        "group": "nested_xm29",
         "prob": 2
       }
     ]
