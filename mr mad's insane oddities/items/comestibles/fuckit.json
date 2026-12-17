@@ -1,11 +1,35 @@
 [
   {
+    "type": "GENERIC",
+    "id": "fuckit_energy_drink_sealed",
+    "name": {
+      "str": "sealed can of FUCKIT"
+    },
+    "description": "A sealed 230ml can of FUCKIT energy drink. The label instructs: remove tab to activate FASTCOOL, allow five seconds for cooling, open can. You won't regret a thing. Activate it to chill it before drinking.",
+    "weight": "242 g",
+    "volume": "230 ml",
+    "price": "25 USD",
+    "price_postapoc": "20 USD",
+    "material": [
+      "junk"
+    ],
+    "symbol": "~",
+    "color": "dark_green",
+    "category": "drugs",
+    "use_action": {
+      "type": "transform",
+      "target": "fuckit_energy_drink",
+      "msg": "You pull the FASTCOOL tab. The can hisses and frosts over in your hand.",
+      "moves": 100
+    }
+  },
+  {
     "type": "COMESTIBLE",
     "id": "fuckit_energy_drink",
     "name": {
-      "str": "FUCKIT"
+      "str": "can of cold FUCKIT"
     },
-    "description": "A 230ml can of FUCKIT energy drink: water, corn syrup, coffee extract, salt, potato spirit (13% ABV), amphetamine sulfate, apple solids, flavouring, emulsifiers and preservatives. The label warns that amphetamines are highly addictive, recommends a daily intake of one tenth of a can, and promises you won't regret a thing. Pull tab to activate FASTCOOL, allow five seconds for cooling, open can.",
+    "description": "A 230ml can of FUCKIT energy drink, ice-cold from its FASTCOOL tab: water, corn syrup, coffee extract, salt, potato spirit (13% ABV), amphetamine sulfate, apple solids, flavouring, emulsifiers and preservatives. The label warns that amphetamines are highly addictive, recommends a daily intake of one tenth of a can, and promises you won't regret a thing.",
     "weight": "242 g",
     "volume": "230 ml",
     "price": "25 USD",
@@ -35,7 +59,7 @@
     ],
     "use_action": {
       "type": "consume_drug",
-      "activation_message": "You pull the FASTCOOL tab, wait five seconds, crack the can, and chug the FUCKIT. You won't regret a thing.",
+      "activation_message": "You crack the frosted can and chug the FUCKIT. You won't regret a thing.",
       "effects": [
         {
           "id": "fuckit_high",
