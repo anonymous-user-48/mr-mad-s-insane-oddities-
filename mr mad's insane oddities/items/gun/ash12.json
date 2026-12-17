@@ -1,0 +1,41 @@
+[
+  {
+    "id": "ash12",
+    "copy-from": "rifle_auto",
+    "type": "GUN",
+    "name": { "str_sp": "ASH-12" },
+    "description": "A Russian bullpup assault rifle chambered in 12.7x55mm.  It fires heavy subsonic rounds made for close urban combat.  The large magazine and strong recoil make it a weapon for short, hard fights.",
+    "weight": "5000 g",
+    "volume": "2500 ml",
+    "barrel_volume": "500 ml",
+    "price": "6500 USD",
+    "price_postapoc": "90 USD",
+    "material": [ "steel", "plastic" ],
+    "color": "dark_gray",
+    "ammo": "12.7x55",
+    "ranged_damage": { "damage_type": "bullet", "amount": -2 },
+    "dispersion": 170,
+    "durability": 7,
+    "min_cycle_recoil": 3200,
+    "modes": [
+      [ "DEFAULT", "semi", 1 ],
+      [ "AUTO", "auto", 3 ]
+    ],
+    "valid_mod_locations": [
+      [ "accessories", 2 ],
+      [ "barrel", 1 ],
+      [ "bore", 1 ],
+      [ "brass catcher", 1 ],
+      [ "grip", 1 ],
+      [ "mechanism", 4 ],
+      [ "magazine", 1 ],
+      [ "muzzle", 1 ],
+      [ "rail", 1 ],
+      [ "sights", 1 ],
+      [ "sling", 1 ],
+      [ "underbarrel", 1 ]
+    ],
+    "magazine_well": "800 ml",
+    "magazines": [ [ "12.7x55", [ "ash12_mag" ] ] ]
+  }
+]

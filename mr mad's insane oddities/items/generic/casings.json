@@ -1,0 +1,51 @@
+[
+  {
+    "id": "20x102_casing",
+    "copy-from": "casing",
+    "type": "GENERIC",
+    "name": { "str": "20x102mm casing" },
+    "description": "An empty casing from a 20x102mm round.",
+    "weight": "122 g",
+    "volume": "38 ml"
+  },
+  {
+    "id": "50beowulf_casing",
+    "copy-from": "casing",
+    "looks_like": "223_casing",
+    "type": "GENERIC",
+    "name": { "str": ".50 Beowulf casing" },
+    "description": "An empty casing from a .50 Beowulf round.",
+    "weight": "12 g",
+    "volume": "7 ml"
+  },
+  {
+    "id": "kolibri27_casing",
+    "copy-from": "casing",
+    "looks_like": "22_casing",
+    "type": "GENERIC",
+    "name": { "str": "2.7mm Kolibri casing" },
+    "description": "An empty casing from a 2.7mm Kolibri round, the smallest commercially produced centerfire cartridge.",
+    "weight": "1 g",
+    "volume": "1 ml"
+ },
+ {
+    "id": "551_casing",
+    "copy-from": "casing",
+    "looks_like": "44_casing",
+    "type": "GENERIC",
+    "name": { "str": ".551 Jericho casing" },
+    "description": "An empty casing from a .551 Jericho round.",
+    "weight": "15 g",
+    "volume": "6 ml"
+ },
+  {
+    "id": "12.7x55_casing",
+    "copy-from": "casing",
+    "looks_like": "308_casing",
+    "type": "GENERIC",
+    "name": { "str": "12.7x55mm casing" },
+    "description": "An empty casing from a 12.7x55mm round.",
+    "weight": "18 g",
+    "volume": "12 ml"
+  }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "type": "item_group",
+    "id": "museum_guns",
+    "//": "Museum displays.",
+    "items": [
+      { "group": "nested_lewis", "prob": 30 },
+      { "group": "nested_kolibri", "prob": 3 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "antique_rare",
+    "//": "Rare antiques, including antique shop displays.",
+    "subtype": "distribution",
+    "entries": [
+      { "group": "nested_kolibri", "prob": 2 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "cop_evidence",
+    "//": "Police evidence lockers.",
+    "subtype": "distribution",
+    "entries": [ { "item": "zip_gun_sealed", "prob": 8 } ]
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "WMaker",
+    "copy-from": "pistol_base",
+    "type": "GUN",
+    "name": { "str_sp": "The Widowmaker" },
+    "description": "A massive, high-caliber semi-automatic pistol designed by arcadian arms chambered in 14×29mm (.551 Jericho). built to replace the deagle it Features a heavy steel frame, oversized slide, and reinforced construction, the Jericho is built to handle an exceptionally powerful cartridge. Its intimidating profile, brutal stopping power make it a prized weapon among elite mercenaries and collectors. A true hand cannon, designed for those who consider ordinary pistols inadequate.",
+    "weight": "2000 g",
+    "volume": "750 ml",
+    "price": "1500 USD",
+    "price_postapoc": "3500 cent",
+    "to_hit": -2,
+    "bashing": 12,
+    "material": [ "steel", "plastic" ],
+    "color": "light_gray",
+    "ammo": "551",
+    "ranged_damage": { "damage_type": "bullet", "amount": -1 },
+    "durability": 7,
+    "min_cycle_recoil": 1900,
+    "valid_mod_locations": [
+      [ "accessories", 2 ],
+      [ "barrel", 1 ],
+      [ "bore", 1 ],
+      [ "brass catcher", 1 ],
+      [ "grip", 1 ],
+      [ "mechanism", 4 ],
+      [ "muzzle", 1 ],
+      [ "rail", 1 ],
+      [ "sights", 1 ],
+      [ "sling", 1 ],
+      [ "stock", 1 ],
+      [ "underbarrel", 1 ]
+    ],
+    "magazine_well": "500 ml",
+    "magazines": [ [ "551", [ "WMaker_551_mag7", "WMaker_551_mag10", "WMaker_551_mag25" ] ] ]
+  }
+]
