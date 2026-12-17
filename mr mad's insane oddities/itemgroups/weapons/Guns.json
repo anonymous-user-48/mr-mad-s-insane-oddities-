@@ -106,6 +106,10 @@
         "prob": 2,
         "charges-min": 0,
         "charges-max": 0
+      },
+      {
+        "group": "nested_pancor",
+        "prob": 2
       }
     ]
   }

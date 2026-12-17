@@ -175,5 +175,25 @@
         "group": "on_hand_12.7x55"
       }
     ]
+  },
+  {
+    "id": "nested_pancor",
+    "type": "item_group",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "pancor_jackhammer",
+        "charges-min": 5,
+        "charges-max": 10
+      },
+      {
+        "item": "pancor_speedloader10"
+      },
+      {
+        "item": "pancor_speedloader10",
+        "prob": 50
+      }
+    ]
   }
 ]
