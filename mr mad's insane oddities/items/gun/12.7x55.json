@@ -129,35 +129,15 @@
     ],
     "valid_mod_locations": [
       [
-        "accessories",
-        2
-      ],
-      [
-        "barrel",
-        1
-      ],
-      [
-        "bore",
-        1
-      ],
-      [
-        "grip",
-        1
-      ],
-      [
         "mechanism",
         4
       ],
       [
-        "rail",
+        "muzzle",
         1
       ],
       [
         "sights",
-        1
-      ],
-      [
-        "underbarrel",
         1
       ]
     ]
