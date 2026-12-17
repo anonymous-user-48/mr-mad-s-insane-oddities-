@@ -44,6 +44,43 @@
         2
       ]
     },
-    "blood_analysis_description": "Intoxicant: Amphetamine"
+    "blood_analysis_description": "Intoxicant: Amphetamine",
+    "effects_on_remove": [
+      {
+        "id": "fuckit_crash",
+        "duration": "2 h"
+      }
+    ]
+  },
+  {
+    "type": "effect_type",
+    "id": "fuckit_crash",
+    "name": [
+      "FUCKIT Crash"
+    ],
+    "desc": [
+      "The FUCKIT has worn off. You are ravenously hungry, exhausted, and everything hurts again."
+    ],
+    "rating": "bad",
+    "apply_message": "The FUCKIT wears off all at once. You are starving.",
+    "remove_message": "The FUCKIT crash finally passes.",
+    "base_mods": {
+      "morale": [
+        -50
+      ],
+      "speed_mod": [
+        -20
+      ]
+    },
+    "enchantments": [
+      {
+        "values": [
+          {
+            "value": "METABOLISM",
+            "multiply": 5.0
+          }
+        ]
+      }
+    ]
   }
 ]
