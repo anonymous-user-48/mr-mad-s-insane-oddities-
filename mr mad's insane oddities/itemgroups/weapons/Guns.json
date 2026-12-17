@@ -100,6 +100,12 @@
       {
         "group": "nested_ash12",
         "prob": 3
+      },
+      {
+        "item": "xm29_oicw",
+        "prob": 2,
+        "charges-min": 0,
+        "charges-max": 0
       }
     ]
   }
