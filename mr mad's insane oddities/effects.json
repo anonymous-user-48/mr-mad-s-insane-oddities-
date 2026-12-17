@@ -35,13 +35,13 @@
         150
       ],
       "speed_mod": [
-        25
+        35
       ],
       "str_mod": [
-        2
+        3
       ],
       "dex_mod": [
-        2
+        4
       ]
     },
     "blood_analysis_description": "Intoxicant: Amphetamine",
