@@ -3,9 +3,9 @@
     "type": "COMESTIBLE",
     "id": "fuckit_energy_drink",
     "name": {
-      "str": "can of FUCKIT"
+      "str": "FUCKIT"
     },
-    "description": "A 230ml can of FUCKIT: water, corn syrup, coffee extract, salt, potato spirit (13% ABV), amphetamine sulfate, apple solids, flavouring, emulsifiers and preservatives. The label warns that amphetamines are highly addictive, recommends a daily intake of one tenth of a can, and promises you won't regret a thing. Pull tab to activate FASTCOOL, allow five seconds for cooling, open can.",
+    "description": "A 230ml can of FUCKIT energy drink: water, corn syrup, coffee extract, salt, potato spirit (13% ABV), amphetamine sulfate, apple solids, flavouring, emulsifiers and preservatives. The label warns that amphetamines are highly addictive, recommends a daily intake of one tenth of a can, and promises you won't regret a thing. Pull tab to activate FASTCOOL, allow five seconds for cooling, open can.",
     "weight": "242 g",
     "volume": "230 ml",
     "price": "25 USD",
