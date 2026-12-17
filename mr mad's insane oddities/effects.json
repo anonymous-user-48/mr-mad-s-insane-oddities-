@@ -35,19 +35,19 @@
         150
       ],
       "speed_mod": [
-        35
+        25
       ],
       "str_mod": [
-        3
+        2
       ],
       "dex_mod": [
-        4
+        2
       ]
     },
     "blood_analysis_description": "Intoxicant: Amphetamine",
     "effects_on_remove": [
       {
-        "id": "fuckit_crash",
+        "effect_type": "fuckit_crash",
         "duration": "2 h"
       }
     ]
@@ -72,15 +72,21 @@
         -20
       ]
     },
-    "enchantments": [
+    "morale": "morale_fuckit_crash",
+    "base_enchantments": [
       {
         "values": [
           {
             "value": "METABOLISM",
-            "multiply": 5.0
+            "multiply": 4.0
           }
         ]
       }
     ]
+  },
+  {
+    "type": "morale_type",
+    "id": "morale_fuckit_crash",
+    "text": "FUCKIT Crash"
   }
 ]
