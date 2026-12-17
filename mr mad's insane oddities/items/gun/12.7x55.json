@@ -140,6 +140,10 @@
         "sights",
         1
       ]
+    ],
+    "weapon_category": [
+      "REVOLVERS",
+      "RIFLES"
     ]
   }
 ]
