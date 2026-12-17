@@ -1,0 +1,49 @@
+[
+  {
+    "type": "effect_type",
+    "id": "pkill4",
+    "pkill_addict_reduces": true,
+    "base_mods": {
+      "pkill_tick": [
+        1
+      ],
+      "pkill_min": [
+        10
+      ],
+      "pkill_max_val": [
+        100
+      ]
+    },
+    "blood_analysis_description": "Extreme Painkiller"
+  },
+  {
+    "type": "effect_type",
+    "id": "fuckit_high",
+    "name": [
+      "FUCKIT Rush"
+    ],
+    "desc": [
+      "Amphetamines, caffeine, sugar and potato spirit are having a knife fight in your bloodstream, and you are winning. Pain is a rumor. Sleep is cancelled."
+    ],
+    "apply_message": "Your heart kicks like a mule and the world sharpens to a razor edge.",
+    "remove_message": "The FUCKIT rush drains out of you all at once.",
+    "rating": "good",
+    "max_intensity": 1,
+    "morale": "morale_high",
+    "base_mods": {
+      "morale": [
+        150
+      ],
+      "speed_mod": [
+        25
+      ],
+      "str_mod": [
+        2
+      ],
+      "dex_mod": [
+        2
+      ]
+    },
+    "blood_analysis_description": "Intoxicant: Amphetamine"
+  }
+]
