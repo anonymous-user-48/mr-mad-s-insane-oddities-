@@ -45,8 +45,8 @@
     "relative": {
       "damage": {
         "damage_type": "bullet",
-        "amount": -22,
-        "armor_penetration": 35
+        "amount": -34,
+        "armor_penetration": 25
       },
       "dispersion": 10
     },

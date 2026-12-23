@@ -6,7 +6,8 @@
     "items": [
       { "item": "WMaker_551_mag7", "prob": 10 },
       { "item": "WMaker_551_mag10", "prob": 7 },
-      { "item": "ash12_mag", "prob": 7 }
+      { "item": "ash12_mag", "prob": 7 },
+      { "item": "solothurn_mag10", "prob": 3 }
     ]
   }
 ]

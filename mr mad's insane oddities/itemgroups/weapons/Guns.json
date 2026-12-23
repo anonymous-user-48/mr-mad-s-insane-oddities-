@@ -120,6 +120,10 @@
       {
         "group": "nested_xm29",
         "prob": 2
+      },
+      {
+        "group": "nested_solothurn",
+        "prob": 2
       }
     ]
   }

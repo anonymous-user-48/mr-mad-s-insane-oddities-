@@ -1,0 +1,79 @@
+[
+  {
+    "id": "solothurn_s18_1000",
+    "copy-from": "rifle_base",
+    "type": "GUN",
+    "name": {
+      "str_sp": "Solothurn S-18/1000"
+    },
+    "description": "A Swiss/German semi-automatic 20mm anti-tank rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 53.5 kilograms empty and over two metres long, with a side-mounted 10-round magazine and a hand crank to cock it, it is a mounted weapon, not something you carry into a fight.  It was never issued by the United States, which tested it as the T3 automatic gun and abandoned the purchase.",
+    "weight": "53500 g",
+    "volume": "6500 ml",
+    "price": "20000 USD",
+    "price_postapoc": "500 USD",
+    "to_hit": -6,
+    "bashing": 24,
+    "material": [
+      "steel",
+      "wood"
+    ],
+    "color": "dark_gray",
+    "ammo": "20x138",
+    "range": 140,
+    "ranged_damage": {
+      "damage_type": "bullet",
+      "amount": -5
+    },
+    "dispersion": 90,
+    "handling": 25,
+    "durability": 8,
+    "reload": 800,
+    "barrel_volume": "4500 ml",
+    "default_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "built_in_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "magazine_well": "600 ml",
+    "magazines": [
+      [
+        "20x138",
+        [
+          "solothurn_mag10"
+        ]
+      ]
+    ],
+    "valid_mod_locations": [
+      [
+        "accessories",
+        2
+      ],
+      [
+        "mechanism",
+        4
+      ],
+      [
+        "rail",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "sling",
+        1
+      ],
+      [
+        "stock",
+        1
+      ]
+    ],
+    "flags": [
+      "MOUNTED_GUN"
+    ]
+  }
+]

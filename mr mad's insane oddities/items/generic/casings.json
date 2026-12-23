@@ -59,5 +59,16 @@
     "description": "An empty casing from a .950 JDJ round, made from a shortened 20mm Vulcan case.",
     "weight": "100 g",
     "volume": "38 ml"
+  },
+  {
+    "id": "20x138_casing",
+    "copy-from": "casing",
+    "type": "GENERIC",
+    "name": {
+      "str": "20x138mmB casing"
+    },
+    "description": "An empty casing from a 20x138mmB Long Solothurn round.",
+    "weight": "140 g",
+    "volume": "45 ml"
   }
 ]

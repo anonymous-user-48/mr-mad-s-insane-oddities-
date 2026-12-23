@@ -284,5 +284,41 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nested_solothurn",
+    "type": "item_group",
+    "//": "Solothurn S-18/1000 with a spare magazine and some 20x138mmB ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "solothurn_s18_1000",
+        "charges-min": 2,
+        "charges-max": 8
+      },
+      {
+        "item": "solothurn_mag10"
+      },
+      {
+        "item": "solothurn_mag10",
+        "prob": 50
+      },
+      {
+        "item": "20x138_ap",
+        "charges": [
+          10,
+          20
+        ]
+      },
+      {
+        "item": "20x138_he",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      }
+    ]
   }
 ]

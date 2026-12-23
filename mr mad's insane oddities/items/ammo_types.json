@@ -46,5 +46,11 @@
     "type": "ammunition_type",
     "name": ".950 JDJ",
     "default": "950jdj"
+  },
+  {
+    "id": "20x138",
+    "type": "ammunition_type",
+    "name": "20x138mmB",
+    "default": "20x138_ap"
   }
 ]
