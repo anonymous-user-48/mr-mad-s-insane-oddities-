@@ -40,5 +40,11 @@
     "type": "ammunition_type",
     "name": "20x28mm grenade",
     "default": "20x28_he"
+  },
+  {
+    "id": "950jdj",
+    "type": "ammunition_type",
+    "name": ".950 JDJ",
+    "default": "950jdj"
   }
 ]

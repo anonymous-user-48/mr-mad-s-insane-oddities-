@@ -1,0 +1,26 @@
+[
+  {
+    "id": "950jdj",
+    "type": "AMMO",
+    "name": { "str": ".950 JDJ" },
+    "description": "A .950 JDJ (24.1x70mm) cartridge for the SSK .950 rifle.  Made from a shortened, necked-up 20mm Vulcan case, it launches a solid 3,600 grain bullet at about 2,200 feet per second.  SSK stopped producing this ammunition in 2014, and only three rifles were ever made for it.",
+    "weight": "360 g",
+    "volume": "400 ml",
+    "price": "40 USD",
+    "price_postapoc": "120 USD",
+    "material": [ "brass", "powder" ],
+    "symbol": "=",
+    "color": "dark_gray",
+    "count": 5,
+    "stack_size": 5,
+    "ammo_type": "950jdj",
+    "casing": "950jdj_casing",
+    "range": 100,
+    "loudness": 175,
+    "speed": 670,
+    "damage": { "damage_type": "bullet", "amount": 175, "armor_penetration": 32 },
+    "dispersion": 50,
+    "recoil": 7500,
+    "effects": [ "COOKOFF", "NEVER_MISFIRES" ]
+  }
+]

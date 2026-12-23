@@ -244,5 +244,45 @@
         "charges-max": 12
       }
     ]
+  },
+  {
+    "id": "nested_ssk950_110lb",
+    "type": "item_group",
+    "//": "SSK .950 rifle, 110 lb version, with a few .950 JDJ rounds.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "ssk950_110lb",
+        "charges-min": 0,
+        "charges-max": 1
+      },
+      {
+        "item": "950jdj",
+        "charges": [
+          3,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nested_ssk950_50lb",
+    "type": "item_group",
+    "//": "SSK .950 rifle, 50 lb version (rarer), with a few .950 JDJ rounds.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "ssk950_50lb",
+        "charges-min": 0,
+        "charges-max": 1
+      },
+      {
+        "item": "950jdj",
+        "charges": [
+          3,
+          6
+        ]
+      }
+    ]
   }
 ]

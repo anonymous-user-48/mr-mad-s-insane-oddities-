@@ -47,5 +47,17 @@
     "description": "An empty casing from a 12.7x55mm round.",
     "weight": "18 g",
     "volume": "12 ml"
+  },
+  {
+    "id": "950jdj_casing",
+    "copy-from": "casing",
+    "looks_like": "50_casing",
+    "type": "GENERIC",
+    "name": {
+      "str": ".950 JDJ casing"
+    },
+    "description": "An empty casing from a .950 JDJ round, made from a shortened 20mm Vulcan case.",
+    "weight": "100 g",
+    "volume": "38 ml"
   }
 ]

@@ -56,6 +56,14 @@
         "prob": 5,
         "charges-min": 0,
         "charges-max": 0
+      },
+      {
+        "group": "nested_ssk950_110lb",
+        "prob": 2
+      },
+      {
+        "group": "nested_ssk950_50lb",
+        "prob": 1
       }
     ]
   },

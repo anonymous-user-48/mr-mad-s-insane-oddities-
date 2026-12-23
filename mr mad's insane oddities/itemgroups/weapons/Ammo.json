@@ -6,7 +6,8 @@
     "subtype": "distribution",
     "entries": [
       { "item": "50beowulf_fmj", "prob": 15, "charges": [ 20, 60 ] },
-      { "item": "20x102", "prob": 5, "charges": [ 7, 21 ] }
+      { "item": "20x102", "prob": 5, "charges": [ 7, 21 ] },
+      { "item": "950jdj", "prob": 2, "charges": [ 2, 5 ] }
     ]
   },
   {
