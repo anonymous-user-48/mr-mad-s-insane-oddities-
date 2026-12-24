@@ -3,134 +3,35 @@
     "result": "551J",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
-    "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ]
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
+    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 10 ] ], [ [ "copper", 3 ] ] ],
     "charges": 1
   },
   {
     "result": "551J_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
-    "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ]
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
+    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 10 ] ], [ [ "copper", 3 ] ] ],
     "charges": 1
   },
   {
     "result": "551J_ap",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ],
-      [
-        [
-          "scrap",
-          1
-        ]
-      ]
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "scrap", 1 ] ]
     ],
     "charges": 1
   },
@@ -138,48 +39,15 @@
     "result": "551J_ap_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ],
-      [
-        [
-          "scrap",
-          1
-        ]
-      ]
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "scrap", 1 ] ]
     ],
     "charges": 1
   },
@@ -187,140 +55,36 @@
     "result": "551J_p",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
-    "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          13
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ]
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
+    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 13 ] ], [ [ "copper", 3 ] ] ],
     "charges": 1
   },
   {
     "result": "551J_p_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
-    "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          13
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ]
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
+    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 13 ] ], [ [ "copper", 3 ] ] ],
     "charges": 1
   },
   {
     "result": "551J_explosive",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          8
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "chem_compositionb", 8 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   },
@@ -328,54 +92,16 @@
     "result": "551J_explosive_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "7 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "551_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgpistol_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          3
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          8
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "chem_compositionb", 8 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   }

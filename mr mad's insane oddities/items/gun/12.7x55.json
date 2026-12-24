@@ -3,147 +3,58 @@
     "id": "ash12",
     "copy-from": "rifle_auto",
     "type": "GUN",
-    "name": {
-      "str_sp": "ASH-12"
-    },
+    "name": { "str_sp": "ASH-12" },
     "description": "A Russian bullpup assault rifle chambered in 12.7x55mm.  It fires heavy subsonic rounds made for close urban combat.  The large magazine and strong recoil make it a weapon for short, hard fights.",
     "weight": "5000 g",
     "volume": "2500 ml",
     "barrel_volume": "500 ml",
     "price": "6500 USD",
     "price_postapoc": "90 USD",
-    "material": [
-      "steel",
-      "plastic"
-    ],
+    "material": [ "steel", "plastic" ],
     "color": "dark_gray",
     "ammo": "12.7x55",
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -2
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -2 },
     "dispersion": 170,
     "durability": 7,
     "min_cycle_recoil": 3200,
-    "modes": [
-      [
-        "DEFAULT",
-        "semi",
-        1
-      ],
-      [
-        "AUTO",
-        "auto",
-        3
-      ]
-    ],
+    "modes": [ [ "DEFAULT", "semi", 1 ], [ "AUTO", "auto", 3 ] ],
     "valid_mod_locations": [
-      [
-        "accessories",
-        2
-      ],
-      [
-        "barrel",
-        1
-      ],
-      [
-        "bore",
-        1
-      ],
-      [
-        "brass catcher",
-        1
-      ],
-      [
-        "grip",
-        1
-      ],
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "magazine",
-        1
-      ],
-      [
-        "muzzle",
-        1
-      ],
-      [
-        "rail",
-        1
-      ],
-      [
-        "sights",
-        1
-      ],
-      [
-        "sling",
-        1
-      ],
-      [
-        "underbarrel",
-        1
-      ]
+      [ "accessories", 2 ],
+      [ "barrel", 1 ],
+      [ "bore", 1 ],
+      [ "brass catcher", 1 ],
+      [ "grip", 1 ],
+      [ "mechanism", 4 ],
+      [ "magazine", 1 ],
+      [ "muzzle", 1 ],
+      [ "rail", 1 ],
+      [ "sights", 1 ],
+      [ "sling", 1 ],
+      [ "underbarrel", 1 ]
     ],
     "magazine_well": "800 ml",
-    "magazines": [
-      [
-        "12.7x55",
-        [
-          "ash12_mag"
-        ]
-      ]
-    ]
+    "magazines": [ [ "12.7x55", [ "ash12_mag" ] ] ]
   },
   {
     "id": "rsh12",
     "copy-from": "pistol_revolver",
     "type": "GUN",
-    "name": {
-      "str_sp": "RSh-12"
-    },
+    "name": { "str_sp": "RSh-12" },
     "description": "A Russian revolver chambered in 12.7x55mm, the same heavy subsonic cartridge as the ASh-12. Five chambers, enormous recoil, and very little practical use beyond stopping whatever is directly in front of you.",
     "weight": "2200 g",
     "volume": "1500 ml",
     "barrel_volume": "150 ml",
     "price": "4000 USD",
     "price_postapoc": "150 USD",
-    "material": [
-      "steel"
-    ],
+    "material": [ "steel" ],
     "color": "dark_gray",
     "ammo": "12.7x55",
     "dispersion": 300,
     "durability": 8,
     "clip_size": 5,
     "reload": 350,
-    "magazines": [
-      [
-        "12.7x55",
-        [
-          "rsh12_speedloader5"
-        ]
-      ]
-    ],
-    "valid_mod_locations": [
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "muzzle",
-        1
-      ],
-      [
-        "sights",
-        1
-      ]
-    ],
-    "weapon_category": [
-      "REVOLVERS",
-      "RIFLES"
-    ]
+    "magazines": [ [ "12.7x55", [ "rsh12_speedloader5" ] ] ],
+    "valid_mod_locations": [ [ "mechanism", 4 ], [ "muzzle", 1 ], [ "sights", 1 ] ],
+    "weapon_category": [ "REVOLVERS", "RIFLES" ]
   }
 ]

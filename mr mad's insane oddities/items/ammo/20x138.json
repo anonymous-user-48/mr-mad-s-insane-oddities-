@@ -2,18 +2,13 @@
   {
     "id": "20x138_ap",
     "type": "AMMO",
-    "name": {
-      "str": "20x138mmB AP"
-    },
+    "name": { "str": "20x138mmB AP" },
     "description": "A 20x138mmB Long Solothurn armor-piercing cartridge for the Solothurn S-18/1000 anti-tank rifle, the same cartridge used by the German FlaK 30/38 anti-aircraft guns and the Finnish Lahti L-39.  It was rated to penetrate about 35mm of armor at 300 metres.  The cartridge has been obsolete since the Second World War.",
     "weight": "337 g",
     "volume": "450 ml",
     "price": "80 USD",
     "price_postapoc": "70 USD",
-    "material": [
-      "brass",
-      "powder"
-    ],
+    "material": [ "brass", "powder" ],
     "symbol": "=",
     "color": "dark_gray",
     "count": 5,
@@ -22,93 +17,50 @@
     "range": 140,
     "loudness": 175,
     "speed": 850,
-    "damage": {
-      "damage_type": "bullet",
-      "amount": 165,
-      "armor_penetration": 55
-    },
+    "damage": { "damage_type": "bullet", "amount": 165, "armor_penetration": 55 },
     "dispersion": 60,
     "recoil": 7000,
-    "effects": [
-      "COOKOFF",
-      "NEVER_MISFIRES"
-    ]
+    "effects": [ "COOKOFF", "NEVER_MISFIRES" ]
   },
   {
     "id": "20x138_he",
     "copy-from": "20x138_ap",
     "type": "AMMO",
-    "name": {
-      "str": "20x138mmB HE"
-    },
+    "name": { "str": "20x138mmB HE" },
     "description": "A 20x138mmB Long Solothurn high-explosive cartridge for the Solothurn S-18/1000 anti-tank rifle.  The shell carries a large explosive charge trading armor penetration for a bigger blast.  The cartridge has been obsolete since the Second World War.",
     "weight": "300 g",
     "price": "100 USD",
     "price_postapoc": "80 USD",
-    "relative": {
-      "dispersion": 20
-    },
-    "proportional": {
-      "damage": {
-        "damage_type": "bullet",
-        "amount": 0.8,
-        "armor_penetration": 0.5
-      },
-      "recoil": 0.95
-    },
-    "extend": {
-      "effects": [
-        "EXPLOSIVE",
-        "NO_PENETRATE_OBSTACLES"
-      ]
-    }
+    "relative": { "dispersion": 20 },
+    "proportional": { "damage": { "damage_type": "bullet", "amount": 0.8, "armor_penetration": 0.5 }, "recoil": 0.95 },
+    "extend": { "effects": [ "EXPLOSIVE", "NO_PENETRATE_OBSTACLES" ] }
   },
   {
     "id": "20x138_ap_reloaded",
     "copy-from": "20x138_ap",
     "type": "AMMO",
-    "name": {
-      "str": "20x138mmB AP, handmade"
-    },
+    "name": { "str": "20x138mmB AP, handmade" },
     "description": "Hand-loaded 20x138mmB armor-piercing ammunition.",
     "proportional": {
       "price": 0.7,
       "price_postapoc": 0.7,
-      "damage": {
-        "damage_type": "bullet",
-        "amount": 0.9,
-        "armor_penetration": 0.6
-      },
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
       "dispersion": 1.1
     },
-    "extend": {
-      "effects": [
-        "RECYCLED"
-      ]
-    }
+    "extend": { "effects": [ "RECYCLED" ] }
   },
   {
     "id": "20x138_he_reloaded",
     "copy-from": "20x138_he",
     "type": "AMMO",
-    "name": {
-      "str": "20x138mmB HE, handmade"
-    },
+    "name": { "str": "20x138mmB HE, handmade" },
     "description": "Hand-loaded 20x138mmB high-explosive ammunition.",
     "proportional": {
       "price": 0.7,
       "price_postapoc": 0.7,
-      "damage": {
-        "damage_type": "bullet",
-        "amount": 0.9,
-        "armor_penetration": 0.6
-      },
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
       "dispersion": 1.1
     },
-    "extend": {
-      "effects": [
-        "RECYCLED"
-      ]
-    }
+    "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

@@ -2,18 +2,13 @@
   {
     "id": "7.92x107_ds",
     "type": "AMMO",
-    "name": {
-      "str": "7.92x107mm DS"
-    },
+    "name": { "str": "7.92x107mm DS" },
     "description": "A 7.92x107mm DS anti-tank cartridge for the Polish wz. 35 rifle.  An oversized case drives a small lead-core bullet at extreme velocity; instead of punching through armor, the bullet flattens against the plate and spalls a fragment off the inside.  It defeats armor far beyond its size, but the small bullet wounds poorly for an anti-tank round, and it carries no incendiary filling.",
     "weight": "64 g",
     "volume": "150 ml",
     "price": "25 USD",
     "price_postapoc": "40 USD",
-    "material": [
-      "brass",
-      "powder"
-    ],
+    "material": [ "brass", "powder" ],
     "symbol": "=",
     "color": "dark_gray",
     "count": 5,
@@ -22,40 +17,23 @@
     "range": 120,
     "loudness": 168,
     "speed": 1275,
-    "damage": {
-      "damage_type": "bullet",
-      "amount": 56,
-      "armor_penetration": 80
-    },
+    "damage": { "damage_type": "bullet", "amount": 56, "armor_penetration": 80 },
     "dispersion": 40,
     "recoil": 3500,
-    "effects": [
-      "COOKOFF",
-      "NEVER_MISFIRES"
-    ]
+    "effects": [ "COOKOFF", "NEVER_MISFIRES" ]
   },
   {
     "id": "7.92x107_ds_reloaded",
     "copy-from": "7.92x107_ds",
     "type": "AMMO",
-    "name": {
-      "str": "7.92x107mm DS, handmade"
-    },
+    "name": { "str": "7.92x107mm DS, handmade" },
     "description": "Hand-loaded 7.92x107mm DS anti-tank ammunition with a lead-core bullet.",
     "proportional": {
       "price": 0.7,
       "price_postapoc": 0.7,
-      "damage": {
-        "damage_type": "bullet",
-        "amount": 0.9,
-        "armor_penetration": 0.6
-      },
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
       "dispersion": 1.1
     },
-    "extend": {
-      "effects": [
-        "RECYCLED"
-      ]
-    }
+    "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

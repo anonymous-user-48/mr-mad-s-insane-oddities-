@@ -3,9 +3,7 @@
     "id": "ssk950_50lb",
     "copy-from": "rifle_1shot",
     "type": "GUN",
-    "name": {
-      "str_sp": "SSK .950 rifle (50 lb)"
-    },
+    "name": { "str_sp": "SSK .950 rifle (50 lb)" },
     "description": "The lightest of the three SSK .950 rifles, nicknamed Fat Mac, in matte black.  A single-shot shell-holder bolt-action rifle chambered in .950 JDJ, with a McMillan stock, an extraordinarily thick Krieger barrel, and a massive muzzle brake.  At 50 pounds it is the lighter of the two forms, but it is still a bench-rest weapon that must be mounted to fire.",
     "weight": "22680 g",
     "volume": "4000 ml",
@@ -13,78 +11,28 @@
     "price_postapoc": "120 USD",
     "to_hit": -4,
     "bashing": 18,
-    "material": [
-      "steel",
-      "plastic"
-    ],
+    "material": [ "steel", "plastic" ],
     "color": "dark_gray",
     "ammo": "950jdj",
     "range": 80,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 140,
     "handling": 5,
     "durability": 8,
     "reload": 700,
     "barrel_volume": "3000 ml",
-    "modes": [
-      [
-        "DEFAULT",
-        "manual",
-        1
-      ]
-    ],
-    "default_mods": [
-      "bipod",
-      "rifle_scope",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "modes": [ [ "DEFAULT", "manual", 1 ] ],
+    "default_mods": [ "bipod", "rifle_scope", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "clip_size": 1,
-    "valid_mod_locations": [
-      [
-        "accessories",
-        2
-      ],
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "rail",
-        1
-      ],
-      [
-        "sights",
-        1
-      ],
-      [
-        "sling",
-        1
-      ],
-      [
-        "stock",
-        1
-      ]
-    ],
-    "extend": {
-      "flags": [
-        "MOUNTED_GUN"
-      ]
-    }
+    "valid_mod_locations": [ [ "accessories", 2 ], [ "mechanism", 4 ], [ "rail", 1 ], [ "sights", 1 ], [ "sling", 1 ], [ "stock", 1 ] ],
+    "extend": { "flags": [ "MOUNTED_GUN" ] }
   },
   {
     "id": "ssk950_110lb",
     "copy-from": "rifle_1shot",
     "type": "GUN",
-    "name": {
-      "str_sp": "SSK .950 rifle (110 lb)"
-    },
+    "name": { "str_sp": "SSK .950 rifle (110 lb)" },
     "description": "The heaviest form of the SSK .950 rifle, nicknamed Fat Mac.  A single-shot shell-holder bolt-action rifle chambered in .950 JDJ, with a McMillan stock, an extraordinarily thick Krieger barrel, and a massive muzzle brake.  At 110 pounds it is a bench-rest weapon, not something you carry into a fight, but all that mass makes it far steadier than the 50 pound version.",
     "weight": "49895 g",
     "volume": "5500 ml",
@@ -92,69 +40,21 @@
     "price_postapoc": "140 USD",
     "to_hit": -6,
     "bashing": 24,
-    "material": [
-      "steel",
-      "plastic"
-    ],
+    "material": [ "steel", "plastic" ],
     "color": "dark_gray",
     "ammo": "950jdj",
     "range": 95,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 60,
     "handling": 20,
     "durability": 9,
     "reload": 900,
     "barrel_volume": "4000 ml",
-    "modes": [
-      [
-        "DEFAULT",
-        "manual",
-        1
-      ]
-    ],
-    "default_mods": [
-      "bipod",
-      "rifle_scope",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "modes": [ [ "DEFAULT", "manual", 1 ] ],
+    "default_mods": [ "bipod", "rifle_scope", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "clip_size": 1,
-    "valid_mod_locations": [
-      [
-        "accessories",
-        2
-      ],
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "rail",
-        1
-      ],
-      [
-        "sights",
-        1
-      ],
-      [
-        "sling",
-        1
-      ],
-      [
-        "stock",
-        1
-      ]
-    ],
-    "extend": {
-      "flags": [
-        "MOUNTED_GUN"
-      ]
-    }
+    "valid_mod_locations": [ [ "accessories", 2 ], [ "mechanism", 4 ], [ "rail", 1 ], [ "sights", 1 ], [ "sling", 1 ], [ "stock", 1 ] ],
+    "extend": { "flags": [ "MOUNTED_GUN" ] }
   }
 ]

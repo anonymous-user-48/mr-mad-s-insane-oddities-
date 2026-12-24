@@ -27,24 +27,14 @@
     "id": "950jdj_reloaded",
     "copy-from": "950jdj",
     "type": "AMMO",
-    "name": {
-      "str": ".950 JDJ, handmade"
-    },
+    "name": { "str": ".950 JDJ, handmade" },
     "description": "Hand-loaded .950 JDJ ammunition for the SSK .950 rifle.",
     "proportional": {
       "price": 0.7,
       "price_postapoc": 0.7,
-      "damage": {
-        "damage_type": "bullet",
-        "amount": 0.9,
-        "armor_penetration": 0.6
-      },
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
       "dispersion": 1.1
     },
-    "extend": {
-      "effects": [
-        "RECYCLED"
-      ]
-    }
+    "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

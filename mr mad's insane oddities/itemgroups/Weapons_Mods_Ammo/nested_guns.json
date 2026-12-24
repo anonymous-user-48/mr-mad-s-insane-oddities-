@@ -1,652 +1,260 @@
 [
   {
-    "id": "nested_20mm",
     "type": "item_group",
+    "id": "nested_20mm",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "Anzio20mm",
-        "charges-min": 1,
-        "charges-max": 3
-      },
-      {
-        "item": "20x102mag"
-      },
-      {
-        "item": "20x102mag",
-        "prob": 50
-      },
-      {
-        "group": "on_hand_20mm"
-      }
+      { "item": "Anzio20mm", "charges-min": 1, "charges-max": 3 },
+      { "item": "20x102mag" },
+      { "item": "20x102mag", "prob": 50 },
+      { "group": "on_hand_20mm" }
     ]
   },
   {
-    "id": "nested_20mm_store",
     "type": "item_group",
+    "id": "nested_20mm_store",
     "//": "Anzio 20mm rifle, gun store display: unloaded, empty spare magazines, no loose ammo.",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "Anzio20mm",
-        "charges": [
-          0,
-          0
-        ]
-      },
-      {
-        "item": "20x102mag",
-        "charges": [
-          0,
-          0
-        ]
-      },
-      {
-        "item": "20x102mag",
-        "prob": 50,
-        "charges": [
-          0,
-          0
-        ]
-      }
+      { "item": "Anzio20mm", "charges": [ 0, 0 ] },
+      { "item": "20x102mag", "charges": [ 0, 0 ] },
+      { "item": "20x102mag", "prob": 50, "charges": [ 0, 0 ] }
     ]
   },
   {
+    "type": "item_group",
     "id": "nested_50beowulf_store",
-    "type": "item_group",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "retool_ar15_50beowulf",
-        "charges": [
-          0,
-          0
-        ]
-      },
-      {
-        "item": "50beowulf_mag10",
-        "charges": [
-          0,
-          0
-        ]
-      },
-      {
-        "item": "50beowulf_mag20",
-        "prob": 50,
-        "charges": [
-          0,
-          0
-        ]
-      }
+      { "item": "retool_ar15_50beowulf", "charges": [ 0, 0 ] },
+      { "item": "50beowulf_mag10", "charges": [ 0, 0 ] },
+      { "item": "50beowulf_mag20", "prob": 50, "charges": [ 0, 0 ] }
     ]
   },
   {
+    "type": "item_group",
     "id": "nested_lewis",
-    "type": "item_group",
     "subtype": "collection",
-    "entries": [
-      {
-        "item": "lewis"
-      },
-      {
-        "item": "lewis47"
-      },
-      {
-        "item": "lewis47",
-        "prob": 50
-      },
-      {
-        "item": "lewis97",
-        "prob": 30
-      }
-    ]
+    "entries": [ { "item": "lewis" }, { "item": "lewis47" }, { "item": "lewis47", "prob": 50 }, { "item": "lewis97", "prob": 30 } ]
   },
   {
-    "id": "nested_kolibri",
     "type": "item_group",
+    "id": "nested_kolibri",
     "//": "Kolibri pistol with two magazines and 40 rounds of 2.7x9mm Kolibri ammo.",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "kolibri_pistol"
-      },
-      {
-        "item": "kolibri_mag",
-        "count": [
-          2,
-          2
-        ],
-        "charges": [
-          3,
-          6
-        ]
-      },
-      {
-        "item": "kolibri27",
-        "charges": [
-          40,
-          40
-        ]
-      }
+      { "item": "kolibri_pistol" },
+      { "item": "kolibri_mag", "count": [ 2, 2 ], "charges": [ 3, 6 ] },
+      { "item": "kolibri27", "charges": [ 40, 40 ] }
     ]
   },
   {
-    "id": "nested_kolibri_store",
     "type": "item_group",
+    "id": "nested_kolibri_store",
     "//": "Kolibri pistol, gun store display: unloaded, empty magazines, no loose ammo.",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "kolibri_pistol",
-        "charges": [
-          0,
-          0
-        ]
-      },
-      {
-        "item": "kolibri_mag",
-        "count": [
-          2,
-          2
-        ],
-        "charges": [
-          0,
-          0
-        ]
-      }
+      { "item": "kolibri_pistol", "charges": [ 0, 0 ] },
+      { "item": "kolibri_mag", "count": [ 2, 2 ], "charges": [ 0, 0 ] }
     ]
   },
   {
-    "id": "nested_widowmaker",
     "type": "item_group",
+    "id": "nested_widowmaker",
     "//": "The Widowmaker with one extra 7-round magazine and roughly 25 rounds of .551 Jericho ammo.",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "WMaker"
-      },
-      {
-        "item": "WMaker_551_mag7",
-        "charges": [
-          4,
-          7
-        ]
-      },
-      {
-        "item": "551J",
-        "charges": [
-          20,
-          30
-        ]
-      }
+      { "item": "WMaker" },
+      { "item": "WMaker_551_mag7", "charges": [ 4, 7 ] },
+      { "item": "551J", "charges": [ 20, 30 ] }
     ]
   },
   {
-    "id": "nested_jericho_carbine_kit",
     "type": "item_group",
+    "id": "nested_jericho_carbine_kit",
     "//": "Jericho carbine conversion kit with a 25-round magazine, plus a 25% chance of two additional 25-round magazines.",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "Jericho_carbine_kit"
-      },
-      {
-        "item": "WMaker_551_mag25",
-        "charges": [
-          13,
-          25
-        ]
-      },
-      {
-        "item": "WMaker_551_mag25",
-        "prob": 25,
-        "count": [
-          2,
-          2
-        ],
-        "charges": [
-          13,
-          25
-        ]
-      }
+      { "item": "Jericho_carbine_kit" },
+      { "item": "WMaker_551_mag25", "charges": [ 13, 25 ] },
+      { "item": "WMaker_551_mag25", "prob": 25, "count": [ 2, 2 ], "charges": [ 13, 25 ] }
     ]
   },
   {
-    "id": "nested_arash",
     "type": "item_group",
+    "id": "nested_arash",
     "//": "Arash 20mm rifle with a spare magazine and some 20x102mm ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "arash20mm",
-        "charges-min": 1,
-        "charges-max": 5
-      },
-      {
-        "item": "arash20mag"
-      },
-      {
-        "item": "arash20mag",
-        "prob": 50
-      },
-      {
-        "group": "on_hand_20mm"
-      }
+      { "item": "arash20mm", "charges-min": 1, "charges-max": 5 },
+      { "item": "arash20mag" },
+      { "item": "arash20mag", "prob": 50 },
+      { "group": "on_hand_20mm" }
     ]
   },
   {
-    "id": "nested_ash12",
     "type": "item_group",
+    "id": "nested_ash12",
     "//": "ASH-12 bullpup rifle with a spare magazine and some 12.7x55mm ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "ash12",
-        "charges-min": 1,
-        "charges-max": 20
-      },
-      {
-        "item": "ash12_mag"
-      },
-      {
-        "item": "ash12_mag",
-        "prob": 50
-      },
-      {
-        "group": "on_hand_12.7x55"
-      }
+      { "item": "ash12", "charges-min": 1, "charges-max": 20 },
+      { "item": "ash12_mag" },
+      { "item": "ash12_mag", "prob": 50 },
+      { "group": "on_hand_12.7x55" }
     ]
   },
   {
+    "type": "item_group",
     "id": "nested_pancor",
-    "type": "item_group",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "pancor_jackhammer",
-        "charges-min": 5,
-        "charges-max": 10
-      },
-      {
-        "item": "pancor_speedloader10"
-      },
-      {
-        "item": "pancor_speedloader10",
-        "prob": 50
-      }
+      { "item": "pancor_jackhammer", "charges-min": 5, "charges-max": 10 },
+      { "item": "pancor_speedloader10" },
+      { "item": "pancor_speedloader10", "prob": 50 }
     ]
   },
   {
+    "type": "item_group",
     "id": "nested_rsh12",
-    "type": "item_group",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "rsh12",
-        "charges-min": 3,
-        "charges-max": 5
-      },
-      {
-        "item": "rsh12_speedloader5"
-      },
-      {
-        "item": "rsh12_speedloader5",
-        "prob": 50
-      }
+      { "item": "rsh12", "charges-min": 3, "charges-max": 5 },
+      { "item": "rsh12_speedloader5" },
+      { "item": "rsh12_speedloader5", "prob": 50 }
     ]
   },
   {
-    "id": "nested_xm29",
     "type": "item_group",
+    "id": "nested_xm29",
     "subtype": "collection",
     "entries": [
-      {
-        "item": "xm29_oicw",
-        "charges-min": 0,
-        "charges-max": 0
-      },
-      {
-        "item": "stanag30",
-        "charges": [
-          15,
-          30
-        ]
-      },
-      {
-        "item": "stanag30",
-        "prob": 50,
-        "charges": [
-          15,
-          30
-        ]
-      },
-      {
-        "item": "223",
-        "charges-min": 60,
-        "charges-max": 90
-      },
-      {
-        "item": "20x28_he",
-        "charges-min": 6,
-        "charges-max": 12
-      }
+      { "item": "xm29_oicw", "charges-min": 0, "charges-max": 0 },
+      { "item": "stanag30", "charges": [ 15, 30 ] },
+      { "item": "stanag30", "prob": 50, "charges": [ 15, 30 ] },
+      { "item": "223", "charges-min": 60, "charges-max": 90 },
+      { "item": "20x28_he", "charges-min": 6, "charges-max": 12 }
     ]
   },
   {
-    "id": "nested_ssk950_110lb",
     "type": "item_group",
+    "id": "nested_ssk950_110lb",
     "//": "SSK .950 rifle, 110 lb version, with a few .950 JDJ rounds.",
     "subtype": "collection",
-    "entries": [
-      {
-        "item": "ssk950_110lb",
-        "charges-min": 0,
-        "charges-max": 1
-      },
-      {
-        "item": "950jdj",
-        "charges": [
-          3,
-          6
-        ]
-      }
-    ]
+    "entries": [ { "item": "ssk950_110lb", "charges-min": 0, "charges-max": 1 }, { "item": "950jdj", "charges": [ 3, 6 ] } ]
   },
   {
-    "id": "nested_ssk950_110lb_store",
     "type": "item_group",
+    "id": "nested_ssk950_110lb_store",
     "//": "SSK .950 rifle, 110 lb version, gun store display: unloaded, no loose ammo.",
     "subtype": "collection",
-    "entries": [
-      {
-        "item": "ssk950_110lb",
-        "charges": [
-          0,
-          0
-        ]
-      }
-    ]
+    "entries": [ { "item": "ssk950_110lb", "charges": [ 0, 0 ] } ]
   },
   {
-    "id": "nested_ssk950_50lb",
     "type": "item_group",
+    "id": "nested_ssk950_50lb",
     "//": "SSK .950 rifle, 50 lb version (rarer), with a few .950 JDJ rounds.",
     "subtype": "collection",
-    "entries": [
-      {
-        "item": "ssk950_50lb",
-        "charges-min": 0,
-        "charges-max": 1
-      },
-      {
-        "item": "950jdj",
-        "charges": [
-          3,
-          6
-        ]
-      }
-    ]
+    "entries": [ { "item": "ssk950_50lb", "charges-min": 0, "charges-max": 1 }, { "item": "950jdj", "charges": [ 3, 6 ] } ]
   },
   {
-    "id": "nested_ssk950_50lb_store",
     "type": "item_group",
+    "id": "nested_ssk950_50lb_store",
     "//": "SSK .950 rifle, 50 lb version, gun store display: unloaded, no loose ammo.",
     "subtype": "collection",
-    "entries": [
-      {
-        "item": "ssk950_50lb",
-        "charges": [
-          0,
-          0
-        ]
-      }
-    ]
+    "entries": [ { "item": "ssk950_50lb", "charges": [ 0, 0 ] } ]
   },
   {
-    "id": "nested_solothurn",
     "type": "item_group",
+    "id": "nested_solothurn",
     "//": "Solothurn S-18/1000 with a spare magazine and some 20x138mmB ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "solothurn_s18_1000",
-        "charges-min": 2,
-        "charges-max": 8
-      },
-      {
-        "item": "solothurn_mag10"
-      },
-      {
-        "item": "solothurn_mag10",
-        "prob": 50
-      },
-      {
-        "item": "20x138_ap",
-        "charges": [
-          10,
-          20
-        ]
-      },
-      {
-        "item": "20x138_he",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      }
+      { "item": "solothurn_s18_1000", "charges-min": 2, "charges-max": 8 },
+      { "item": "solothurn_mag10" },
+      { "item": "solothurn_mag10", "prob": 50 },
+      { "item": "20x138_ap", "charges": [ 10, 20 ] },
+      { "item": "20x138_he", "prob": 50, "charges": [ 5, 10 ] }
     ]
   },
   {
-    "id": "nested_ptrs41",
     "type": "item_group",
+    "id": "nested_ptrs41",
     "//": "PTRS-41 with spare en-bloc clips and some 14.5x114mm ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "ptrs41",
-        "charges-min": 3,
-        "charges-max": 5
-      },
-      {
-        "item": "ptrs41_clip"
-      },
-      {
-        "item": "ptrs41_clip"
-      },
-      {
-        "item": "ptrs41_clip",
-        "prob": 50
-      },
-      {
-        "item": "14.5x114_b32",
-        "charges": [
-          10,
-          20
-        ]
-      },
-      {
-        "item": "14.5x114_bs41",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      },
-      {
-        "item": "14.5x114_bzt",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      },
-      {
-        "item": "14.5x114_mdz",
-        "prob": 25,
-        "charges": [
-          3,
-          5
-        ]
-      }
+      { "item": "ptrs41", "charges-min": 3, "charges-max": 5 },
+      { "item": "ptrs41_clip" },
+      { "item": "ptrs41_clip" },
+      { "item": "ptrs41_clip", "prob": 50 },
+      { "item": "14.5x114_b32", "charges": [ 10, 20 ] },
+      { "item": "14.5x114_bs41", "prob": 50, "charges": [ 5, 10 ] },
+      { "item": "14.5x114_bzt", "prob": 50, "charges": [ 5, 10 ] },
+      { "item": "14.5x114_mdz", "prob": 25, "charges": [ 3, 5 ] }
     ]
   },
   {
-    "id": "nested_lahti",
     "type": "item_group",
+    "id": "nested_lahti",
     "//": "Lahti L-39 with ski mount, spare magazine and some 20x138mmB ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "lahti_l39",
-        "charges-min": 2,
-        "charges-max": 8
-      },
-      {
-        "item": "lahti_skis"
-      },
-      {
-        "item": "lahti_mag10"
-      },
-      {
-        "item": "lahti_mag10",
-        "prob": 50
-      },
-      {
-        "item": "20x138_ap",
-        "charges": [
-          10,
-          20
-        ]
-      },
-      {
-        "item": "20x138_he",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      }
+      { "item": "lahti_l39", "charges-min": 2, "charges-max": 8 },
+      { "item": "lahti_skis" },
+      { "item": "lahti_mag10" },
+      { "item": "lahti_mag10", "prob": 50 },
+      { "item": "20x138_ap", "charges": [ 10, 20 ] },
+      { "item": "20x138_he", "prob": 50, "charges": [ 5, 10 ] }
     ]
   },
   {
-    "id": "nested_solothurn_1100",
     "type": "item_group",
+    "id": "nested_solothurn_1100",
     "//": "Solothurn S-18/1100 with spare magazines and some 20x138mmB ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "solothurn_s18_1100",
-        "charges-min": 5,
-        "charges-max": 15
-      },
-      {
-        "item": "solothurn_mag10"
-      },
-      {
-        "item": "solothurn_mag20",
-        "prob": 50
-      },
-      {
-        "item": "20x138_ap",
-        "charges": [
-          20,
-          30
-        ]
-      },
-      {
-        "item": "20x138_he",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      }
+      { "item": "solothurn_s18_1100", "charges-min": 5, "charges-max": 15 },
+      { "item": "solothurn_mag10" },
+      { "item": "solothurn_mag20", "prob": 50 },
+      { "item": "20x138_ap", "charges": [ 20, 30 ] },
+      { "item": "20x138_he", "prob": 50, "charges": [ 5, 10 ] }
     ]
   },
   {
-    "id": "nested_ptrd41",
     "type": "item_group",
+    "id": "nested_ptrd41",
     "//": "PTRD-41 with some 14.5x114mm ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "ptrd41",
-        "charges-min": 1,
-        "charges-max": 1
-      },
-      {
-        "item": "14.5x114_b32",
-        "charges": [
-          10,
-          20
-        ]
-      },
-      {
-        "item": "14.5x114_bs41",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      },
-      {
-        "item": "14.5x114_bzt",
-        "prob": 50,
-        "charges": [
-          5,
-          10
-        ]
-      },
-      {
-        "item": "14.5x114_mdz",
-        "prob": 25,
-        "charges": [
-          3,
-          5
-        ]
-      }
+      { "item": "ptrd41", "charges-min": 1, "charges-max": 1 },
+      { "item": "14.5x114_b32", "charges": [ 10, 20 ] },
+      { "item": "14.5x114_bs41", "prob": 50, "charges": [ 5, 10 ] },
+      { "item": "14.5x114_bzt", "prob": 50, "charges": [ 5, 10 ] },
+      { "item": "14.5x114_mdz", "prob": 25, "charges": [ 3, 5 ] }
     ]
   },
   {
-    "id": "nested_wz35",
     "type": "item_group",
+    "id": "nested_wz35",
     "//": "kb ppanc wz. 35 with spare magazines and some 7.92x107mm DS ammo.",
     "subtype": "collection",
     "ammo": 100,
     "entries": [
-      {
-        "item": "wz35",
-        "charges-min": 2,
-        "charges-max": 4
-      },
-      {
-        "item": "wz35_mag4"
-      },
-      {
-        "item": "wz35_mag4"
-      },
-      {
-        "item": "wz35_mag4",
-        "prob": 50
-      },
-      {
-        "item": "7.92x107_ds",
-        "charges": [
-          12,
-          24
-        ]
-      }
+      { "item": "wz35", "charges-min": 2, "charges-max": 4 },
+      { "item": "wz35_mag4" },
+      { "item": "wz35_mag4" },
+      { "item": "wz35_mag4", "prob": 50 },
+      { "item": "7.92x107_ds", "charges": [ 12, 24 ] }
     ]
   }
 ]

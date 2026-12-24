@@ -3,48 +3,15 @@
     "result": "20x28_he",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "scrap",
-          2
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          10
-        ]
-      ],
-      [
-        [
-          "copper",
-          4
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          16
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "scrap", 2 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 4 ] ],
+      [ [ "chem_compositionb", 16 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   }

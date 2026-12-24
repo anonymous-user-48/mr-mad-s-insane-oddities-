@@ -3,91 +3,25 @@
     "result": "20x102",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
-    "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ]
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
+    "components": [ [ [ "20x102_casing", 1 ] ], [ [ "lgrifle_primer", 1 ] ], [ [ "gunpowder", 60 ] ], [ [ "copper", 16 ] ] ],
     "charges": 1
   },
   {
     "result": "20x102_ap",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "scrap",
-          2
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "scrap", 2 ] ]
     ],
     "charges": 1
   },
@@ -95,48 +29,15 @@
     "result": "20x102_ap_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "scrap",
-          2
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "scrap", 2 ] ]
     ],
     "charges": 1
   },
@@ -144,48 +45,15 @@
     "result": "20x102_incendiary",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "incendiary",
-          40
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "incendiary", 40 ] ]
     ],
     "charges": 1
   },
@@ -193,48 +61,15 @@
     "result": "20x102_incendiary_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "incendiary",
-          40
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "incendiary", 40 ] ]
     ],
     "charges": 1
   },
@@ -242,54 +77,16 @@
     "result": "20x102_explosive",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          32
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "chem_compositionb", 32 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   },
@@ -297,54 +94,16 @@
     "result": "20x102_explosive_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x102_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          60
-        ]
-      ],
-      [
-        [
-          "copper",
-          16
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          32
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "20x102_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 60 ] ],
+      [ [ "copper", 16 ] ],
+      [ [ "chem_compositionb", 32 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   }

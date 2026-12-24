@@ -3,9 +3,7 @@
     "id": "Anzio20mm",
     "copy-from": "rifle_base",
     "type": "GUN",
-    "name": {
-      "str_sp": "Anzio 20mm "
-    },
+    "name": { "str_sp": "Anzio 20mm " },
     "description": "A large 20mm anti-tank rifle.  Its large size, recoil, and noise is offset by its damage and range. surprisingly enough this is a civilian firearm.",
     "weight": "27215 g",
     "volume": "3500 ml",
@@ -14,42 +12,20 @@
     "material": "steel",
     "ammo": "20x102",
     "range": 145,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 120,
     "barrel_volume": "3450 ml",
-    "default_mods": [
-      "bipod",
-      "rifle_scope",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "default_mods": [ "bipod", "rifle_scope", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "magazine_well": "370 ml",
-    "magazines": [
-      [
-        "20x102",
-        [
-          "20x102mag"
-        ]
-      ]
-    ],
-    "flags": [
-      "NEVER_JAMS",
-      "MOUNTED_GUN"
-    ]
+    "magazines": [ [ "20x102", [ "20x102mag" ] ] ],
+    "flags": [ "NEVER_JAMS", "MOUNTED_GUN" ]
   },
   {
     "id": "arash20mm",
     "copy-from": "rifle_base",
     "type": "GUN",
-    "name": {
-      "str_sp": "Arash 20mm"
-    },
+    "name": { "str_sp": "Arash 20mm" },
     "description": "An Iranian semi-automatic anti-materiel rifle chambered in 20x102mm.  Fired standing with the gun resting on the shoulder like a rocket launcher, its magazine sits behind the shooter with a bullpup design, making reloading awkward.  Lighter and faster-firing than the Anzio, but harder to handle.",
     "weight": "20000 g",
     "volume": "3500 ml",
@@ -58,34 +34,15 @@
     "material": "steel",
     "ammo": "20x102",
     "range": 130,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 150,
     "durability": 7,
     "reload": 600,
     "barrel_volume": "2500 ml",
-    "default_mods": [
-      "bipod",
-      "rifle_scope",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "default_mods": [ "bipod", "rifle_scope", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "magazine_well": "500 ml",
-    "magazines": [
-      [
-        "20x102",
-        [
-          "arash20mag"
-        ]
-      ]
-    ],
-    "flags": [
-      "MOUNTED_GUN"
-    ]
+    "magazines": [ [ "20x102", [ "arash20mag" ] ] ],
+    "flags": [ "MOUNTED_GUN" ]
   }
 ]

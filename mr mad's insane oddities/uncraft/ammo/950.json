@@ -3,48 +3,15 @@
     "result": "950jdj",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "950jdj_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          70
-        ]
-      ],
-      [
-        [
-          "copper",
-          20
-        ]
-      ],
-      [
-        [
-          "scrap",
-          4
-        ]
-      ]
+      [ [ "950jdj_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 70 ] ],
+      [ [ "copper", 20 ] ],
+      [ [ "scrap", 4 ] ]
     ],
     "charges": 1
   },
@@ -52,48 +19,15 @@
     "result": "950jdj_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "950jdj_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          70
-        ]
-      ],
-      [
-        [
-          "copper",
-          20
-        ]
-      ],
-      [
-        [
-          "scrap",
-          4
-        ]
-      ]
+      [ [ "950jdj_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 70 ] ],
+      [ [ "copper", 20 ] ],
+      [ [ "scrap", 4 ] ]
     ],
     "charges": 1
   }

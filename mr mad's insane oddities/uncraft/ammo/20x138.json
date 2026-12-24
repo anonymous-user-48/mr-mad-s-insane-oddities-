@@ -3,48 +3,15 @@
     "result": "20x138_ap",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x138_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          80
-        ]
-      ],
-      [
-        [
-          "copper",
-          18
-        ]
-      ],
-      [
-        [
-          "scrap",
-          3
-        ]
-      ]
+      [ [ "20x138_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 80 ] ],
+      [ [ "copper", 18 ] ],
+      [ [ "scrap", 3 ] ]
     ],
     "charges": 1
   },
@@ -52,48 +19,15 @@
     "result": "20x138_ap_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x138_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          80
-        ]
-      ],
-      [
-        [
-          "copper",
-          18
-        ]
-      ],
-      [
-        [
-          "scrap",
-          3
-        ]
-      ]
+      [ [ "20x138_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 80 ] ],
+      [ [ "copper", 18 ] ],
+      [ [ "scrap", 3 ] ]
     ],
     "charges": 1
   },
@@ -101,54 +35,16 @@
     "result": "20x138_he",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x138_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          80
-        ]
-      ],
-      [
-        [
-          "copper",
-          18
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          48
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "20x138_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 80 ] ],
+      [ [ "copper", 18 ] ],
+      [ [ "chem_compositionb", 48 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   },
@@ -156,54 +52,16 @@
     "result": "20x138_he_reloaded",
     "type": "uncraft",
     "skill_used": "fabrication",
-    "skills_required": [
-      "gun",
-      1
-    ],
+    "skills_required": [ "gun", 1 ],
     "time": "15 s",
-    "qualities": [
-      {
-        "id": "PULL",
-        "level": 2
-      }
-    ],
+    "qualities": [ { "id": "PULL", "level": 2 } ],
     "components": [
-      [
-        [
-          "20x138_casing",
-          1
-        ]
-      ],
-      [
-        [
-          "lgrifle_primer",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          80
-        ]
-      ],
-      [
-        [
-          "copper",
-          18
-        ]
-      ],
-      [
-        [
-          "chem_compositionb",
-          48
-        ]
-      ],
-      [
-        [
-          "impact_fuze",
-          1
-        ]
-      ]
+      [ [ "20x138_casing", 1 ] ],
+      [ [ "lgrifle_primer", 1 ] ],
+      [ [ "gunpowder", 80 ] ],
+      [ [ "copper", 18 ] ],
+      [ [ "chem_compositionb", 48 ] ],
+      [ [ "impact_fuze", 1 ] ]
     ],
     "charges": 1
   }

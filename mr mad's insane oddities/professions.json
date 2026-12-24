@@ -5,16 +5,7 @@
     "name": "big bore prepper",
     "description": "Your bunker was the envy of every prepper forum, right up until the dead started pounding on the door. You held out as long as you could, but when the horde broke through, you made the call: you rigged the charges and blew the whole place, stockpile and all, to take them with it. Now it's rubble. You managed to walk out alive with the clothes on your back, your 20mm anti-tank rifle, and a handful of rounds you've counted a hundred times. Everyone else would call it a catastrophe. You'd call it a setback. and you'd still say you were prepared, just not for this.",
     "points": 6,
-    "skills": [
-      {
-        "level": 4,
-        "name": "gun"
-      },
-      {
-        "level": 4,
-        "name": "rifle"
-      }
-    ],
+    "skills": [ { "level": 4, "name": "gun" }, { "level": 4, "name": "rifle" } ],
     "items": {
       "both": {
         "items": [
@@ -30,37 +21,15 @@
           "molle_pack"
         ],
         "entries": [
-          {
-            "item": "ear_plugs",
-            "custom-flags": [
-              "no_auto_equip"
-            ]
-          },
-          {
-            "item": "knife_combat",
-            "container-item": "sheath"
-          },
-          {
-            "item": "20x102mag"
-          },
-          {
-            "item": "20x102",
-            "charges": 27
-          },
-          {
-            "item": "Anzio20mm",
-            "ammo-item": "20x102",
-            "charges": 3
-          }
+          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
+          { "item": "knife_combat", "container-item": "sheath" },
+          { "item": "20x102mag" },
+          { "item": "20x102", "charges": 27 },
+          { "item": "Anzio20mm", "ammo-item": "20x102", "charges": 3 }
         ]
       },
-      "male": [
-        "boxer_shorts"
-      ],
-      "female": [
-        "boy_shorts",
-        "sports_bra"
-      ]
+      "male": [ "boxer_shorts" ],
+      "female": [ "boy_shorts", "sports_bra" ]
     }
   },
   {
@@ -69,36 +38,14 @@
     "name": "Bionic Boxer",
     "description": "You were a prize fighter in the illegal underground augmented leagues, where banned bionics were the price of entry and back-alley clinics did the install work no sanctioned surgeon would touch.  Your myomer muscles, braced skeleton and adrenaline pump made you a champion in the cage, right up until the promoters started eating the audience.  Now the only bell that matters is the one that keeps you alive.",
     "points": 6,
-    "traits": [
-      "PROF_BOXER",
-      "GOODCARDIO"
-    ],
+    "traits": [ "PROF_BOXER", "GOODCARDIO" ],
     "skills": [
-      {
-        "level": 2,
-        "name": "swimming"
-      },
-      {
-        "level": 4,
-        "name": "melee"
-      },
-      {
-        "level": 5,
-        "name": "unarmed"
-      },
-      {
-        "level": 5,
-        "name": "dodge"
-      }
+      { "level": 2, "name": "swimming" },
+      { "level": 4, "name": "melee" },
+      { "level": 5, "name": "unarmed" },
+      { "level": 5, "name": "dodge" }
     ],
-    "CBMs": [
-      "bio_str_enhancer",
-      "bio_weight",
-      "bio_adrenaline",
-      "bio_painkiller",
-      "bio_metabolics",
-      "bio_power_storage"
-    ],
+    "CBMs": [ "bio_str_enhancer", "bio_weight", "bio_adrenaline", "bio_painkiller", "bio_metabolics", "bio_power_storage" ],
     "items": {
       "both": {
         "items": [
@@ -118,22 +65,10 @@
           "smart_phone",
           "wristwatch"
         ],
-        "entries": [
-          {
-            "item": "towel",
-            "custom-flags": [
-              "no_auto_equip"
-            ]
-          }
-        ]
+        "entries": [ { "item": "towel", "custom-flags": [ "no_auto_equip" ] } ]
       },
-      "male": [
-        "boxer_shorts"
-      ],
-      "female": [
-        "sports_bra",
-        "boy_shorts"
-      ]
+      "male": [ "boxer_shorts" ],
+      "female": [ "sports_bra", "boy_shorts" ]
     }
   },
   {
@@ -142,60 +77,20 @@
     "name": "Heavy Gunner",
     "description": "The Army built its heavy weapons teams around you, because you were the one soldier who could carry a Browning .50 and fire it from the hip like a rifle.  Your massive frame and military strength augmentations made you a walking weapons platform.  Command is gone, your team is gone, but Ma Deuce is still in your hands.",
     "points": 8,
-    "traits": [
-      "PROF_MILITARY",
-      "MASSIVE_FRAME"
-    ],
-    "forbidden_traits": [
-      "SMALL",
-      "SMALL_OK",
-      "SMALL2"
-    ],
+    "traits": [ "PROF_MILITARY", "MASSIVE_FRAME" ],
+    "forbidden_traits": [ "SMALL", "SMALL_OK", "SMALL2" ],
     "skills": [
-      {
-        "level": 2,
-        "name": "swimming"
-      },
-      {
-        "level": 2,
-        "name": "firstaid"
-      },
-      {
-        "level": 5,
-        "name": "gun"
-      },
-      {
-        "level": 5,
-        "name": "rifle"
-      },
-      {
-        "level": 3,
-        "name": "melee"
-      },
-      {
-        "level": 2,
-        "name": "dodge"
-      },
-      {
-        "level": 2,
-        "name": "throw"
-      },
-      {
-        "level": 2,
-        "name": "survival"
-      },
-      {
-        "level": 2,
-        "name": "mechanics"
-      }
+      { "level": 2, "name": "swimming" },
+      { "level": 2, "name": "firstaid" },
+      { "level": 5, "name": "gun" },
+      { "level": 5, "name": "rifle" },
+      { "level": 3, "name": "melee" },
+      { "level": 2, "name": "dodge" },
+      { "level": 2, "name": "throw" },
+      { "level": 2, "name": "survival" },
+      { "level": 2, "name": "mechanics" }
     ],
-    "CBMs": [
-      "bio_str_enhancer",
-      "bio_weight",
-      "bio_adrenaline",
-      "bio_metabolics",
-      "bio_power_storage"
-    ],
+    "CBMs": [ "bio_str_enhancer", "bio_weight", "bio_adrenaline", "bio_metabolics", "bio_power_storage" ],
     "items": {
       "both": {
         "items": [
@@ -213,48 +108,17 @@
           "molle_pack"
         ],
         "entries": [
-          {
-            "item": "ballistic_vest_esapi"
-          },
-          {
-            "item": "ceramic_ballistic_plate"
-          },
-          {
-            "custom-flags": [
-              "no_auto_equip"
-            ],
-            "item": "ear_plugs"
-          },
-          {
-            "container-item": "sheath",
-            "item": "knife_combat"
-          },
-          {
-            "ammo-item": "50bmg",
-            "charges": 100,
-            "custom-flags": [
-              "auto_wield"
-            ],
-            "item": "m2browning"
-          },
-          {
-            "ammo-item": "50bmg",
-            "charges": 50,
-            "item": "belt50"
-          },
-          {
-            "item": "bandages",
-            "count": 2
-          }
+          { "item": "ballistic_vest_esapi" },
+          { "item": "ceramic_ballistic_plate" },
+          { "custom-flags": [ "no_auto_equip" ], "item": "ear_plugs" },
+          { "container-item": "sheath", "item": "knife_combat" },
+          { "ammo-item": "50bmg", "charges": 100, "custom-flags": [ "auto_wield" ], "item": "m2browning" },
+          { "ammo-item": "50bmg", "charges": 50, "item": "belt50" },
+          { "item": "bandages", "count": 2 }
         ]
       },
-      "male": [
-        "boxer_shorts"
-      ],
-      "female": [
-        "boy_shorts",
-        "sports_bra"
-      ]
+      "male": [ "boxer_shorts" ],
+      "female": [ "boy_shorts", "sports_bra" ]
     }
   }
 ]

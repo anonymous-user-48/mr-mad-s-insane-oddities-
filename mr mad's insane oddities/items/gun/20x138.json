@@ -3,9 +3,7 @@
     "id": "solothurn_s18_1000",
     "copy-from": "rifle_base",
     "type": "GUN",
-    "name": {
-      "str_sp": "Solothurn S-18/1000"
-    },
+    "name": { "str_sp": "Solothurn S-18/1000" },
     "description": "A Swiss/German semi-automatic 20mm anti-tank rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 117 pounds empty and over two metres long, with a side-mounted 10-round magazine and a hand crank to cock it.",
     "weight": "53500 g",
     "volume": "6500 ml",
@@ -13,154 +11,57 @@
     "price_postapoc": "140 USD",
     "to_hit": -6,
     "bashing": 24,
-    "material": [
-      "steel",
-      "wood"
-    ],
+    "material": [ "steel", "wood" ],
     "color": "dark_gray",
     "ammo": "20x138",
     "range": 140,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 90,
     "handling": 25,
     "durability": 8,
     "reload": 800,
     "barrel_volume": "4500 ml",
-    "default_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "default_mods": [ "bipod", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "magazine_well": "600 ml",
-    "magazines": [
-      [
-        "20x138",
-        [
-          "solothurn_mag10",
-          "solothurn_mag20"
-        ]
-      ]
-    ],
-    "valid_mod_locations": [
-      [
-        "accessories",
-        2
-      ],
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "rail",
-        1
-      ],
-      [
-        "sights",
-        1
-      ],
-      [
-        "sling",
-        1
-      ],
-      [
-        "stock",
-        1
-      ]
-    ],
-    "flags": [
-      "MOUNTED_GUN"
-    ]
+    "magazines": [ [ "20x138", [ "solothurn_mag10", "solothurn_mag20" ] ] ],
+    "valid_mod_locations": [ [ "accessories", 2 ], [ "mechanism", 4 ], [ "rail", 1 ], [ "sights", 1 ], [ "sling", 1 ], [ "stock", 1 ] ],
+    "flags": [ "MOUNTED_GUN" ]
   },
   {
     "id": "lahti_l39",
     "copy-from": "rifle_base",
     "type": "GUN",
-    "name": {
-      "str_sp": "Lahti L-39"
-    },
+    "name": { "str_sp": "Lahti L-39" },
     "description": "A Finnish semi-automatic 20mm anti-tank rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 109 pounds empty and over two metres long, with a top-mounted 10-round magazine and a dual bipod, it must be fired mounted or prone.  Without its ski mount it is extremely unwieldy even then; attach the skis to shoot it properly.",
-    "flags": [
-      "MOUNTED_GUN"
-    ],
+    "flags": [ "MOUNTED_GUN" ],
     "weight": "49500 g",
     "volume": "6500 ml",
     "price": "15000 USD",
     "price_postapoc": "130 USD",
     "to_hit": -6,
     "bashing": 24,
-    "material": [
-      "steel",
-      "wood"
-    ],
+    "material": [ "steel", "wood" ],
     "color": "dark_gray",
     "ammo": "20x138",
     "range": 135,
-    "ranged_damage": {
-      "damage_type": "bullet",
-      "amount": -5
-    },
+    "ranged_damage": { "damage_type": "bullet", "amount": -5 },
     "dispersion": 450,
     "handling": 2,
     "durability": 8,
     "reload": 900,
     "barrel_volume": "4500 ml",
-    "default_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
-    "built_in_mods": [
-      "bipod",
-      "muzzle_brake"
-    ],
+    "default_mods": [ "bipod", "muzzle_brake" ],
+    "built_in_mods": [ "bipod", "muzzle_brake" ],
     "magazine_well": "600 ml",
-    "magazines": [
-      [
-        "20x138",
-        [
-          "lahti_mag10"
-        ]
-      ]
-    ],
-    "valid_mod_locations": [
-      [
-        "accessories",
-        2
-      ],
-      [
-        "mechanism",
-        4
-      ],
-      [
-        "rail",
-        1
-      ],
-      [
-        "sights",
-        1
-      ],
-      [
-        "sling",
-        1
-      ],
-      [
-        "stock",
-        1
-      ]
-    ]
+    "magazines": [ [ "20x138", [ "lahti_mag10" ] ] ],
+    "valid_mod_locations": [ [ "accessories", 2 ], [ "mechanism", 4 ], [ "rail", 1 ], [ "sights", 1 ], [ "sling", 1 ], [ "stock", 1 ] ]
   },
   {
     "id": "solothurn_s18_1100",
     "copy-from": "solothurn_s18_1000",
     "type": "GUN",
-    "name": {
-      "str_sp": "Solothurn S-18/1100"
-    },
+    "name": { "str_sp": "Solothurn S-18/1100" },
     "description": "A Swiss/German selective-fire 20mm anti-tank and anti-aircraft rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 121 pounds empty and over two metres long, with a side-mounted magazine and a hand crank to cock it, it can fire semi-automatic or full-automatic from a mounted position.",
     "weight": "54700 g",
     "price": "25000 USD",
@@ -168,26 +69,7 @@
     "range": 135,
     "dispersion": 95,
     "handling": 20,
-    "modes": [
-      [
-        "DEFAULT",
-        "semi",
-        1
-      ],
-      [
-        "AUTO",
-        "auto",
-        3
-      ]
-    ],
-    "magazines": [
-      [
-        "20x138",
-        [
-          "solothurn_mag20",
-          "solothurn_mag10"
-        ]
-      ]
-    ]
+    "modes": [ [ "DEFAULT", "semi", 1 ], [ "AUTO", "auto", 3 ] ],
+    "magazines": [ [ "20x138", [ "solothurn_mag20", "solothurn_mag10" ] ] ]
   }
 ]

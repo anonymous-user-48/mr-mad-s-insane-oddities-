@@ -2,73 +2,21 @@
   {
     "type": "mutation",
     "id": "MASSIVE_FRAME",
-    "name": {
-      "str": "Massive Frame"
-    },
+    "name": { "str": "Massive Frame" },
     "points": 4,
     "visibility": 4,
     "mixed_effect": true,
     "description": "Your body has grown on a scale most people never reach: huge, broad, and dense with muscle (Strength +4).  Ordinary clothing and armor still fit, if snugly, and you can fire heavy weapons from the hip without mounting them.  You gain 15% to all hit points and can carry more, but your sheer bulk gets in the way (+10 torso, arm, and leg encumbrance) and hauling it around tires you faster.",
-    "types": [
-      "SIZE"
-    ],
-    "prereqs": [
-      "LARGE",
-      "LARGE_OK"
-    ],
-    "prereqs2": [
-      "STR_UP_3",
-      "STR_UP_4"
-    ],
-    "threshreq": [
-      "THRESH_URSINE",
-      "THRESH_CATTLE",
-      "THRESH_RAPTOR",
-      "THRESH_CHIMERA"
-    ],
-    "leads_to": [
-      "MUT_TOUGH"
-    ],
-    "category": [
-      "URSINE",
-      "CATTLE",
-      "RAPTOR",
-      "CHIMERA"
-    ],
-    "mut_enchantments": [
-      {
-        "values": [
-          {
-            "add": 4,
-            "value": "STRENGTH_PERMANENT"
-          }
-        ]
-      }
-    ],
+    "types": [ "SIZE" ],
+    "prereqs": [ "LARGE", "LARGE_OK" ],
+    "prereqs2": [ "STR_UP_3", "STR_UP_4" ],
+    "threshreq": [ "THRESH_URSINE", "THRESH_CATTLE", "THRESH_RAPTOR", "THRESH_CHIMERA" ],
+    "leads_to": [ "MUT_TOUGH" ],
+    "category": [ "URSINE", "CATTLE", "RAPTOR", "CHIMERA" ],
+    "mut_enchantments": [ { "values": [ { "add": 4, "value": "STRENGTH_PERMANENT" } ] } ],
     "hp_modifier": 0.15,
     "fatigue_modifier": 0.15,
-    "encumbrance_always": [
-      [
-        "torso",
-        10
-      ],
-      [
-        "arm_l",
-        10
-      ],
-      [
-        "arm_r",
-        10
-      ],
-      [
-        "leg_l",
-        10
-      ],
-      [
-        "leg_r",
-        10
-      ]
-    ],
+    "encumbrance_always": [ [ "torso", 10 ], [ "arm_l", 10 ], [ "arm_r", 10 ], [ "leg_l", 10 ], [ "leg_r", 10 ] ],
     "weight_capacity_modifier": 1.1,
     "body_size": "HUGE"
   }

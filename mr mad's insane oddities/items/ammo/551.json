@@ -66,7 +66,12 @@
     "type": "AMMO",
     "name": { "str": ".551 Jericho, handmade" },
     "description": "Hand-loaded .551 Jericho ammunition.  A massive handgun cartridge reloaded with a fresh bullet and powder charge.  Favored by heavy weapons specialists and collectors of exotic firearms.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -75,7 +80,12 @@
     "type": "AMMO",
     "name": { "str": ".551 Jericho AP, handmade" },
     "description": "Hand-loaded .551 Jericho ammunition with a hardened steel penetrator core.  Designed to punch through body armor at the cost of some damage.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -84,7 +94,12 @@
     "type": "AMMO",
     "name": { "str": ".551 Jericho +P, handmade" },
     "description": "Hand-loaded overpressure .551 Jericho ammunition.  The increased velocity gives more damage and armor penetration at the cost of higher recoil.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -93,7 +108,12 @@
     "type": "AMMO",
     "name": { "str": ".551 Jericho explosive, handmade" },
     "description": "Hand-loaded .551 Jericho ammunition with a small explosive charge in the bullet.  The bullet trades some of its punch for a blast on impact.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

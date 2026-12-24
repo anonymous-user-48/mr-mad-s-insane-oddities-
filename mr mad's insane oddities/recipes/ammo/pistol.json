@@ -45,7 +45,13 @@
     "charges": 1,
     "reversible": true,
     "using": [ [ "bullet_forming", 6 ], [ "ammo_bullet", 5 ] ],
-    "components": [ [ [ "551_casing", 1 ] ], [ [ "lgpistol_primer", 1 ] ], [ [ "gunpowder", 10 ] ], [ [ "copper", 3 ] ], [ [ "scrap", 1 ] ] ]
+    "components": [
+      [ [ "551_casing", 1 ] ],
+      [ [ "lgpistol_primer", 1 ] ],
+      [ [ "gunpowder", 10 ] ],
+      [ [ "copper", 3 ] ],
+      [ [ "scrap", 1 ] ]
+    ]
   },
   {
     "result": "551J_p_reloaded",
@@ -93,46 +99,13 @@
     "subcategory": "CSC_AMMO_PISTOL",
     "skill_used": "fabrication",
     "difficulty": 3,
-    "skills_required": [
-      "gun",
-      2
-    ],
+    "skills_required": [ "gun", 2 ],
     "time": "1 m",
-    "batch_time_factors": [
-      60,
-      5
-    ],
-    "book_learn": [
-      [
-        "recipe_bullets",
-        1
-      ]
-    ],
+    "batch_time_factors": [ 60, 5 ],
+    "book_learn": [ [ "recipe_bullets", 1 ] ],
     "charges": 1,
     "reversible": true,
-    "using": [
-      [
-        "bullet_forming",
-        2
-      ],
-      [
-        "ammo_bullet",
-        1
-      ]
-    ],
-    "components": [
-      [
-        [
-          "plastic_chunk",
-          1
-        ]
-      ],
-      [
-        [
-          "gunpowder",
-          2
-        ]
-      ]
-    ]
+    "using": [ [ "bullet_forming", 2 ], [ "ammo_bullet", 1 ] ],
+    "components": [ [ [ "plastic_chunk", 1 ] ], [ [ "gunpowder", 2 ] ] ]
   }
 ]

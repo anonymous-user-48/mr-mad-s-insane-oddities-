@@ -3,25 +3,13 @@
     "type": "effect_type",
     "id": "pkill4",
     "pkill_addict_reduces": true,
-    "base_mods": {
-      "pkill_tick": [
-        1
-      ],
-      "pkill_min": [
-        10
-      ],
-      "pkill_max_val": [
-        100
-      ]
-    },
+    "base_mods": { "pkill_tick": [ 1 ], "pkill_min": [ 10 ], "pkill_max_val": [ 100 ] },
     "blood_analysis_description": "Extreme Painkiller"
   },
   {
     "type": "effect_type",
     "id": "fuckit_high",
-    "name": [
-      "FUCKIT Rush"
-    ],
+    "name": [ "FUCKIT Rush" ],
     "desc": [
       "Amphetamines, caffeine, sugar and potato spirit are having a knife fight in your bloodstream, and you are winning. Pain is a rumor. Sleep is cancelled."
     ],
@@ -30,59 +18,21 @@
     "rating": "good",
     "max_intensity": 1,
     "morale": "morale_high",
-    "base_mods": {
-      "morale": [
-        150
-      ],
-      "speed_mod": [
-        35
-      ],
-      "str_mod": [
-        3
-      ],
-      "dex_mod": [
-        4
-      ]
-    },
+    "base_mods": { "morale": [ 150 ], "speed_mod": [ 35 ], "str_mod": [ 3 ], "dex_mod": [ 4 ] },
     "blood_analysis_description": "Intoxicant: Amphetamine",
-    "effects_on_remove": [
-      {
-        "effect_type": "fuckit_crash",
-        "duration": "2 h"
-      }
-    ]
+    "effects_on_remove": [ { "effect_type": "fuckit_crash", "duration": "2 h" } ]
   },
   {
     "type": "effect_type",
     "id": "fuckit_crash",
-    "name": [
-      "FUCKIT Crash"
-    ],
-    "desc": [
-      "The FUCKIT has worn off. You are ravenously hungry, exhausted, and everything hurts again."
-    ],
+    "name": [ "FUCKIT Crash" ],
+    "desc": [ "The FUCKIT has worn off. You are ravenously hungry, exhausted, and everything hurts again." ],
     "rating": "bad",
     "apply_message": "The FUCKIT wears off all at once. You are starving.",
     "remove_message": "The FUCKIT crash finally passes.",
-    "base_mods": {
-      "morale": [
-        -50
-      ],
-      "speed_mod": [
-        -20
-      ]
-    },
+    "base_mods": { "morale": [ -50 ], "speed_mod": [ -20 ] },
     "morale": "morale_fuckit_crash",
-    "base_enchantments": [
-      {
-        "values": [
-          {
-            "value": "METABOLISM",
-            "multiply": 4.0
-          }
-        ]
-      }
-    ]
+    "base_enchantments": [ { "values": [ { "value": "METABOLISM", "multiply": 4.0 } ] } ]
   },
   {
     "type": "morale_type",

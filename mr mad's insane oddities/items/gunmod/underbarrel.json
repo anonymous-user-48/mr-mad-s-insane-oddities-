@@ -2,25 +2,17 @@
   {
     "id": "u_sniper",
     "type": "GUNMOD",
-    "name": {
-      "str": "underbarrel ulr mini .50 bmg"
-    },
+    "name": { "str": "underbarrel ulr mini .50 bmg" },
     "description": "this ungodly attachment allows you to mount a sniper rifle under your primary weapon. ",
     "weight": "1500 g",
     "volume": "750 ml",
     "price": "4597 USD",
     "price_postapoc": "120 USD",
-    "material": [
-      "steel"
-    ],
+    "material": [ "steel" ],
     "symbol": ":",
     "color": "light_red",
     "location": "underbarrel",
-    "mod_target_category": [
-      [
-        "RIFLES"
-      ]
-    ],
+    "mod_target_category": [ [ "RIFLES" ] ],
     "gun_data": {
       "ammo": "50",
       "skill": "rifle",
@@ -28,27 +20,15 @@
       "range": 80,
       "durability": 10,
       "clip_size": 1,
-      "modes": [
-        [
-          "DEFAULT",
-          "single",
-          1
-        ]
-      ]
+      "modes": [ [ "DEFAULT", "single", 1 ] ]
     },
-    "flags": [
-      "RELOAD_ONE"
-    ]
+    "flags": [ "RELOAD_ONE" ]
   },
   {
     "id": "xm29_he_module",
-    "weapon_category": [
-      "GRENADE_LAUNCHERS"
-    ],
+    "weapon_category": [ "GRENADE_LAUNCHERS" ],
     "type": "GUNMOD",
-    "name": {
-      "str": "XM29 20mm HE module"
-    },
+    "name": { "str": "XM29 20mm HE module" },
     "description": "The integrated 20mm grenade launcher of the XM29 OICW. Holds six 20x28mm grenades. It's irremovable.",
     "weight": "2500 g",
     "volume": "0 ml",
@@ -56,29 +36,12 @@
     "integral_weight": "2500 g",
     "price": "0 cent",
     "price_postapoc": "0 cent",
-    "material": [
-      "steel",
-      "plastic"
-    ],
+    "material": [ "steel", "plastic" ],
     "symbol": ":",
     "color": "light_red",
     "location": "underbarrel",
-    "mod_target_category": [
-      [
-        "RIFLES"
-      ]
-    ],
-    "gun_data": {
-      "ammo": "20x28",
-      "skill": "launcher",
-      "dispersion": 200,
-      "durability": 8,
-      "clip_size": 6
-    },
-    "flags": [
-      "NEVER_JAMS",
-      "RELOAD_EJECT",
-      "IRREMOVABLE"
-    ]
+    "mod_target_category": [ [ "RIFLES" ] ],
+    "gun_data": { "ammo": "20x28", "skill": "launcher", "dispersion": 200, "durability": 8, "clip_size": 6 },
+    "flags": [ "NEVER_JAMS", "RELOAD_EJECT", "IRREMOVABLE" ]
   }
 ]

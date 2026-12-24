@@ -3,9 +3,7 @@
     "id": "solothurn_mag10",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
-    "name": {
-      "str": "Solothurn magazine"
-    },
+    "name": { "str": "Solothurn magazine" },
     "description": "10-round side-mounted box magazine for a Solothurn S-18/1000 20mm anti-tank rifle.",
     "weight": "1800 g",
     "volume": "2200 ml",
@@ -18,17 +16,13 @@
     "capacity": 10,
     "reliability": 8,
     "reload_time": 500,
-    "flags": [
-      "MAG_BULKY"
-    ]
+    "flags": [ "MAG_BULKY" ]
   },
   {
     "id": "lahti_mag10",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
-    "name": {
-      "str": "Lahti magazine"
-    },
+    "name": { "str": "Lahti magazine" },
     "description": "10-round top-mounted box magazine for a Lahti L-39 20mm anti-tank rifle.  It does not fit the Solothurn S-18/1000.",
     "weight": "1900 g",
     "volume": "2200 ml",
@@ -41,17 +35,13 @@
     "capacity": 10,
     "reliability": 8,
     "reload_time": 500,
-    "flags": [
-      "MAG_BULKY"
-    ]
+    "flags": [ "MAG_BULKY" ]
   },
   {
     "id": "solothurn_mag20",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
-    "name": {
-      "str": "FlaK 30 magazine"
-    },
+    "name": { "str": "FlaK 30 magazine" },
     "description": "20-round side-mounted box magazine for a 2 cm FlaK 30 anti-aircraft gun.  It also fits the Solothurn S-18/1000 and S-18/1100 anti-tank rifles, which share its magazine well dimensions.",
     "weight": "2800 g",
     "volume": "4000 ml",
@@ -64,8 +54,6 @@
     "capacity": 20,
     "reliability": 7,
     "reload_time": 700,
-    "flags": [
-      "MAG_BULKY"
-    ]
+    "flags": [ "MAG_BULKY" ]
   }
 ]

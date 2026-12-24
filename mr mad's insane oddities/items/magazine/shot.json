@@ -2,9 +2,7 @@
   {
     "id": "pancor_speedloader10",
     "type": "MAGAZINE",
-    "name": {
-      "str": "Jackhammer 10-round speedloader"
-    },
+    "name": { "str": "Jackhammer 10-round speedloader" },
     "description": "A speedloader made for the experimental cylinder Jackhammer. Holds 10 rounds of 12 gauge in its cylinder pattern, for reloading the whole cylinder at once.",
     "weight": "400 g",
     "volume": "750 ml",
@@ -16,8 +14,6 @@
     "ammo_type": "shot",
     "capacity": 10,
     "reload_time": 300,
-    "flags": [
-      "SPEEDLOADER"
-    ]
+    "flags": [ "SPEEDLOADER" ]
   }
 ]

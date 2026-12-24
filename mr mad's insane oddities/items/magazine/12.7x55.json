@@ -3,9 +3,7 @@
     "id": "ash12_mag",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
-    "name": {
-      "str": "ASH-12 20-round magazine"
-    },
+    "name": { "str": "ASH-12 20-round magazine" },
     "description": "A 20-round steel box magazine for the ASH-12 bullpup rifle.",
     "weight": "450 g",
     "volume": "800 ml",
@@ -17,16 +15,12 @@
     "ammo_type": "12.7x55",
     "capacity": 20,
     "reliability": 8,
-    "flags": [
-      "MAG_COMPACT"
-    ]
+    "flags": [ "MAG_COMPACT" ]
   },
   {
     "id": "rsh12_speedloader5",
     "type": "MAGAZINE",
-    "name": {
-      "str": "RSh-12 5-round speedloader"
-    },
+    "name": { "str": "RSh-12 5-round speedloader" },
     "description": "A speedloader that holds 5 rounds of 12.7x55mm in the RSh-12's cylinder pattern.",
     "weight": "150 g",
     "volume": "300 ml",
@@ -38,8 +32,6 @@
     "ammo_type": "12.7x55",
     "capacity": 5,
     "reload_time": 250,
-    "flags": [
-      "SPEEDLOADER"
-    ]
+    "flags": [ "SPEEDLOADER" ]
   }
 ]

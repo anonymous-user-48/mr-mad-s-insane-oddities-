@@ -3,9 +3,7 @@
     "id": "ptrs41_clip",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
-    "name": {
-      "str": "PTRS-41 clip"
-    },
+    "name": { "str": "PTRS-41 clip" },
     "description": "A five-round en-bloc clip for a PTRS-41 anti-tank rifle.  The whole clip is loaded into the receiver and ejected when empty, like a giant M1 Garand clip.",
     "weight": "150 g",
     "volume": "1000 ml",
@@ -18,8 +16,6 @@
     "capacity": 5,
     "reliability": 8,
     "reload_time": 300,
-    "flags": [
-      "MAG_EJECT"
-    ]
+    "flags": [ "MAG_EJECT" ]
   }
 ]

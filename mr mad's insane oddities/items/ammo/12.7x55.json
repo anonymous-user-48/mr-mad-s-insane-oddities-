@@ -64,7 +64,12 @@
     "type": "AMMO",
     "name": { "str": "12.7x55mm, handmade" },
     "description": "Hand-loaded 12.7x55mm ammunition.  A heavy subsonic round reloaded with a fresh bullet and powder charge.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -73,7 +78,12 @@
     "type": "AMMO",
     "name": { "str": "12.7x55mm AP, handmade" },
     "description": "Hand-loaded 12.7x55mm armor-piercing ammunition with a hardened penetrator core.  It trades some of its raw damage for much better armor penetration.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -82,7 +92,12 @@
     "type": "AMMO",
     "name": { "str": "12.7x55mm incendiary, handmade" },
     "description": "Hand-loaded 12.7x55mm incendiary ammunition.  The bullet carries a small incendiary charge that can set flammable targets alight.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   },
   {
@@ -91,7 +106,12 @@
     "type": "AMMO",
     "name": { "str": "12.7x55mm explosive, handmade" },
     "description": "Hand-loaded 12.7x55mm explosive ammunition.  The bullet carries a small explosive charge that detonates on impact, trading some of its punch for a blast.",
-    "proportional": { "price": 0.7, "price_postapoc": 0.7, "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 }, "dispersion": 1.1 },
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": { "damage_type": "bullet", "amount": 0.9, "armor_penetration": 0.6 },
+      "dispersion": 1.1
+    },
     "extend": { "effects": [ "RECYCLED" ] }
   }
 ]

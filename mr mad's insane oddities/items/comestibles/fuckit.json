@@ -2,17 +2,13 @@
   {
     "type": "GENERIC",
     "id": "fuckit_energy_drink_sealed",
-    "name": {
-      "str": "sealed can of FUCKIT"
-    },
+    "name": { "str": "sealed can of FUCKIT" },
     "description": "A sealed 230ml can of FUCKIT energy drink. The label instructs: remove tab to activate FASTCOOL, allow five seconds for cooling, open can. You won't regret a thing. Activate it to chill it before drinking.",
     "weight": "242 g",
     "volume": "230 ml",
     "price": "25 USD",
     "price_postapoc": "20 USD",
-    "material": [
-      "junk"
-    ],
+    "material": [ "junk" ],
     "symbol": "~",
     "color": "dark_green",
     "category": "drugs",
@@ -26,17 +22,13 @@
   {
     "type": "COMESTIBLE",
     "id": "fuckit_energy_drink",
-    "name": {
-      "str": "can of cold FUCKIT"
-    },
+    "name": { "str": "can of cold FUCKIT" },
     "description": "A 230ml can of FUCKIT energy drink, ice-cold from its FASTCOOL tab: water, corn syrup, coffee extract, salt, potato spirit (13% ABV), amphetamine sulfate, apple solids, flavouring, emulsifiers and preservatives. The label warns that amphetamines are highly addictive, recommends a daily intake of one tenth of a can, and promises you won't regret a thing.",
     "weight": "242 g",
     "volume": "230 ml",
     "price": "25 USD",
     "price_postapoc": "20 USD",
-    "material": [
-      "junk"
-    ],
+    "material": [ "junk" ],
     "primary_material": "water",
     "symbol": "~",
     "color": "dark_green",
@@ -53,23 +45,11 @@
     "fatigue_mod": 300,
     "addiction_potential": 60,
     "addiction_type": "amphetamine",
-    "flags": [
-      "EATEN_COLD",
-      "NO_COOKING_BUFF"
-    ],
+    "flags": [ "EATEN_COLD", "NO_COOKING_BUFF" ],
     "use_action": {
       "type": "consume_drug",
       "activation_message": "You crack the frosted can and chug the FUCKIT. You won't regret a thing.",
-      "effects": [
-        {
-          "id": "fuckit_high",
-          "duration": "4 h"
-        },
-        {
-          "id": "pkill4",
-          "duration": "4 h"
-        }
-      ]
+      "effects": [ { "id": "fuckit_high", "duration": "4 h" }, { "id": "pkill4", "duration": "4 h" } ]
     }
   }
 ]

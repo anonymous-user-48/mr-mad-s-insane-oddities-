@@ -1,5 +1,5 @@
 [
-{
+  {
     "id": "lewis47",
     "looks_like": "stanag30",
     "type": "MAGAZINE",
@@ -20,7 +20,6 @@
     "reload_time": 200,
     "flags": [ "MAG_BULKY" ]
   },
-
   {
     "id": "lewis97",
     "looks_like": "stanag30",
