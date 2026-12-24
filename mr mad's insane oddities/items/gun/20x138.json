@@ -83,7 +83,7 @@
     "name": {
       "str_sp": "Lahti L-39"
     },
-    "description": "A Finnish semi-automatic 20mm anti-tank rifle from the Second World War, chambered in 20x138mmB Long Solothurn and nicknamed the Elephant Gun.  At 109 pounds empty and over two metres long, with a top-mounted 10-round magazine and a dual bipod, it must be fired mounted or prone.  Without its ski mount it is extremely unwieldy even then; attach the skis to shoot it properly.",
+    "description": "A Finnish semi-automatic 20mm anti-tank rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 109 pounds empty and over two metres long, with a top-mounted 10-round magazine and a dual bipod, it must be fired mounted or prone.  Without its ski mount it is extremely unwieldy even then; attach the skis to shoot it properly.",
     "flags": [
       "MOUNTED_GUN"
     ],
