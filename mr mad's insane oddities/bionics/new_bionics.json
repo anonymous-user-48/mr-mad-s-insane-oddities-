@@ -1,5 +1,5 @@
 [
-{
+  {
     "id": "bio_nl_laser_reader",
     "type": "bionic",
     "name": { "str": "Laser-Assisted Reading Device" },
@@ -20,7 +20,7 @@
       }
     ]
   },
-{
+  {
     "id": "bio_nl_laser_reader",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -31,7 +31,7 @@
     "weight": "100 g",
     "difficulty": 4
   },
-{
+  {
     "id": "bio_taser",
     "type": "bionic",
     "name": { "str": "Super Stun Gun" },
@@ -42,7 +42,7 @@
     "points": 2,
     "flags": [ "BIONIC_GUN" ]
   },
-{
+  {
     "id": "bio_taser_gun",
     "type": "GUN",
     "weapon_category": [ "ENERGY_WEAPONS" ],
@@ -62,7 +62,7 @@
     "ammo_effects": [ "NO_PENETRATE_OBSTACLES", "LARGE_BEANBAG" ],
     "flags": [ "NEVER_JAMS", "NO_DROP", "NO_UNWIELD", "TRADER_AVOID" ]
   },
-{
+  {
     "id": "bio_taser",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -73,36 +73,13 @@
     "weight": "400 g",
     "difficulty": 5
   },
-{
-    "id": "bio_electrokit",
-    "type": "bionic",
-    "name": { "str": "Integrated Circuitry Toolset" },
-    "description": "Your fingers and forearms house a bench electronics kit: a soldering iron, voltage probes, and small screwdrivers.  You can use them in place of those tools when crafting.",
-    "occupied_bodyparts": [ [ "arm_l", 1 ], [ "arm_r", 1 ], [ "hand_l", 2 ], [ "hand_r", 2 ] ],
-    "points": 2,
-    "flags": [ "BIONIC_SHOCKPROOF" ],
-    "bio_enchantments": [
-      { "fake_items": [ "soldering_iron", "screwdriver_set", "voltmeter" ] }
-    ]
-  },
-{
-    "id": "bio_electrokit",
-    "copy-from": "bionic_general",
-    "type": "BIONIC_ITEM",
-    "name": { "str": "Integrated Circuitry Toolset CBM" },
-    "looks_like": "bio_power_storage_mkII",
-    "description": "A bench electronics kit meant to be implanted in the user's fingers and forearms: a soldering iron, voltage probes, and small screwdrivers that can stand in for those tools when crafting.",
-    "price": "3000 USD",
-    "weight": "300 g",
-    "difficulty": 5
-  },
-{
+  {
     "id": "bio_flashlight",
     "copy-from": "bio_flashlight",
     "type": "bionic",
     "included_bionics": [ "bio_flashlight_highmode" ]
   },
-{
+  {
     "id": "bio_flashlight_highmode",
     "type": "bionic",
     "name": { "str": "Ultrabright Flashlight" },
@@ -119,7 +96,7 @@
       }
     ]
   },
-{
+  {
     "id": "bio_lampoil",
     "type": "bionic",
     "name": { "str": "Oil Generator" },
@@ -134,7 +111,7 @@
     "points": 2,
     "flags": [ "BIONIC_POWER_SOURCE", "BIONIC_NPC_USABLE", "BIONIC_TOGGLED" ]
   },
-{
+  {
     "id": "bio_lampoil",
     "copy-from": "bionic_general_npc_usable",
     "type": "BIONIC_ITEM",
@@ -145,7 +122,7 @@
     "weight": "600 g",
     "difficulty": 5
   },
-{
+  {
     "id": "bio_recoil",
     "type": "bionic",
     "name": { "str": "Recoil Compensators" },
@@ -155,7 +132,7 @@
     "flags": [ "BIONIC_NPC_USABLE" ],
     "bio_enchantments": [ { "condition": "ALWAYS", "values": [ { "value": "RANGED_RECOIL", "multiply": -0.35 } ] } ]
   },
-{
+  {
     "id": "bio_recoil",
     "copy-from": "bionic_general_npc_usable",
     "type": "BIONIC_ITEM",
@@ -166,7 +143,7 @@
     "weight": "500 g",
     "difficulty": 5
   },
-{
+  {
     "id": "bio_creeyncaggii",
     "type": "bionic",
     "name": { "str": "Heart of the Warrior" },
@@ -194,7 +171,7 @@
       }
     ]
   },
-{
+  {
     "id": "bio_creeyncaggii",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -204,7 +181,7 @@
     "price": "15 kUSD",
     "difficulty": 8
   },
-{
+  {
     "id": "bio_pitch_perfect",
     "type": "bionic",
     "name": { "str": "Throwing Assist" },
@@ -221,7 +198,7 @@
       }
     ]
   },
-{
+  {
     "id": "bio_pitch_perfect",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -232,7 +209,7 @@
     "weight": "400 g",
     "difficulty": 6
   },
-{
+  {
     "id": "bio_synlungs",
     "type": "bionic",
     "name": { "str": "Synthetic Lungs" },
@@ -261,7 +238,7 @@
       }
     ]
   },
-{
+  {
     "id": "bio_synlungs",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -272,7 +249,7 @@
     "weight": "1500 g",
     "difficulty": 10
   },
-{
+  {
     "id": "bio_faulty_electromagnetic_leak",
     "type": "bionic",
     "name": { "str": "Electromagnetic Leak" },
@@ -283,7 +260,7 @@
     "starting_bionic": true,
     "points": -1
   },
-{
+  {
     "id": "bio_faulty_electromagnetic_leak",
     "copy-from": "bionic_general_faulty",
     "type": "BIONIC_ITEM",
@@ -292,7 +269,7 @@
     "weight": "300 g",
     "difficulty": 7
   },
-{
+  {
     "id": "bio_radleak",
     "type": "bionic",
     "name": { "str": "Radioactive Leak" },
@@ -303,7 +280,7 @@
     "points": -2,
     "bio_enchantments": [ { "ench_effects": [ { "effect": "radleak_irradiation", "intensity": 1 } ] } ]
   },
-{
+  {
     "id": "bio_radleak",
     "copy-from": "bionic_general_faulty",
     "type": "BIONIC_ITEM",

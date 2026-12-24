@@ -12,10 +12,6 @@
         "prob": 10
       },
       {
-        "item": "bio_electrokit",
-        "prob": 2
-      },
-      {
         "item": "bio_lampoil",
         "prob": 10
       },
@@ -92,12 +88,7 @@
     "type": "item_group",
     "id": "bionics_tech",
     "subtype": "distribution",
-    "items": [
-      {
-        "item": "bio_electrokit",
-        "prob": 5
-      }
-    ]
+    "items": []
   },
   {
     "type": "item_group",
@@ -106,10 +97,6 @@
     "items": [
       {
         "item": "bio_nl_laser_reader",
-        "prob": 5
-      },
-      {
-        "item": "bio_electrokit",
         "prob": 5
       },
       {
