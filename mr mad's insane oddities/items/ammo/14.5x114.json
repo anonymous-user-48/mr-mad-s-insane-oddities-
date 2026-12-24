@@ -1,0 +1,110 @@
+[
+  {
+    "id": "14.5x114_b32",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm B-32 API"
+    },
+    "description": "A 14.5x114mm armor-piercing incendiary cartridge with a hardened steel core, the standard round for the PTRS-41 and PTRD-41 anti-tank rifles.  The incendiary filling is meant to ignite fuel and ammunition behind the armor it penetrates.",
+    "weight": "192 g",
+    "volume": "300 ml",
+    "price": "35 USD",
+    "price_postapoc": "90 USD",
+    "material": [
+      "brass",
+      "powder"
+    ],
+    "symbol": "=",
+    "color": "dark_gray",
+    "count": 5,
+    "ammo_type": "14.5x114",
+    "casing": "14.5x114_casing",
+    "range": 125,
+    "loudness": 172,
+    "speed": 1013,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 140,
+      "armor_penetration": 48
+    },
+    "dispersion": 80,
+    "recoil": 6000,
+    "effects": [
+      "COOKOFF",
+      "NEVER_MISFIRES",
+      "INCENDIARY"
+    ]
+  },
+  {
+    "id": "14.5x114_bs41",
+    "copy-from": "14.5x114_b32",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm BS-41 API"
+    },
+    "description": "A 14.5x114mm armor-piercing incendiary cartridge with a tungsten carbide core, developed for Soviet anti-tank rifles.  It was rated to penetrate about 40mm of armor at 100 metres, trading a little raw damage for the best penetration in its class.  Tungsten was scarce, and so was this round.",
+    "weight": "195 g",
+    "price": "60 USD",
+    "price_postapoc": "150 USD",
+    "speed": 1005,
+    "relative": {
+      "dispersion": -10,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": -8,
+        "armor_penetration": 12
+      }
+    }
+  },
+  {
+    "id": "14.5x114_bzt",
+    "copy-from": "14.5x114_b32",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm BZT API-T"
+    },
+    "description": "A 14.5x114mm armor-piercing incendiary tracer cartridge with a steel core, the tracer companion to the B-32.  The tracer compound burns bright enough to follow the round's flight, at the risk of igniting flammable substances, and the tracer cavity leaves a little less room for the penetrator core.",
+    "weight": "187 g",
+    "price": "40 USD",
+    "price_postapoc": "100 USD",
+    "speed": 995,
+    "relative": {
+      "dispersion": 70,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": -10,
+        "armor_penetration": -6
+      }
+    }
+  },
+  {
+    "id": "14.5x114_mdz",
+    "copy-from": "14.5x114_b32",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm MDZ HEI"
+    },
+    "description": "A 14.5x114mm high-explosive incendiary cartridge of instant action, developed for heavy machine guns rather than the wartime anti-tank rifles.  A nose detonator sets off the explosive-incendiary filling on impact, trading armor penetration for a small blast and a shower of burning fragments.",
+    "weight": "184 g",
+    "price": "80 USD",
+    "price_postapoc": "200 USD",
+    "speed": 1000,
+    "relative": {
+      "dispersion": 20,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": -45,
+        "armor_penetration": -30
+      }
+    },
+    "proportional": {
+      "recoil": 0.95
+    },
+    "extend": {
+      "effects": [
+        "EXPLOSIVE_SMALL",
+        "NO_PENETRATE_OBSTACLES"
+      ]
+    }
+  }
+]

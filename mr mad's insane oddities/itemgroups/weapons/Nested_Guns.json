@@ -320,5 +320,60 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nested_ptrs41",
+    "type": "item_group",
+    "//": "PTRS-41 with spare en-bloc clips and some 14.5x114mm ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "ptrs41",
+        "charges-min": 3,
+        "charges-max": 5
+      },
+      {
+        "item": "ptrs41_clip"
+      },
+      {
+        "item": "ptrs41_clip"
+      },
+      {
+        "item": "ptrs41_clip",
+        "prob": 50
+      },
+      {
+        "item": "14.5x114_b32",
+        "charges": [
+          10,
+          20
+        ]
+      },
+      {
+        "item": "14.5x114_bs41",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      },
+      {
+        "item": "14.5x114_bzt",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      },
+      {
+        "item": "14.5x114_mdz",
+        "prob": 25,
+        "charges": [
+          3,
+          5
+        ]
+      }
+    ]
   }
 ]

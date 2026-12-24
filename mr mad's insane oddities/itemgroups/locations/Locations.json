@@ -7,7 +7,8 @@
       { "group": "nested_lewis", "prob": 30 },
       { "group": "nested_kolibri", "prob": 3 },
       { "group": "nested_ssk950_110lb", "prob": 2 },
-      { "group": "nested_ssk950_50lb", "prob": 1 }
+      { "group": "nested_ssk950_50lb", "prob": 1 },
+      { "group": "nested_ptrs41", "prob": 2}
     ]
   },
   {

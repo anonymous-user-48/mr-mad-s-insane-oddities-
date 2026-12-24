@@ -26,7 +26,11 @@
       { "item": "12.7x55_incendiary", "prob": 4, "charges": [ 10, 20 ] },
       { "item": "12.7x55_explosive", "prob": 3, "charges": [ 10, 20 ] },
       { "item": "20x138_ap", "prob": 4, "charges": [ 5, 15 ] },
-      { "item": "20x138_he", "prob": 2, "charges": [ 3, 8 ] }
+      { "item": "20x138_he", "prob": 2, "charges": [ 3, 8 ] },
+      { "item": "14.5x114_b32", "prob": 4, "charges": [ 5, 15 ]},
+      { "item": "14.5x114_bs41", "prob": 2, "charges": [ 3, 8 ]},
+      { "item": "14.5x114_bzt", "prob": 3, "charges": [ 5, 10 ]},
+      { "item": "14.5x114_mdz", "prob": 2, "charges": [ 3, 6 ]}
     ]
   }
 ]

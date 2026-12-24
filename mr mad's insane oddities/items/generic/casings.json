@@ -70,5 +70,16 @@
     "description": "An empty casing from a 20x138mmB Long Solothurn round.",
     "weight": "140 g",
     "volume": "45 ml"
+  },
+  {
+    "id": "14.5x114_casing",
+    "copy-from": "casing",
+    "type": "GENERIC",
+    "name": {
+      "str": "14.5x114mm casing"
+    },
+    "description": "An empty casing from a 14.5x114mm round.",
+    "weight": "110 g",
+    "volume": "40 ml"
   }
 ]

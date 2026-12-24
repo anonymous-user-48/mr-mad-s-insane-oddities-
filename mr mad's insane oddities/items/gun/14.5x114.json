@@ -1,0 +1,76 @@
+[
+  {
+    "id": "ptrs41",
+    "copy-from": "rifle_base",
+    "type": "GUN",
+    "name": {
+      "str_sp": "PTRS-41"
+    },
+    "description": "A Soviet semi-automatic anti-tank rifle from the Second World War, designed by Sergei Simonov and chambered in 14.5x114mm.  Over two metres long and nearly 21 kilograms, fed by five-round en-bloc clips, with a bipod and a massive muzzle brake.  It was built to punch through light tank armor.  It can be shoulder-fired standing, but at nearly 21 kilograms with 14.5mm recoil, the bipod is there for a reason.",
+    "weight": "20930 g",
+    "volume": "4500 ml",
+    "price": "7500 USD",
+    "price_postapoc": "600 USD",
+    "to_hit": -5,
+    "bashing": 20,
+    "material": [
+      "steel",
+      "wood"
+    ],
+    "color": "dark_gray",
+    "ammo": "14.5x114",
+    "range": 125,
+    "ranged_damage": {
+      "damage_type": "bullet",
+      "amount": -5
+    },
+    "dispersion": 110,
+    "handling": 15,
+    "durability": 8,
+    "reload": 400,
+    "barrel_volume": "3000 ml",
+    "default_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "built_in_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "magazine_well": "1000 ml",
+    "magazines": [
+      [
+        "14.5x114",
+        [
+          "ptrs41_clip"
+        ]
+      ]
+    ],
+    "valid_mod_locations": [
+      [
+        "accessories",
+        2
+      ],
+      [
+        "mechanism",
+        4
+      ],
+      [
+        "rail",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "sling",
+        1
+      ],
+      [
+        "stock",
+        1
+      ]
+    ]
+  }
+]

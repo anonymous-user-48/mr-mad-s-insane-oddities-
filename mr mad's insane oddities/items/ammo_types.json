@@ -52,5 +52,11 @@
     "type": "ammunition_type",
     "name": "20x138mmB",
     "default": "20x138_ap"
+  },
+  {
+    "id": "14.5x114",
+    "type": "ammunition_type",
+    "name": "14.5x114mm",
+    "default": "14.5x114_b32"
   }
 ]
