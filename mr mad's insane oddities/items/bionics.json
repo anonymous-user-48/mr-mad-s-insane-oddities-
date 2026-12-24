@@ -1,0 +1,9 @@
+[
+  {
+    "id": "bio_time_freeze",
+    "copy-from": "bio_time_freeze",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Sandevistan CBM" },
+    "description": "A military-grade neural accelerator meant to be wired through the user's spine and limbs.  When triggered, reflexes redline and the world seems to crawl while the user moves in a blur, burning all stored bionic power for a few heartbeats of impossible speed.  Moving that fast risks tearing muscle."
+  }
+]

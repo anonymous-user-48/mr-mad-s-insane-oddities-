@@ -1,0 +1,9 @@
+[
+  {
+    "id": "bio_time_freeze",
+    "copy-from": "bio_time_freeze",
+    "type": "bionic",
+    "name": { "str": "Sandevistan" },
+    "description": "A military-grade neural accelerator wired through your spine and limbs.  Trigger it and your reflexes redline: the world crawls while you move in a blur, burning every drop of stored bionic power for a few heartbeats of impossible speed.  Push your body that hard and something may tear."
+  }
+]
