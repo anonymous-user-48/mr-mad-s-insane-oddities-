@@ -27,5 +27,24 @@
     "//": "Police evidence lockers.",
     "subtype": "distribution",
     "entries": [ { "item": "zip_gun_sealed", "prob": 8 } ]
+  },
+  {
+    "type": "item_group",
+    "id": "hospital_medical_items",
+    "items": [
+      { "item": "1st_aid_large", "prob": 10 },
+      { "item": "1st_aid_huge", "prob": 5 },
+      { "item": "trauma_bag", "prob": 2 }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "ambulance_equipment",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "1st_aid_large", "prob": 10 },
+      { "item": "1st_aid_huge", "prob": 5 },
+      { "item": "trauma_bag", "prob": 3 }
+    ]
   }
 ]

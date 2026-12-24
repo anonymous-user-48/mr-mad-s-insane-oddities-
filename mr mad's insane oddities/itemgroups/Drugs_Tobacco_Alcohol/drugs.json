@@ -1,0 +1,17 @@
+[
+  {
+    "type": "item_group",
+    "id": "drugs_heal_simple",
+    "items": [ [ "1st_aid_large", 1 ] ]
+  },
+  {
+    "type": "item_group",
+    "id": "drugs_soldier",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "1st_aid_large", "prob": 5 },
+      { "item": "1st_aid_huge", "prob": 2 },
+      { "item": "trauma_bag", "prob": 1 }
+    ]
+  }
+]

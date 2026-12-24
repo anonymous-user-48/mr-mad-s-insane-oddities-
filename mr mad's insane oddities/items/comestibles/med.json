@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1st_aid_large",
+    "copy-from": "1st_aid",
+    "type": "GENERIC",
+    "category": "drugs",
+    "name": { "str": "large first aid kit" },
+    "description": "A large medical kit, with bandages, antiseptic, hemostatic powder, local analgesics, and basic medical tools.  Used for healing large amounts of damage.  Disassemble to get its contents.",
+    "weight": "3500 g",
+    "volume": "2500 ml",
+    "price": "75 USD",
+    "price_postapoc": "75 USD",
+    "use_action": { "type": "unpack", "group": "large_first_aid_kit" }
+  },
+  {
+    "id": "1st_aid_huge",
+    "copy-from": "1st_aid",
+    "type": "GENERIC",
+    "category": "drugs",
+    "name": { "str": "huge first aid kit" },
+    "description": "A huge medical kit, stocked for treating several serious wounds: bandages, antiseptic, hemostatic powder, antibiotics, painkillers, and basic medical tools.  Disassemble to get its contents.",
+    "weight": "6 kg",
+    "volume": "4500 ml",
+    "price": "130 USD",
+    "price_postapoc": "130 USD",
+    "use_action": { "type": "unpack", "group": "huge_first_aid_kit" }
+  },
+  {
+    "type": "GENERIC",
+    "id": "trauma_bag",
+    "name": { "str": "trauma bag" },
+    "description": "A paramedic's trauma bag, packed to stabilize the worst injuries: large stocks of bandages and gauze, antiseptic, hemostatic powder, splints, painkillers, antibiotics, adrenaline, a stethoscope, and advanced first aid books.  Disassemble to get its contents.",
+    "weight": "11950 g",
+    "volume": "11250 ml",
+    "price": "395 USD",
+    "price_postapoc": "395 USD",
+    "material": "nylon",
+    "symbol": "!",
+    "color": "red",
+    "category": "drugs",
+    "flags": [ "NO_REPAIR", "NO_SALVAGE" ],
+    "use_action": { "type": "unpack", "group": "trauma_bag_contents" }
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "type": "item_group",
+    "id": "large_first_aid_kit",
+    "subtype": "collection",
+    "items": [
+      { "item": "medical_tape", "charges": 40 },
+      { "item": "aspirin", "charges": 20 },
+      { "item": "disinfectant", "charges": 20, "container-item": "bottle_plastic_small" },
+      { "item": "bfipowder", "charges": 8, "container-item": "bag_zipper_small" },
+      { "item": "quikclot", "charges": 6, "container-item": "bag_zipper_small" },
+      { "item": "saline", "charges": 10 },
+      { "item": "bandages", "charges": 12 },
+      { "item": "medical_gauze", "charges": 12 },
+      { "item": "gloves_medical" },
+      { "item": "mask_dust" },
+      { "item": "scissors" },
+      { "item": "booklet_firstaid" }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "huge_first_aid_kit",
+    "subtype": "collection",
+    "items": [
+      { "item": "medical_tape", "charges": 60 },
+      { "item": "aspirin", "charges": 20 },
+      { "item": "codeine", "charges": 10 },
+      { "item": "disinfectant", "charges": 30, "container-item": "bottle_plastic_small" },
+      { "item": "bfipowder", "charges": 8, "container-item": "bag_zipper_small" },
+      { "item": "quikclot", "charges": 12, "container-item": "bag_zipper_small" },
+      { "item": "saline", "charges": 15 },
+      { "item": "antibiotics", "charges": 15 },
+      { "item": "bandages", "charges": 18 },
+      { "item": "medical_gauze", "charges": 18 },
+      { "item": "gloves_medical", "count": 2 },
+      { "item": "mask_dust" },
+      { "item": "scissors" },
+      { "item": "booklet_firstaid" }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "trauma_bag_contents",
+    "subtype": "collection",
+    "items": [
+      { "item": "medical_tape", "charges": 100 },
+      { "item": "aspirin", "charges": 20 },
+      { "item": "codeine", "charges": 10 },
+      { "item": "morphine", "charges": 4 },
+      { "item": "disinfectant", "charges": 40, "container-item": "bottle_plastic_small" },
+      { "item": "bfipowder", "charges": 16, "container-item": "bag_zipper_small" },
+      { "item": "quikclot", "charges": 18, "container-item": "bag_zipper_small" },
+      { "item": "saline", "charges": 20 },
+      { "item": "antibiotics", "charges": 15 },
+      { "item": "adrenaline_injector", "count": 2 },
+      { "item": "bandages", "charges": 30 },
+      { "item": "medical_gauze", "charges": 30 },
+      { "item": "arm_splint" },
+      { "item": "leg_splint" },
+      { "item": "gloves_medical", "count": 3 },
+      { "item": "mask_dust", "count": 2 },
+      { "item": "scissors" },
+      { "item": "scalpel" },
+      { "item": "stethoscope" },
+      { "item": "manual_first_aid" },
+      { "item": "textbook_firstaid" }
+    ]
+  }
+]
