@@ -137,14 +137,14 @@
     "copy-from": "bio_dex_enhancer",
     "type": "bionic",
     "name": { "str": "Kerenzikov" },
-    "description": "A Kerenzikov reflex booster enhances your reaction time with bionic nerve stimulators, giving you a passive +2 bonus to dexterity.  It does not slow time."
+    "description": "A Kerenzikov reflex booster enhances your reaction time with bionic nerve stimulators, giving you a passive +2 bonus to dexterity."
   },
   {
     "id": "bio_dex_enhancer",
     "copy-from": "bio_dex_enhancer",
     "type": "BIONIC_ITEM",
     "name": { "str": "Kerenzikov CBM" },
-    "description": "A Kerenzikov reflex booster meant to enhance the user's reaction time with bionic nerve stimulators, giving a passive +2 bonus to dexterity.  It does not slow time."
+    "description": "A Kerenzikov reflex booster meant to enhance the user's reaction time with bionic nerve stimulators, giving a passive +2 bonus to dexterity."
   },
   {
     "id": "bio_uncanny_dodge",
