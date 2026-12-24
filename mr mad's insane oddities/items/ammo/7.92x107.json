@@ -1,0 +1,37 @@
+[
+  {
+    "id": "7.92x107_ds",
+    "type": "AMMO",
+    "name": {
+      "str": "7.92x107mm DS"
+    },
+    "description": "A 7.92x107mm DS anti-tank cartridge for the Polish wz. 35 rifle.  An oversized case drives a small lead-core bullet at extreme velocity; instead of punching through armor, the bullet flattens against the plate and spalls a fragment off the inside.  It defeats armor far beyond its size, but the small bullet wounds poorly for an anti-tank round, and it carries no incendiary filling.",
+    "weight": "64 g",
+    "volume": "150 ml",
+    "price": "25 USD",
+    "price_postapoc": "60 USD",
+    "material": [
+      "brass",
+      "powder"
+    ],
+    "symbol": "=",
+    "color": "dark_gray",
+    "count": 5,
+    "ammo_type": "7.92x107",
+    "casing": "7.92x107_casing",
+    "range": 120,
+    "loudness": 168,
+    "speed": 1275,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 60,
+      "armor_penetration": 80
+    },
+    "dispersion": 40,
+    "recoil": 3500,
+    "effects": [
+      "COOKOFF",
+      "NEVER_MISFIRES"
+    ]
+  }
+]

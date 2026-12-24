@@ -58,5 +58,11 @@
     "type": "ammunition_type",
     "name": "14.5x114mm",
     "default": "14.5x114_b32"
+  },
+  {
+    "id": "7.92x107",
+    "type": "ammunition_type",
+    "name": "7.92x107mm DS",
+    "default": "7.92x107_ds"
   }
 ]

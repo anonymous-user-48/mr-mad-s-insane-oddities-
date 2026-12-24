@@ -495,5 +495,36 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nested_wz35",
+    "type": "item_group",
+    "//": "kb ppanc wz. 35 with spare magazines and some 7.92x107mm DS ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "wz35",
+        "charges-min": 2,
+        "charges-max": 4
+      },
+      {
+        "item": "wz35_mag4"
+      },
+      {
+        "item": "wz35_mag4"
+      },
+      {
+        "item": "wz35_mag4",
+        "prob": 50
+      },
+      {
+        "item": "7.92x107_ds",
+        "charges": [
+          12,
+          24
+        ]
+      }
+    ]
   }
 ]

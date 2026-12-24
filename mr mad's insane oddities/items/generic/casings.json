@@ -81,5 +81,16 @@
     "description": "An empty casing from a 14.5x114mm round.",
     "weight": "110 g",
     "volume": "40 ml"
+  },
+  {
+    "id": "7.92x107_casing",
+    "copy-from": "casing",
+    "type": "GENERIC",
+    "name": {
+      "str": "7.92x107mm DS casing"
+    },
+    "description": "An empty casing from a 7.92x107mm DS round.",
+    "weight": "35 g",
+    "volume": "20 ml"
   }
 ]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "wz35_mag4",
+    "looks_like": "stanag30",
+    "type": "MAGAZINE",
+    "name": {
+      "str": "wz. 35 magazine"
+    },
+    "description": "A four-round detachable box magazine for a kb ppanc wz. 35 anti-tank rifle.",
+    "weight": "400 g",
+    "volume": "500 ml",
+    "price": "60 USD",
+    "price_postapoc": "15 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": "7.92x107",
+    "capacity": 4,
+    "reliability": 8,
+    "reload_time": 300
+  }
+]

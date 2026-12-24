@@ -20,6 +20,10 @@
       {
         "item": "solothurn_mag20",
         "prob": 2
+      },
+      {
+        "item": "wz35_mag4",
+        "prob": 3
       }
     ]
   }

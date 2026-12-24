@@ -1,0 +1,83 @@
+[
+  {
+    "id": "wz35",
+    "copy-from": "rifle_manual",
+    "type": "GUN",
+    "name": {
+      "str_sp": "kb ppanc wz. 35"
+    },
+    "description": "A Polish bolt-action anti-tank rifle from before the Second World War, designed by Jozef Maroszek and chambered in 7.92x107mm DS.  At 9.5 kilograms it is light for an anti-tank rifle, fed by a four-round detachable magazine, with a bipod and a muzzle brake that tames most of the recoil.  It was a closely guarded secret, shipped in sealed crates marked as surveillance equipment.  Its small, very fast lead-core bullet defeats armor by spalling rather than punching through, so it penetrates far better than it wounds.",
+    "weight": "9500 g",
+    "volume": "3000 ml",
+    "price": "6000 USD",
+    "price_postapoc": "500 USD",
+    "to_hit": -4,
+    "bashing": 14,
+    "material": [
+      "steel",
+      "wood"
+    ],
+    "color": "dark_gray",
+    "ammo": "7.92x107",
+    "range": 120,
+    "ranged_damage": {
+      "damage_type": "bullet",
+      "amount": -5
+    },
+    "dispersion": 60,
+    "handling": 35,
+    "durability": 8,
+    "reload": 300,
+    "barrel_volume": "2000 ml",
+    "modes": [
+      [
+        "DEFAULT",
+        "manual",
+        1
+      ]
+    ],
+    "default_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "built_in_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "magazine_well": "500 ml",
+    "magazines": [
+      [
+        "7.92x107",
+        [
+          "wz35_mag4"
+        ]
+      ]
+    ],
+    "valid_mod_locations": [
+      [
+        "accessories",
+        2
+      ],
+      [
+        "mechanism",
+        4
+      ],
+      [
+        "rail",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "sling",
+        1
+      ],
+      [
+        "stock",
+        1
+      ]
+    ]
+  }
+]
