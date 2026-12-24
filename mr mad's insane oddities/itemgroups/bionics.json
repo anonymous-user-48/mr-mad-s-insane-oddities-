@@ -107,10 +107,6 @@
         "prob": 5
       },
       {
-        "item": "bio_nl_antigravity_jump",
-        "prob": 1
-      },
-      {
         "item": "bio_emp_directional",
         "prob": 2
       },
@@ -143,10 +139,6 @@
       {
         "item": "bio_electrokit_upgrade",
         "prob": 5
-      },
-      {
-        "item": "bio_nl_antigravity_jump",
-        "prob": 1
       },
       {
         "item": "bio_creeyncaggii",

@@ -217,48 +217,6 @@
     "difficulty": 5
   },
   {
-    "id": "bio_nl_antigravity_jump",
-    "type": "bionic",
-    "name": { "str": "Antigravity Leap Assist" },
-    "description": "Gravity-nullifying coils in your legs and torso let you hurl yourself up to 8 tiles in a chosen direction in a single bound, at a cost of 250 kJ per leap.  Use the Antigravity Leap ability granted on install.  It is a leap, not flight: you cannot hover, and you land wherever you aimed.",
-    "occupied_bodyparts": [ [ "torso", 4 ], [ "leg_l", 6 ], [ "leg_r", 6 ] ],
-    "learned_spells": [ [ "antigravity_leap", 0 ] ],
-    "points": 3,
-    "flags": [ "BIONIC_SHOCKPROOF" ]
-  },
-  {
-    "id": "bio_nl_antigravity_jump",
-    "copy-from": "bionic_general",
-    "type": "BIONIC_ITEM",
-    "name": { "str": "Antigravity Leap Assist CBM" },
-    "looks_like": "bio_int_enhancer",
-    "description": "Gravity-nullifying coils meant to be installed in the user's legs and torso, granting an 8-tile leap in a chosen direction at a cost of 250 kJ per use.  It cannot hover or fly.",
-    "price": "12 kUSD",
-    "difficulty": 7
-  },
-  {
-    "id": "antigravity_leap",
-    "type": "SPELL",
-    "name": { "str": "Antigravity Leap" },
-    "description": "Leap up to 8 tiles in a chosen direction for 250 kJ of bionic power.",
-    "message": "You launch yourself through the air!",
-    "effect": "target_attack",
-    "valid_targets": [ "ground" ],
-    "flags": [ "SWAP_POS", "NO_FAIL", "NO_HANDS", "NO_EXPLOSION_VFX" ],
-    "min_range": 8,
-    "max_range": 8,
-    "min_aoe": 0,
-    "max_aoe": 0,
-    "difficulty": 0,
-    "max_level": 0,
-    "spell_class": "NONE",
-    "energy_source": "BIONIC",
-    "base_energy_cost": 250,
-    "final_energy_cost": 250,
-    "base_casting_time": 100,
-    "final_casting_time": 100
-  },
-  {
     "id": "bio_emp_directional",
     "type": "bionic",
     "name": { "str": "Directional EMP" },
