@@ -54,6 +54,7 @@
       { "item": "saline", "charges": 20 },
       { "item": "antibiotics", "charges": 15 },
       { "item": "adrenaline_injector", "count": 2 },
+      { "item": "rx12_injector", "charges": 2 },
       { "item": "bandages", "charges": 30 },
       { "item": "medical_gauze", "charges": 30 },
       { "item": "arm_splint" },
