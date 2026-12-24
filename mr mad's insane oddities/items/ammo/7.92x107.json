@@ -24,7 +24,7 @@
     "speed": 1275,
     "damage": {
       "damage_type": "bullet",
-      "amount": 60,
+      "amount": 56,
       "armor_penetration": 80
     },
     "dispersion": 40,
