@@ -1,20 +1,40 @@
 [
   {
     "type": "mutation",
-    "id": "PROF_HEAVY_GUNNER",
+    "id": "MASSIVE_FRAME",
     "name": {
       "str": "Massive Frame"
     },
-    "points": 0,
+    "points": 4,
     "visibility": 4,
     "mixed_effect": true,
-    "description": "You are built on a scale most people are not: huge, broad, and dense with muscle (Strength +4).  You can fire heavy weapons from the hip without mounting them, and you gain 15% to all hit points, but your sheer bulk gets in the way (+10 torso, arm, and leg encumbrance) and hauling it around tires you faster.",
+    "description": "Your body has grown on a scale most people never reach: huge, broad, and dense with muscle (Strength +4).  Ordinary clothing and armor still fit, if snugly, and you can fire heavy weapons from the hip without mounting them.  You gain 15% to all hit points and can carry more, but your sheer bulk gets in the way (+10 torso, arm, and leg encumbrance) and hauling it around tires you faster.",
     "types": [
       "SIZE"
     ],
-    "valid": false,
-    "purifiable": false,
-    "profession": true,
+    "prereqs": [
+      "LARGE",
+      "LARGE_OK"
+    ],
+    "prereqs2": [
+      "STR_UP_3",
+      "STR_UP_4"
+    ],
+    "threshreq": [
+      "THRESH_URSINE",
+      "THRESH_CATTLE",
+      "THRESH_RAPTOR",
+      "THRESH_CHIMERA"
+    ],
+    "leads_to": [
+      "MUT_TOUGH"
+    ],
+    "category": [
+      "URSINE",
+      "CATTLE",
+      "RAPTOR",
+      "CHIMERA"
+    ],
     "mut_enchantments": [
       {
         "values": [

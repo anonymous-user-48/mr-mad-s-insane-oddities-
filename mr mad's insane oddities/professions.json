@@ -144,7 +144,7 @@
     "points": 8,
     "traits": [
       "PROF_MILITARY",
-      "PROF_HEAVY_GUNNER"
+      "MASSIVE_FRAME"
     ],
     "forbidden_traits": [
       "SMALL",
