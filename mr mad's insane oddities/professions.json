@@ -136,5 +136,126 @@
         "boy_shorts"
       ]
     }
+  },
+  {
+    "type": "profession",
+    "id": "heavy_gunner",
+    "name": "Heavy Gunner",
+    "description": "The Army built its heavy weapons teams around you, because you were the one soldier who could carry a Browning .50 and fire it from the hip like a rifle.  Your massive frame and military strength augmentations made you a walking weapons platform.  Command is gone, your team is gone, but Ma Deuce is still in your hands.",
+    "points": 8,
+    "traits": [
+      "PROF_MILITARY",
+      "PROF_HEAVY_GUNNER"
+    ],
+    "forbidden_traits": [
+      "SMALL",
+      "SMALL_OK",
+      "SMALL2"
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "name": "swimming"
+      },
+      {
+        "level": 2,
+        "name": "firstaid"
+      },
+      {
+        "level": 5,
+        "name": "gun"
+      },
+      {
+        "level": 5,
+        "name": "rifle"
+      },
+      {
+        "level": 3,
+        "name": "melee"
+      },
+      {
+        "level": 2,
+        "name": "dodge"
+      },
+      {
+        "level": 2,
+        "name": "throw"
+      },
+      {
+        "level": 2,
+        "name": "survival"
+      },
+      {
+        "level": 2,
+        "name": "mechanics"
+      }
+    ],
+    "CBMs": [
+      "bio_str_enhancer",
+      "bio_weight",
+      "bio_adrenaline",
+      "bio_metabolics",
+      "bio_power_storage"
+    ],
+    "items": {
+      "both": {
+        "items": [
+          "pants_army",
+          "undershirt",
+          "jacket_army",
+          "helmet_liner",
+          "helmet_army",
+          "gloves_liner",
+          "gloves_tactical",
+          "socks",
+          "boots_combat",
+          "wristwatch",
+          "canteen",
+          "molle_pack"
+        ],
+        "entries": [
+          {
+            "item": "ballistic_vest_esapi"
+          },
+          {
+            "item": "ceramic_ballistic_plate"
+          },
+          {
+            "custom-flags": [
+              "no_auto_equip"
+            ],
+            "item": "ear_plugs"
+          },
+          {
+            "container-item": "sheath",
+            "item": "knife_combat"
+          },
+          {
+            "ammo-item": "50bmg",
+            "charges": 100,
+            "custom-flags": [
+              "auto_wield"
+            ],
+            "item": "m2browning"
+          },
+          {
+            "ammo-item": "50bmg",
+            "charges": 50,
+            "item": "belt50"
+          },
+          {
+            "item": "bandages",
+            "count": 2
+          }
+        ]
+      },
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "boy_shorts",
+        "sports_bra"
+      ]
+    }
   }
 ]

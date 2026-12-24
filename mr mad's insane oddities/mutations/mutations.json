@@ -1,0 +1,55 @@
+[
+  {
+    "type": "mutation",
+    "id": "PROF_HEAVY_GUNNER",
+    "name": {
+      "str": "Massive Frame"
+    },
+    "points": 0,
+    "visibility": 4,
+    "mixed_effect": true,
+    "description": "You are built on a scale most people are not: huge, broad, and dense with muscle (Strength +4).  You can fire heavy weapons from the hip without mounting them, and you gain 15% to all hit points, but your sheer bulk gets in the way (+10 torso, arm, and leg encumbrance) and hauling it around tires you faster.",
+    "types": [
+      "SIZE"
+    ],
+    "valid": false,
+    "purifiable": false,
+    "profession": true,
+    "mut_enchantments": [
+      {
+        "values": [
+          {
+            "add": 4,
+            "value": "STRENGTH_PERMANENT"
+          }
+        ]
+      }
+    ],
+    "hp_modifier": 0.15,
+    "fatigue_modifier": 0.15,
+    "encumbrance_always": [
+      [
+        "torso",
+        10
+      ],
+      [
+        "arm_l",
+        10
+      ],
+      [
+        "arm_r",
+        10
+      ],
+      [
+        "leg_l",
+        10
+      ],
+      [
+        "leg_r",
+        10
+      ]
+    ],
+    "weight_capacity_modifier": 1.1,
+    "body_size": "HUGE"
+  }
+]
