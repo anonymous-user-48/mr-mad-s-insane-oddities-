@@ -1,9 +1,0 @@
-[
-  {
-    "id": "bio_claws_weapon",
-    "copy-from": "bio_claws_weapon",
-    "type": "GENERIC",
-    "name": { "str_sp": "mantis blades" },
-    "description": "Twin blades snapped out over both of your hands, edged with bonded nanocrystals.  They strike with the force of a punch and stab deep enough to punch through armor."
-  }
-]
