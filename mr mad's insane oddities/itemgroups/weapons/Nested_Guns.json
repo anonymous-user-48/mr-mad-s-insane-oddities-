@@ -375,5 +375,44 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nested_lahti",
+    "type": "item_group",
+    "//": "Lahti L-39 with ski mount, spare magazine and some 20x138mmB ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "lahti_l39",
+        "charges-min": 2,
+        "charges-max": 8
+      },
+      {
+        "item": "lahti_skis"
+      },
+      {
+        "item": "lahti_mag10"
+      },
+      {
+        "item": "lahti_mag10",
+        "prob": 50
+      },
+      {
+        "item": "20x138_ap",
+        "charges": [
+          10,
+          20
+        ]
+      },
+      {
+        "item": "20x138_he",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      }
+    ]
   }
 ]

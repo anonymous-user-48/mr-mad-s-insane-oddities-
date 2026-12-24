@@ -21,5 +21,28 @@
     "flags": [
       "MAG_BULKY"
     ]
+  },
+  {
+    "id": "lahti_mag10",
+    "looks_like": "stanag30",
+    "type": "MAGAZINE",
+    "name": {
+      "str": "Lahti magazine"
+    },
+    "description": "10-round top-mounted box magazine for a Lahti L-39 20mm anti-tank rifle.  It does not fit the Solothurn S-18/1000.",
+    "weight": "1900 g",
+    "volume": "2200 ml",
+    "price": "250 USD",
+    "price_postapoc": "60 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": "20x138",
+    "capacity": 10,
+    "reliability": 8,
+    "reload_time": 500,
+    "flags": [
+      "MAG_BULKY"
+    ]
   }
 ]
