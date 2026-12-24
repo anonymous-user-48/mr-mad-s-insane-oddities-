@@ -1,0 +1,100 @@
+[
+  {
+    "result": "7.92x107_ds",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "7.92x107_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          35
+        ]
+      ],
+      [
+        [
+          "copper",
+          4
+        ]
+      ],
+      [
+        [
+          "lead",
+          6
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "7.92x107_ds_reloaded",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "7.92x107_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          35
+        ]
+      ],
+      [
+        [
+          "copper",
+          4
+        ]
+      ],
+      [
+        [
+          "lead",
+          6
+        ]
+      ]
+    ],
+    "charges": 1
+  }
+]

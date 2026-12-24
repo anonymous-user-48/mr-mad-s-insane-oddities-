@@ -1,0 +1,430 @@
+[
+  {
+    "result": "14.5x114_b32",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_b32_reloaded",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_bs41",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_bs41_reloaded",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_bzt",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          30
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_bzt_reloaded",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          30
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_mdz",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ],
+      [
+        [
+          "chem_compositionb",
+          24
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ],
+    "charges": 1
+  },
+  {
+    "result": "14.5x114_mdz_reloaded",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "10 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ],
+      [
+        [
+          "chem_compositionb",
+          24
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ],
+    "charges": 1
+  }
+]
