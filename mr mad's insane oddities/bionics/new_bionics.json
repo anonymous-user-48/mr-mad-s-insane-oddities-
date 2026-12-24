@@ -1,5 +1,5 @@
 [
-  {
+{
     "id": "bio_nl_laser_reader",
     "type": "bionic",
     "name": { "str": "Laser-Assisted Reading Device" },
@@ -20,7 +20,7 @@
       }
     ]
   },
-  {
+{
     "id": "bio_nl_laser_reader",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -31,7 +31,7 @@
     "weight": "100 g",
     "difficulty": 4
   },
-  {
+{
     "id": "bio_taser",
     "type": "bionic",
     "name": { "str": "Super Stun Gun" },
@@ -42,7 +42,7 @@
     "points": 2,
     "flags": [ "BIONIC_GUN" ]
   },
-  {
+{
     "id": "bio_taser_gun",
     "type": "GUN",
     "weapon_category": [ "ENERGY_WEAPONS" ],
@@ -62,7 +62,7 @@
     "ammo_effects": [ "NO_PENETRATE_OBSTACLES", "LARGE_BEANBAG" ],
     "flags": [ "NEVER_JAMS", "NO_DROP", "NO_UNWIELD", "TRADER_AVOID" ]
   },
-  {
+{
     "id": "bio_taser",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -73,62 +73,36 @@
     "weight": "400 g",
     "difficulty": 5
   },
-  {
-    "id": "bio_multimeter",
-    "type": "bionic",
-    "name": { "str": "Integrated Multimeter" },
-    "description": "Probe contacts in your fingertips and a measuring unit in your forearms let you test electrical systems by touch.  You can check the status of local grid connections and battery charge, make modifications to grid connections, and use it in place of a voltmeter when crafting.",
-    "occupied_bodyparts": [ [ "hand_l", 1 ], [ "hand_r", 1 ], [ "arm_l", 1 ], [ "arm_r", 1 ] ],
-    "fake_item": "voltmeter_bionic",
-    "available_upgrades": [ "bio_electrokit" ],
-    "starting_bionic": true,
-    "points": 1,
-    "flags": [ "BIONIC_TOGGLED", "BIONIC_NPC_USABLE", "BIONIC_TOOLS", "INITIALLY_ACTIVATE" ]
-  },
-  {
-    "id": "bio_multimeter",
-    "copy-from": "bionic_general_npc_usable",
-    "type": "BIONIC_ITEM",
-    "name": { "str": "Integrated Multimeter CBM" },
-    "looks_like": "bio_int_enhancer",
-    "description": "Fingertip probe contacts and a forearm measuring unit meant to let the user test electrical systems by touch: checking grid connections and battery charge, modifying grid connections, and standing in for a voltmeter when crafting.",
-    "price": "1200 USD",
-    "weight": "300 g",
-    "difficulty": 4
-  },
-  {
+{
     "id": "bio_electrokit",
     "type": "bionic",
     "name": { "str": "Integrated Circuitry Toolset" },
     "description": "Your fingers and forearms house a bench electronics kit: a soldering iron, voltage probes, and small screwdrivers.  You can use them in place of those tools when crafting.",
     "occupied_bodyparts": [ [ "arm_l", 1 ], [ "arm_r", 1 ], [ "hand_l", 2 ], [ "hand_r", 2 ] ],
-    "upgraded_bionic": "bio_multimeter",
     "points": 2,
     "flags": [ "BIONIC_SHOCKPROOF" ],
     "bio_enchantments": [
       { "fake_items": [ "soldering_iron", "screwdriver_set", "voltmeter" ] }
     ]
   },
-  {
-    "id": "bio_electrokit_upgrade",
-    "bionic_id": "bio_electrokit",
+{
+    "id": "bio_electrokit",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
-    "name": { "str": "Integrated Circuitry Toolset Upgrade CBM" },
+    "name": { "str": "Integrated Circuitry Toolset CBM" },
     "looks_like": "bio_power_storage_mkII",
-    "description": "A kit for upgrading a pre-installed integrated multimeter into a full circuitry toolset, adding a soldering iron and small screwdrivers to the voltage probes.",
+    "description": "A bench electronics kit meant to be implanted in the user's fingers and forearms: a soldering iron, voltage probes, and small screwdrivers that can stand in for those tools when crafting.",
     "price": "3000 USD",
     "weight": "300 g",
-    "difficulty": 5,
-    "is_upgrade": true
+    "difficulty": 5
   },
-  {
+{
     "id": "bio_flashlight",
     "copy-from": "bio_flashlight",
     "type": "bionic",
     "included_bionics": [ "bio_flashlight_highmode" ]
   },
-  {
+{
     "id": "bio_flashlight_highmode",
     "type": "bionic",
     "name": { "str": "Ultrabright Flashlight" },
@@ -145,31 +119,7 @@
       }
     ]
   },
-  {
-    "id": "bio_internal_chronometer",
-    "type": "bionic",
-    "name": { "str": "Internal Chronometer" },
-    "description": "A precise clock implanted in your head keeps time for you at all times, and can wake you with a silent internal alarm that only you perceive.",
-    "occupied_bodyparts": [ [ "head", 1 ] ],
-    "starting_bionic": true,
-    "points": 1,
-    "flags": [ "BIONIC_NPC_USABLE" ],
-    "bio_enchantments": [
-      { "flags": [ "INTERNAL_ALARMCLOCK", "WATCH" ] }
-    ]
-  },
-  {
-    "id": "bio_internal_chronometer",
-    "copy-from": "bionic_general_npc_usable",
-    "type": "BIONIC_ITEM",
-    "name": { "str": "Internal Chronometer CBM" },
-    "looks_like": "bio_int_enhancer",
-    "description": "A head-implanted clock meant to give the user the time at all times, with a silent internal alarm clock function.",
-    "price": "250 USD",
-    "weight": "100 g",
-    "difficulty": 1
-  },
-  {
+{
     "id": "bio_lampoil",
     "type": "bionic",
     "name": { "str": "Oil Generator" },
@@ -184,7 +134,7 @@
     "points": 2,
     "flags": [ "BIONIC_POWER_SOURCE", "BIONIC_NPC_USABLE", "BIONIC_TOGGLED" ]
   },
-  {
+{
     "id": "bio_lampoil",
     "copy-from": "bionic_general_npc_usable",
     "type": "BIONIC_ITEM",
@@ -195,7 +145,7 @@
     "weight": "600 g",
     "difficulty": 5
   },
-  {
+{
     "id": "bio_recoil",
     "type": "bionic",
     "name": { "str": "Recoil Compensators" },
@@ -205,7 +155,7 @@
     "flags": [ "BIONIC_NPC_USABLE" ],
     "bio_enchantments": [ { "condition": "ALWAYS", "values": [ { "value": "RANGED_RECOIL", "multiply": -0.35 } ] } ]
   },
-  {
+{
     "id": "bio_recoil",
     "copy-from": "bionic_general_npc_usable",
     "type": "BIONIC_ITEM",
@@ -216,51 +166,7 @@
     "weight": "500 g",
     "difficulty": 5
   },
-  {
-    "id": "bio_emp_directional",
-    "type": "bionic",
-    "name": { "str": "Directional EMP" },
-    "description": "Parabolic EMP generators in your right palm fire a short-ranged, inaccurate pulse for 50 kJ that bursts into an electromagnetic blast where it lands, disabling electronics and robots.  Far less precise than a dedicated EMP projector, and mostly useless against anything without circuits.",
-    "occupied_bodyparts": [ [ "arm_r", 1 ], [ "hand_r", 2 ] ],
-    "act_cost": "50 kJ",
-    "fake_item": "bio_emp_directional_gun",
-    "points": 3,
-    "flags": [ "BIONIC_GUN" ]
-  },
-  {
-    "id": "bio_emp_directional",
-    "copy-from": "bionic_general",
-    "type": "BIONIC_ITEM",
-    "name": { "str": "Directional EMP CBM" },
-    "looks_like": "bio_int_enhancer",
-    "description": "Parabolic EMP generators meant to be mounted in the user's right palm, firing a short-ranged, inaccurate 50 kJ pulse that bursts into an electromagnetic blast on impact, disabling electronics and robots.",
-    "price": "7200 USD",
-    "difficulty": 5
-  },
-  {
-    "id": "bio_emp_directional_gun",
-    "type": "GUN",
-    "name": { "str": "directional EMP" },
-    "description": "this a pseudo item",
-    "weight": "500 g",
-    "volume": "500 ml",
-    "price": "0 cent",
-    "to_hit": -2,
-    "bashing": 4,
-    "material": [ "steel", "plastic" ],
-    "symbol": "(",
-    "color": "cyan",
-    "skill": "shotgun",
-    "range": 6,
-    "ranged_damage": { "damage_type": "electric", "amount": 15, "armor_penetration": 5 },
-    "dispersion": 300,
-    "durability": 10,
-    "loudness": 20,
-    "modes": [ [ "DEFAULT", "single blast", 1 ] ],
-    "ammo_effects": [ "NO_PENETRATE_OBSTACLES", "DRAW_AS_LINE", "EMP" ],
-    "flags": [ "NEVER_JAMS", "NO_DROP", "NO_UNLOAD", "TRADER_AVOID" ]
-  },
-  {
+{
     "id": "bio_creeyncaggii",
     "type": "bionic",
     "name": { "str": "Heart of the Warrior" },
@@ -288,7 +194,7 @@
       }
     ]
   },
-  {
+{
     "id": "bio_creeyncaggii",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -298,7 +204,7 @@
     "price": "15 kUSD",
     "difficulty": 8
   },
-  {
+{
     "id": "bio_pitch_perfect",
     "type": "bionic",
     "name": { "str": "Throwing Assist" },
@@ -315,7 +221,7 @@
       }
     ]
   },
-  {
+{
     "id": "bio_pitch_perfect",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -326,7 +232,7 @@
     "weight": "400 g",
     "difficulty": 6
   },
-  {
+{
     "id": "bio_synlungs",
     "type": "bionic",
     "name": { "str": "Synthetic Lungs" },
@@ -355,7 +261,7 @@
       }
     ]
   },
-  {
+{
     "id": "bio_synlungs",
     "copy-from": "bionic_general",
     "type": "BIONIC_ITEM",
@@ -366,7 +272,7 @@
     "weight": "1500 g",
     "difficulty": 10
   },
-  {
+{
     "id": "bio_faulty_electromagnetic_leak",
     "type": "bionic",
     "name": { "str": "Electromagnetic Leak" },
@@ -377,7 +283,7 @@
     "starting_bionic": true,
     "points": -1
   },
-  {
+{
     "id": "bio_faulty_electromagnetic_leak",
     "copy-from": "bionic_general_faulty",
     "type": "BIONIC_ITEM",
@@ -386,7 +292,7 @@
     "weight": "300 g",
     "difficulty": 7
   },
-  {
+{
     "id": "bio_radleak",
     "type": "bionic",
     "name": { "str": "Radioactive Leak" },
@@ -397,7 +303,7 @@
     "points": -2,
     "bio_enchantments": [ { "ench_effects": [ { "effect": "radleak_irradiation", "intensity": 1 } ] } ]
   },
-  {
+{
     "id": "bio_radleak",
     "copy-from": "bionic_general_faulty",
     "type": "BIONIC_ITEM",

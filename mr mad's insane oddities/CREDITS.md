@@ -5,8 +5,7 @@ Cataclysm: Dark Days Ahead (https://github.com/CleverRaven/Cataclysm-DDA),
 which is released under the Creative Commons Attribution-ShareAlike 3.0
 license (CC BY-SA 3.0): Laser-Assisted Reading Device, Super Stun Gun,
 Integrated Circuitry Toolset, Ultrabright Flashlight,
-Integrated Multimeter, Internal Chronometer, Oil Generator, Recoil
-Compensators, Directional EMP, Heart of the
+Oil Generator, Recoil Compensators, Heart of the
 Warrior, Throwing Assist, Synthetic Lungs, Electromagnetic Leak, and
 Radioactive Leak.
 

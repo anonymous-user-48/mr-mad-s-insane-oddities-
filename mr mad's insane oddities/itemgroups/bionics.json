@@ -12,16 +12,8 @@
         "prob": 10
       },
       {
-        "item": "bio_electrokit_upgrade",
+        "item": "bio_electrokit",
         "prob": 2
-      },
-      {
-        "item": "bio_multimeter",
-        "prob": 10
-      },
-      {
-        "item": "bio_internal_chronometer",
-        "prob": 10
       },
       {
         "item": "bio_lampoil",
@@ -30,10 +22,6 @@
       {
         "item": "bio_recoil",
         "prob": 5
-      },
-      {
-        "item": "bio_emp_directional",
-        "prob": 2
       },
       {
         "item": "bio_pitch_perfect",
@@ -50,14 +38,6 @@
     "id": "bionics_common",
     "subtype": "distribution",
     "items": [
-      {
-        "item": "bio_multimeter",
-        "prob": 10
-      },
-      {
-        "item": "bio_internal_chronometer",
-        "prob": 10
-      },
       {
         "item": "bio_lampoil",
         "prob": 5
@@ -88,10 +68,6 @@
         "prob": 5
       },
       {
-        "item": "bio_emp_directional",
-        "prob": 5
-      },
-      {
         "item": "bio_pitch_perfect",
         "prob": 5
       }
@@ -107,10 +83,6 @@
         "prob": 5
       },
       {
-        "item": "bio_emp_directional",
-        "prob": 2
-      },
-      {
         "item": "bio_creeyncaggii",
         "prob": 1
       }
@@ -122,7 +94,7 @@
     "subtype": "distribution",
     "items": [
       {
-        "item": "bio_electrokit_upgrade",
+        "item": "bio_electrokit",
         "prob": 5
       }
     ]
@@ -137,7 +109,7 @@
         "prob": 5
       },
       {
-        "item": "bio_electrokit_upgrade",
+        "item": "bio_electrokit",
         "prob": 5
       },
       {
