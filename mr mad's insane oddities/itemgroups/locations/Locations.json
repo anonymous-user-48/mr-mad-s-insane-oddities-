@@ -12,6 +12,10 @@
       {
         "group": "nested_lahti",
         "prob": 2
+      },
+      {
+        "group": "nested_ptrd41",
+        "prob": 3
       }
     ]
   },

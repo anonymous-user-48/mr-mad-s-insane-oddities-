@@ -450,5 +450,50 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nested_ptrd41",
+    "type": "item_group",
+    "//": "PTRD-41 with some 14.5x114mm ammo.",
+    "subtype": "collection",
+    "ammo": 100,
+    "entries": [
+      {
+        "item": "ptrd41",
+        "charges-min": 1,
+        "charges-max": 1
+      },
+      {
+        "item": "14.5x114_b32",
+        "charges": [
+          10,
+          20
+        ]
+      },
+      {
+        "item": "14.5x114_bs41",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      },
+      {
+        "item": "14.5x114_bzt",
+        "prob": 50,
+        "charges": [
+          5,
+          10
+        ]
+      },
+      {
+        "item": "14.5x114_mdz",
+        "prob": 25,
+        "charges": [
+          3,
+          5
+        ]
+      }
+    ]
   }
 ]

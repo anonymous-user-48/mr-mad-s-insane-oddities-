@@ -72,5 +72,78 @@
         1
       ]
     ]
+  },
+  {
+    "id": "ptrd41",
+    "copy-from": "rifle_1shot",
+    "type": "GUN",
+    "name": {
+      "str_sp": "PTRD-41"
+    },
+    "description": "A Soviet single-shot anti-tank rifle from the Second World War, designed by Vasily Degtyaryov and chambered in 14.5x114mm.  Just over two metres long and over 17 kilograms, loaded one round at a time, with a bipod and a massive muzzle brake.  Recoil opens the bolt and ejects the spent case, so the next round only has to be dropped in and the bolt closed.  It was built to punch through light tank armor, and it can be shoulder-fired standing, but the bipod is there for a reason.",
+    "weight": "17300 g",
+    "volume": "4000 ml",
+    "price": "4000 USD",
+    "price_postapoc": "400 USD",
+    "to_hit": -5,
+    "bashing": 18,
+    "material": [
+      "steel",
+      "wood"
+    ],
+    "color": "dark_gray",
+    "ammo": "14.5x114",
+    "range": 125,
+    "ranged_damage": {
+      "damage_type": "bullet",
+      "amount": -5
+    },
+    "dispersion": 100,
+    "handling": 18,
+    "durability": 8,
+    "reload": 500,
+    "barrel_volume": "3000 ml",
+    "modes": [
+      [
+        "DEFAULT",
+        "manual",
+        1
+      ]
+    ],
+    "default_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "built_in_mods": [
+      "bipod",
+      "muzzle_brake"
+    ],
+    "clip_size": 1,
+    "valid_mod_locations": [
+      [
+        "accessories",
+        2
+      ],
+      [
+        "mechanism",
+        4
+      ],
+      [
+        "rail",
+        1
+      ],
+      [
+        "sights",
+        1
+      ],
+      [
+        "sling",
+        1
+      ],
+      [
+        "stock",
+        1
+      ]
+    ]
   }
 ]

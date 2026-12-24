@@ -136,6 +136,10 @@
       {
         "group": "nested_solothurn_1100",
         "prob": 1
+      },
+      {
+        "group": "nested_ptrd41",
+        "prob": 3
       }
     ]
   }
