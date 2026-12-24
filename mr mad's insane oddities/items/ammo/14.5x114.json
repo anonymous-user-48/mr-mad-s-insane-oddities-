@@ -106,5 +106,101 @@
         "NO_PENETRATE_OBSTACLES"
       ]
     }
+  },
+  {
+    "id": "14.5x114_b32_reloaded",
+    "copy-from": "14.5x114_b32",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm B-32 API, handmade"
+    },
+    "description": "Hand-loaded 14.5x114mm B-32 armor-piercing incendiary ammunition.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "14.5x114_bs41_reloaded",
+    "copy-from": "14.5x114_bs41",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm BS-41 API, handmade"
+    },
+    "description": "Hand-loaded 14.5x114mm BS-41 armor-piercing incendiary ammunition with a hardened penetrator core.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "14.5x114_bzt_reloaded",
+    "copy-from": "14.5x114_bzt",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm BZT API-T, handmade"
+    },
+    "description": "Hand-loaded 14.5x114mm BZT armor-piercing incendiary tracer ammunition.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "14.5x114_mdz_reloaded",
+    "copy-from": "14.5x114_mdz",
+    "type": "AMMO",
+    "name": {
+      "str": "14.5x114mm MDZ HEI, handmade"
+    },
+    "description": "Hand-loaded 14.5x114mm MDZ high-explosive incendiary ammunition.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
   }
 ]

@@ -33,5 +33,29 @@
       "COOKOFF",
       "NEVER_MISFIRES"
     ]
+  },
+  {
+    "id": "7.92x107_ds_reloaded",
+    "copy-from": "7.92x107_ds",
+    "type": "AMMO",
+    "name": {
+      "str": "7.92x107mm DS, handmade"
+    },
+    "description": "Hand-loaded 7.92x107mm DS anti-tank ammunition with a lead-core bullet.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
   }
 ]

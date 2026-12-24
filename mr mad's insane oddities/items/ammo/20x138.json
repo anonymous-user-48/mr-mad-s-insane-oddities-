@@ -62,5 +62,53 @@
         "NO_PENETRATE_OBSTACLES"
       ]
     }
+  },
+  {
+    "id": "20x138_ap_reloaded",
+    "copy-from": "20x138_ap",
+    "type": "AMMO",
+    "name": {
+      "str": "20x138mmB AP, handmade"
+    },
+    "description": "Hand-loaded 20x138mmB armor-piercing ammunition.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  },
+  {
+    "id": "20x138_he_reloaded",
+    "copy-from": "20x138_he",
+    "type": "AMMO",
+    "name": {
+      "str": "20x138mmB HE, handmade"
+    },
+    "description": "Hand-loaded 20x138mmB high-explosive ammunition.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
   }
 ]
