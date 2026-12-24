@@ -1,1 +1,451 @@
-[]
+[
+  {
+    "id": "bio_nl_laser_reader",
+    "type": "bionic",
+    "name": { "str": "Laser-Assisted Reading Device" },
+    "description": "A low-power laser scanner and reading light are mounted at your eyes.  While active, the scanner tracks the page and feeds the text to your visual cortex, letting you read about 20% faster, and the light is bright enough to read by in the dark.",
+    "occupied_bodyparts": [ [ "eyes", 1 ] ],
+    "act_cost": "2 J",
+    "react_cost": "2 J",
+    "time": 1,
+    "points": 1,
+    "flags": [ "BIONIC_TOGGLED" ],
+    "bio_enchantments": [
+      {
+        "conditions": [ "ACTIVE" ],
+        "values": [
+          { "value": "READING_SPEED", "multiply": -0.2 },
+          { "value": "LUMINATION", "max": 10 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_nl_laser_reader",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Laser-Assisted Reading Device CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "An eye-mounted laser scanner and reading light.  Once installed and active, it lets the user read about 20% faster and provides enough light to read in the dark.",
+    "price": "1500 USD",
+    "weight": "100 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_taser",
+    "type": "bionic",
+    "name": { "str": "Super Stun Gun" },
+    "description": "A capacitor bank in your right forearm feeds a pair of contact probes in your palm.  Activate it to deliver a powerful electric shock to an adjacent target, which can stun weaker creatures.",
+    "occupied_bodyparts": [ [ "arm_r", 2 ], [ "hand_r", 2 ] ],
+    "act_cost": "10 kJ",
+    "fake_item": "bio_taser_gun",
+    "points": 2,
+    "flags": [ "BIONIC_GUN" ]
+  },
+  {
+    "id": "bio_taser_gun",
+    "type": "GUN",
+    "weapon_category": [ "ENERGY_WEAPONS" ],
+    "name": { "str": "super stun gun" },
+    "description": "this a pseudo item",
+    "volume": "500 ml",
+    "price": "0 cent",
+    "material": [ "steel", "plastic" ],
+    "symbol": "(",
+    "color": "cyan",
+    "skill": "pistol",
+    "range": 1,
+    "ranged_damage": { "damage_type": "electric", "amount": 12 },
+    "dispersion": 20,
+    "durability": 10,
+    "loudness": 15,
+    "ammo_effects": [ "NO_PENETRATE_OBSTACLES", "LARGE_BEANBAG" ],
+    "flags": [ "NEVER_JAMS", "NO_DROP", "NO_UNWIELD", "TRADER_AVOID" ]
+  },
+  {
+    "id": "bio_taser",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Super Stun Gun CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "A forearm capacitor bank and palm contact probes.  Once installed, activating it delivers a powerful electric shock to an adjacent target, which can stun weaker creatures.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_multimeter",
+    "type": "bionic",
+    "name": { "str": "Integrated Multimeter" },
+    "description": "Probe contacts in your fingertips and a measuring unit in your forearms let you test electrical systems by touch.  You can check the status of local grid connections and battery charge, make modifications to grid connections, and use it in place of a voltmeter when crafting.",
+    "occupied_bodyparts": [ [ "hand_l", 1 ], [ "hand_r", 1 ], [ "arm_l", 1 ], [ "arm_r", 1 ] ],
+    "fake_item": "voltmeter_bionic",
+    "available_upgrades": [ "bio_electrokit" ],
+    "starting_bionic": true,
+    "points": 1,
+    "flags": [ "BIONIC_TOGGLED", "BIONIC_NPC_USABLE", "BIONIC_TOOLS", "INITIALLY_ACTIVATE" ]
+  },
+  {
+    "id": "bio_multimeter",
+    "copy-from": "bionic_general_npc_usable",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Integrated Multimeter CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "Fingertip probe contacts and a forearm measuring unit meant to let the user test electrical systems by touch: checking grid connections and battery charge, modifying grid connections, and standing in for a voltmeter when crafting.",
+    "price": "1200 USD",
+    "weight": "300 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_electrokit",
+    "type": "bionic",
+    "name": { "str": "Integrated Circuitry Toolset" },
+    "description": "Your fingers and forearms house a bench electronics kit: a soldering iron, voltage probes, and small screwdrivers.  You can use them in place of those tools when crafting.",
+    "occupied_bodyparts": [ [ "arm_l", 1 ], [ "arm_r", 1 ], [ "hand_l", 2 ], [ "hand_r", 2 ] ],
+    "upgraded_bionic": "bio_multimeter",
+    "points": 2,
+    "flags": [ "BIONIC_SHOCKPROOF" ],
+    "bio_enchantments": [
+      { "fake_items": [ "soldering_iron", "screwdriver_set", "voltmeter" ] }
+    ]
+  },
+  {
+    "id": "bio_electrokit_upgrade",
+    "bionic_id": "bio_electrokit",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Integrated Circuitry Toolset Upgrade CBM" },
+    "looks_like": "bio_power_storage_mkII",
+    "description": "A kit for upgrading a pre-installed integrated multimeter into a full circuitry toolset, adding a soldering iron and small screwdrivers to the voltage probes.",
+    "price": "3000 USD",
+    "weight": "300 g",
+    "difficulty": 5,
+    "is_upgrade": true
+  },
+  {
+    "id": "bio_flashlight",
+    "copy-from": "bio_flashlight",
+    "type": "bionic",
+    "included_bionics": [ "bio_flashlight_highmode" ]
+  },
+  {
+    "id": "bio_flashlight_highmode",
+    "type": "bionic",
+    "name": { "str": "Ultrabright Flashlight" },
+    "description": "Your cranial flashlight can be overdriven far beyond its normal brightness, flooding the area with light at a much higher power cost.",
+    "act_cost": "20 J",
+    "react_cost": "20 J",
+    "time": 1,
+    "included": true,
+    "flags": [ "BIONIC_TOGGLED" ],
+    "bio_enchantments": [
+      {
+        "conditions": [ "ACTIVE" ],
+        "values": [ { "value": "LUMINATION", "max": 800 } ]
+      }
+    ]
+  },
+  {
+    "id": "bio_internal_chronometer",
+    "type": "bionic",
+    "name": { "str": "Internal Chronometer" },
+    "description": "A precise clock implanted in your head keeps time for you at all times, and can wake you with a silent internal alarm that only you perceive.",
+    "occupied_bodyparts": [ [ "head", 1 ] ],
+    "starting_bionic": true,
+    "points": 1,
+    "flags": [ "BIONIC_NPC_USABLE" ],
+    "bio_enchantments": [
+      { "flags": [ "INTERNAL_ALARMCLOCK", "WATCH" ] }
+    ]
+  },
+  {
+    "id": "bio_internal_chronometer",
+    "copy-from": "bionic_general_npc_usable",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Internal Chronometer CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "A head-implanted clock meant to give the user the time at all times, with a silent internal alarm clock function.",
+    "price": "250 USD",
+    "weight": "100 g",
+    "difficulty": 1
+  },
+  {
+    "id": "bio_lampoil",
+    "type": "bionic",
+    "name": { "str": "Oil Generator" },
+    "description": "A compact burner and fuel bladders in your torso slowly generate bionic power by burning lamp oil or motor oil.  It holds up to 500 ml of fuel and gives off noticeable heat while running.  Can be toggled on and off at will.",
+    "occupied_bodyparts": [ [ "torso", 8 ] ],
+    "fuel_options": [ "lamp_oil", "motor_oil" ],
+    "fuel_capacity": 500,
+    "fuel_efficiency": 0.35,
+    "exothermic_power_gen": true,
+    "time": 1,
+    "starting_bionic": true,
+    "points": 2,
+    "flags": [ "BIONIC_POWER_SOURCE", "BIONIC_NPC_USABLE", "BIONIC_TOGGLED" ]
+  },
+  {
+    "id": "bio_lampoil",
+    "copy-from": "bionic_general_npc_usable",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Oil Generator CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "A torso burner with fuel bladders holding up to 500 ml, meant to generate bionic power by burning lamp oil or motor oil.  It gives off noticeable heat while running.",
+    "price": "2000 USD",
+    "weight": "600 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_recoil",
+    "type": "bionic",
+    "name": { "str": "Recoil Compensators" },
+    "description": "Shock-absorbing linkages in your wrists and elbows soak up the kick of every shot you fire, cutting felt recoil by about a third.  Passive and always on; it does nothing for melee or thrown weapons.",
+    "occupied_bodyparts": [ [ "arm_l", 3 ], [ "arm_r", 3 ], [ "hand_l", 1 ], [ "hand_r", 1 ] ],
+    "points": 2,
+    "flags": [ "BIONIC_NPC_USABLE" ],
+    "bio_enchantments": [ { "condition": "ALWAYS", "values": [ { "value": "RANGED_RECOIL", "multiply": -0.35 } ] } ]
+  },
+  {
+    "id": "bio_recoil",
+    "copy-from": "bionic_general_npc_usable",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Recoil Compensators CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "Shock-absorbing linkages meant to be installed in the user's wrists and elbows, cutting felt recoil from firearms by about a third.  Passive once installed.",
+    "price": "4500 USD",
+    "weight": "500 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_nl_antigravity_jump",
+    "type": "bionic",
+    "name": { "str": "Antigravity Leap Assist" },
+    "description": "Gravity-nullifying coils in your legs and torso let you hurl yourself up to 8 tiles in a chosen direction in a single bound, at a cost of 250 kJ per leap.  Use the Antigravity Leap ability granted on install.  It is a leap, not flight: you cannot hover, and you land wherever you aimed.",
+    "occupied_bodyparts": [ [ "torso", 4 ], [ "leg_l", 6 ], [ "leg_r", 6 ] ],
+    "learned_spells": [ [ "antigravity_leap", 0 ] ],
+    "points": 3,
+    "flags": [ "BIONIC_SHOCKPROOF" ]
+  },
+  {
+    "id": "bio_nl_antigravity_jump",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Antigravity Leap Assist CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "Gravity-nullifying coils meant to be installed in the user's legs and torso, granting an 8-tile leap in a chosen direction at a cost of 250 kJ per use.  It cannot hover or fly.",
+    "price": "12 kUSD",
+    "difficulty": 7
+  },
+  {
+    "id": "antigravity_leap",
+    "type": "SPELL",
+    "name": { "str": "Antigravity Leap" },
+    "description": "Leap up to 8 tiles in a chosen direction for 250 kJ of bionic power.",
+    "message": "You launch yourself through the air!",
+    "effect": "target_attack",
+    "valid_targets": [ "ground" ],
+    "flags": [ "SWAP_POS", "NO_FAIL", "NO_HANDS", "NO_EXPLOSION_VFX" ],
+    "min_range": 8,
+    "max_range": 8,
+    "min_aoe": 0,
+    "max_aoe": 0,
+    "difficulty": 0,
+    "max_level": 0,
+    "spell_class": "NONE",
+    "energy_source": "BIONIC",
+    "base_energy_cost": 250,
+    "final_energy_cost": 250,
+    "base_casting_time": 100,
+    "final_casting_time": 100
+  },
+  {
+    "id": "bio_emp_directional",
+    "type": "bionic",
+    "name": { "str": "Directional EMP" },
+    "description": "Parabolic EMP generators in your right palm fire a short-ranged, inaccurate pulse for 50 kJ that bursts into an electromagnetic blast where it lands, disabling electronics and robots.  Far less precise than a dedicated EMP projector, and mostly useless against anything without circuits.",
+    "occupied_bodyparts": [ [ "arm_r", 1 ], [ "hand_r", 2 ] ],
+    "act_cost": "50 kJ",
+    "fake_item": "bio_emp_directional_gun",
+    "points": 3,
+    "flags": [ "BIONIC_GUN" ]
+  },
+  {
+    "id": "bio_emp_directional",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Directional EMP CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "Parabolic EMP generators meant to be mounted in the user's right palm, firing a short-ranged, inaccurate 50 kJ pulse that bursts into an electromagnetic blast on impact, disabling electronics and robots.",
+    "price": "7200 USD",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_emp_directional_gun",
+    "type": "GUN",
+    "name": { "str": "directional EMP" },
+    "description": "this a pseudo item",
+    "weight": "500 g",
+    "volume": "500 ml",
+    "price": "0 cent",
+    "to_hit": -2,
+    "bashing": 4,
+    "material": [ "steel", "plastic" ],
+    "symbol": "(",
+    "color": "cyan",
+    "skill": "shotgun",
+    "range": 6,
+    "ranged_damage": { "damage_type": "electric", "amount": 15, "armor_penetration": 5 },
+    "dispersion": 300,
+    "durability": 10,
+    "loudness": 20,
+    "modes": [ [ "DEFAULT", "single blast", 1 ] ],
+    "ammo_effects": [ "NO_PENETRATE_OBSTACLES", "DRAW_AS_LINE", "EMP" ],
+    "flags": [ "NEVER_JAMS", "NO_DROP", "NO_UNLOAD", "TRADER_AVOID" ]
+  },
+  {
+    "id": "bio_creeyncaggii",
+    "type": "bionic",
+    "name": { "str": "Heart of the Warrior" },
+    "description": "Your heart has been replaced by an oversized, tireless pump that never quite lets you rest.  While active it draws a trickle of power: you tire far more slowly, your stamina pool and recovery are greatly increased, wounds knit faster, and your blood runs hot enough to shrug off cold — but your metabolism burns through food much faster.  It is your heart now; it cannot be removed, and it overrides any natural cardio adaptations.",
+    "occupied_bodyparts": [ [ "torso", 16 ] ],
+    "act_cost": "1 J",
+    "react_cost": "1 J",
+    "time": 1,
+    "points": 5,
+    "flags": [ "BIONIC_TOGGLED", "INITIALLY_ACTIVATE", "BIONIC_SLEEP_FRIENDLY", "BIONIC_SHOCKPROOF" ],
+    "canceled_mutations": [ "GOODCARDIO", "GOODCARDIO2", "BADCARDIO", "PERSISTENCE_HUNTER", "PERSISTENCE_HUNTER2" ],
+    "can_uninstall": false,
+    "no_uninstall_reason": "The Heart of the Warrior is the patient's heart now, remove it and the patient would die",
+    "bio_enchantments": [
+      {
+        "conditions": [ "ACTIVE" ],
+        "values": [
+          { "value": "FATIGUE", "multiply": -0.4 },
+          { "value": "STAMINA_CAP", "multiply": 0.4 },
+          { "value": "STAMINA_REGEN", "multiply": 0.4 },
+          { "value": "METABOLISM", "multiply": 0.5 },
+          { "value": "CLIMATE_CONTROL_HEATING", "add": 375 }
+        ],
+        "mutations": [ "FASTHEALER" ]
+      }
+    ]
+  },
+  {
+    "id": "bio_creeyncaggii",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Heart of the Warrior CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "An oversized artificial heart meant to replace the user's own, permanently.  While active the user tires far more slowly, gains greatly increased stamina and recovery, heals faster, and resists cold, at the cost of a much faster metabolism.  It cannot be uninstalled.",
+    "price": "15 kUSD",
+    "difficulty": 8
+  },
+  {
+    "id": "bio_pitch_perfect",
+    "type": "bionic",
+    "name": { "str": "Throwing Assist" },
+    "description": "A ballistic coprocessor and fine motor servos in your arms continuously calculate trajectories and correct your release.  Your effective throwing skill is increased by 3 and you throw 20% faster.  It does not make thrown objects hit harder on its own, and it does nothing for guns or bows.",
+    "occupied_bodyparts": [ [ "head", 2 ], [ "arm_l", 3 ], [ "arm_r", 3 ], [ "hand_l", 1 ], [ "hand_r", 1 ] ],
+    "points": 2,
+    "flags": [ "BIONIC_NPC_USABLE" ],
+    "bio_enchantments": [
+      {
+        "values": [
+          { "value": "SKILL_LEVEL_THROW", "add": 3 },
+          { "value": "THROW_ATTACK_COST", "multiply": -0.2 }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_pitch_perfect",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Throwing Assist CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "A ballistic coprocessor and arm servos meant to calculate trajectories and correct the user's release, increasing effective throwing skill by 3 and throwing speed by 20%.  It does not increase thrown damage on its own and does nothing for guns or bows.",
+    "price": "3000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_synlungs",
+    "type": "bionic",
+    "name": { "str": "Synthetic Lungs" },
+    "description": "Your lungs have been replaced with synthetic gas-exchange membranes.  While powered, your maximum stamina and stamina regeneration are increased by 50%, but the membranes are a constant burden on your immune system and your health improves more slowly.  They cannot be removed.  If they are switched off or run out of power, you cannot breathe: you will suffocate, taking ongoing damage until power is restored.  They do not let you breathe water.",
+    "occupied_bodyparts": [ [ "torso", 14 ], [ "mouth", 2 ] ],
+    "points": 2,
+    "flags": [ "BIONIC_TOGGLED", "BIONIC_SLEEP_FRIENDLY", "INITIALLY_ACTIVATE" ],
+    "act_cost": "3 J",
+    "react_cost": "3 J",
+    "time": 1,
+    "can_uninstall": false,
+    "no_uninstall_reason": "The synthetic lungs replaced the patient's own lungs; removing them would leave the patient unable to breathe",
+    "canceled_mutations": [ "ASTHMA", "BADCARDIO", "GOODCARDIO", "GOODCARDIO2" ],
+    "bio_enchantments": [
+      {
+        "conditions": [ "ACTIVE" ],
+        "values": [
+          { "value": "STAMINA_CAP", "multiply": 0.5 },
+          { "value": "STAMINA_REGEN", "multiply": 0.5 }
+        ]
+      },
+      { "values": [ { "value": "HEALTHY_MULT", "multiply": -0.2 } ] },
+      {
+        "conditions": [ "INACTIVE" ],
+        "ench_effects": [ { "effect": "synlungs_suffocating", "intensity": 1 } ]
+      }
+    ]
+  },
+  {
+    "id": "bio_synlungs",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Synthetic Lungs CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "Synthetic gas-exchange membranes meant to replace the user's lungs, increasing maximum stamina and stamina regeneration by 50% while powered, at the cost of slower health improvement.  WARNING: installation is permanent and the membranes need constant bionic power.  Without power the user cannot breathe and will suffocate.  Do not install without power storage and a power supply already in place.  They do not allow breathing water.",
+    "price": "8000 USD",
+    "weight": "1500 g",
+    "difficulty": 10
+  },
+  {
+    "id": "bio_faulty_electromagnetic_leak",
+    "type": "bionic",
+    "name": { "str": "Electromagnetic Leak" },
+    "description": "A damaged shielding coil leaks electromagnetic interference through your power system, reducing your bionic power storage capacity by 25 kJ.  Multiple leaks stack.",
+    "occupied_bodyparts": [ [ "torso", 2 ] ],
+    "capacity": "-25 kJ",
+    "flags": [ "BIONIC_FAULTY", "MULTIINSTALL" ],
+    "starting_bionic": true,
+    "points": -1
+  },
+  {
+    "id": "bio_faulty_electromagnetic_leak",
+    "copy-from": "bionic_general_faulty",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Electromagnetic Leak" },
+    "description": "A bionic module with a damaged shielding coil that would interfere with the user's power storage.",
+    "weight": "300 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_radleak",
+    "type": "bionic",
+    "name": { "str": "Radioactive Leak" },
+    "description": "A cracked radioisotope cell somewhere in your torso is slowly leaking radiation into your body, roughly a small dose every hour, for as long as it remains installed.",
+    "occupied_bodyparts": [ [ "torso", 3 ] ],
+    "flags": [ "BIONIC_FAULTY" ],
+    "starting_bionic": true,
+    "points": -2,
+    "bio_enchantments": [ { "ench_effects": [ { "effect": "radleak_irradiation", "intensity": 1 } ] } ]
+  },
+  {
+    "id": "bio_radleak",
+    "copy-from": "bionic_general_faulty",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Radioactive Leak" },
+    "description": "A bionic module with a cracked radioisotope cell.  It is faintly warm and clicks against a dosimeter.",
+    "weight": "400 g",
+    "difficulty": 8
+  }
+]

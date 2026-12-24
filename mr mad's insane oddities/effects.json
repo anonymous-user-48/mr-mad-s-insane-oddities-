@@ -38,5 +38,44 @@
     "type": "morale_type",
     "id": "morale_fuckit_crash",
     "text": "FUCKIT Crash"
+  },
+  {
+    "type": "effect_type",
+    "id": "synlungs_suffocating",
+    "name": [ "Suffocating" ],
+    "desc": [ "Your synthetic lungs are unpowered and you cannot breathe.  Restore bionic power before you suffocate." ],
+    "apply_message": "You can't breathe — your synthetic lungs have no power!",
+    "remove_message": "Your synthetic lungs cycle again and you can breathe.",
+    "rating": "bad",
+    "max_duration": "30 m",
+    "main_parts_only": true,
+    "harmful_cough": false,
+    "miss_messages": [ [ "You're gasping for air.", 3 ] ],
+    "base_mods": {
+      "speed_mod": [ -30 ],
+      "str_mod": [ -2 ],
+      "dex_mod": [ -3 ],
+      "int_mod": [ -2 ],
+      "per_mod": [ -2 ],
+      "cough_chance": [ 10 ],
+      "pain_min": [ 1 ],
+      "pain_chance": [ 10 ],
+      "pain_max_val": [ 40 ],
+      "hurt_min": [ 1 ],
+      "hurt_max": [ 3 ],
+      "hurt_chance": [ 5 ],
+      "stamina_min": [ -2 ],
+      "stamina_chance": [ 2 ]
+    },
+    "show_in_info": true
+  },
+  {
+    "type": "effect_type",
+    "id": "radleak_irradiation",
+    "name": [ "Radioactive Leak" ],
+    "desc": [ "A damaged bionic is slowly leaking radiation into your body." ],
+    "rating": "bad",
+    "base_mods": { "rad_min": [ 1 ], "rad_max": [ 2 ], "rad_tick": [ 3600 ] },
+    "show_in_info": true
   }
 ]

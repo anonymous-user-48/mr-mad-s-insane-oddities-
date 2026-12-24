@@ -1,0 +1,161 @@
+[
+  {
+    "type": "item_group",
+    "id": "bionics",
+    "items": [
+      {
+        "item": "bio_nl_laser_reader",
+        "prob": 5
+      },
+      {
+        "item": "bio_taser",
+        "prob": 10
+      },
+      {
+        "item": "bio_electrokit_upgrade",
+        "prob": 2
+      },
+      {
+        "item": "bio_multimeter",
+        "prob": 10
+      },
+      {
+        "item": "bio_internal_chronometer",
+        "prob": 10
+      },
+      {
+        "item": "bio_lampoil",
+        "prob": 10
+      },
+      {
+        "item": "bio_recoil",
+        "prob": 5
+      },
+      {
+        "item": "bio_emp_directional",
+        "prob": 2
+      },
+      {
+        "item": "bio_pitch_perfect",
+        "prob": 10
+      },
+      {
+        "item": "bio_synlungs",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_common",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "bio_multimeter",
+        "prob": 10
+      },
+      {
+        "item": "bio_internal_chronometer",
+        "prob": 10
+      },
+      {
+        "item": "bio_lampoil",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_survivalist",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "bio_taser",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_mil",
+    "items": [
+      {
+        "item": "bio_taser",
+        "prob": 5
+      },
+      {
+        "item": "bio_recoil",
+        "prob": 5
+      },
+      {
+        "item": "bio_emp_directional",
+        "prob": 5
+      },
+      {
+        "item": "bio_pitch_perfect",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_op",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "bio_recoil",
+        "prob": 5
+      },
+      {
+        "item": "bio_nl_antigravity_jump",
+        "prob": 1
+      },
+      {
+        "item": "bio_emp_directional",
+        "prob": 2
+      },
+      {
+        "item": "bio_creeyncaggii",
+        "prob": 1
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_tech",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "bio_electrokit_upgrade",
+        "prob": 5
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bionics_sci",
+    "subtype": "distribution",
+    "items": [
+      {
+        "item": "bio_nl_laser_reader",
+        "prob": 5
+      },
+      {
+        "item": "bio_electrokit_upgrade",
+        "prob": 5
+      },
+      {
+        "item": "bio_nl_antigravity_jump",
+        "prob": 1
+      },
+      {
+        "item": "bio_creeyncaggii",
+        "prob": 1
+      },
+      {
+        "item": "bio_synlungs",
+        "prob": 5
+      }
+    ]
+  }
+]
