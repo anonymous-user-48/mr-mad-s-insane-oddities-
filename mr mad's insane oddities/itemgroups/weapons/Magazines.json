@@ -4,14 +4,15 @@
     "id": "mags_milspec",
     "//": "Current military specification magazines, found at lab armories and military locations. The 25-round Widowmaker magazine is intentionally not included here.",
     "items": [
-      { "item": "WMaker_551_mag7", "prob": 10 },
-      { "item": "WMaker_551_mag10", "prob": 7 },
-      { "item": "ash12_mag", "prob": 7 },
-      { "item": "solothurn_mag10", "prob": 3 },
-      { "item": "ptrs41_clip", "prob": 3},
+      { "item": "WMaker_551_mag7", "prob": 10, "charges": [ 4, 7 ] },
+      { "item": "WMaker_551_mag10", "prob": 7, "charges": [ 5, 10 ] },
+      { "item": "ash12_mag", "prob": 7, "charges": [ 10, 20 ] },
+      { "item": "solothurn_mag10", "prob": 3, "charges": [ 5, 10 ] },
+      { "item": "ptrs41_clip", "prob": 3, "charges": [ 3, 5 ] },
       {
         "item": "lahti_mag10",
-        "prob": 3
+        "prob": 3,
+        "charges": [ 5, 10 ]
       },
       {
         "item": "lahti_skis",
@@ -19,11 +20,13 @@
       },
       {
         "item": "solothurn_mag20",
-        "prob": 2
+        "prob": 2,
+        "charges": [ 10, 20 ]
       },
       {
         "item": "wz35_mag4",
-        "prob": 3
+        "prob": 3,
+        "charges": [ 2, 4 ]
       }
     ]
   }

@@ -33,7 +33,7 @@
         "charges-max": 0
       },
       {
-        "group": "nested_kolibri",
+        "group": "nested_kolibri_store",
         "prob": 2
       }
     ]
@@ -44,7 +44,7 @@
     "//": "Gun store rifle displays.",
     "items": [
       {
-        "group": "nested_20mm",
+        "group": "nested_20mm_store",
         "prob": 3
       },
       {
@@ -58,11 +58,11 @@
         "charges-max": 0
       },
       {
-        "group": "nested_ssk950_110lb",
+        "group": "nested_ssk950_110lb_store",
         "prob": 2
       },
       {
-        "group": "nested_ssk950_50lb",
+        "group": "nested_ssk950_50lb_store",
         "prob": 1
       }
     ]

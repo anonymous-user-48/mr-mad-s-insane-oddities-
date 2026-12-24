@@ -23,19 +23,61 @@
     ]
   },
   {
+    "id": "nested_20mm_store",
+    "type": "item_group",
+    "//": "Anzio 20mm rifle, gun store display: unloaded, empty spare magazines, no loose ammo.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "Anzio20mm",
+        "charges": [
+          0,
+          0
+        ]
+      },
+      {
+        "item": "20x102mag",
+        "charges": [
+          0,
+          0
+        ]
+      },
+      {
+        "item": "20x102mag",
+        "prob": 50,
+        "charges": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
     "id": "nested_50beowulf_store",
     "type": "item_group",
     "subtype": "collection",
     "entries": [
       {
-        "item": "retool_ar15_50beowulf"
+        "item": "retool_ar15_50beowulf",
+        "charges": [
+          0,
+          0
+        ]
       },
       {
-        "item": "50beowulf_mag10"
+        "item": "50beowulf_mag10",
+        "charges": [
+          0,
+          0
+        ]
       },
       {
         "item": "50beowulf_mag20",
-        "prob": 50
+        "prob": 50,
+        "charges": [
+          0,
+          0
+        ]
       }
     ]
   },
@@ -74,6 +116,10 @@
         "count": [
           2,
           2
+        ],
+        "charges": [
+          3,
+          6
         ]
       },
       {
@@ -81,6 +127,32 @@
         "charges": [
           40,
           40
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nested_kolibri_store",
+    "type": "item_group",
+    "//": "Kolibri pistol, gun store display: unloaded, empty magazines, no loose ammo.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "kolibri_pistol",
+        "charges": [
+          0,
+          0
+        ]
+      },
+      {
+        "item": "kolibri_mag",
+        "count": [
+          2,
+          2
+        ],
+        "charges": [
+          0,
+          0
         ]
       }
     ]
@@ -95,7 +167,11 @@
         "item": "WMaker"
       },
       {
-        "item": "WMaker_551_mag7"
+        "item": "WMaker_551_mag7",
+        "charges": [
+          4,
+          7
+        ]
       },
       {
         "item": "551J",
@@ -116,7 +192,11 @@
         "item": "Jericho_carbine_kit"
       },
       {
-        "item": "WMaker_551_mag25"
+        "item": "WMaker_551_mag25",
+        "charges": [
+          13,
+          25
+        ]
       },
       {
         "item": "WMaker_551_mag25",
@@ -124,6 +204,10 @@
         "count": [
           2,
           2
+        ],
+        "charges": [
+          13,
+          25
         ]
       }
     ]
@@ -227,11 +311,19 @@
         "charges-max": 0
       },
       {
-        "item": "stanag30"
+        "item": "stanag30",
+        "charges": [
+          15,
+          30
+        ]
       },
       {
         "item": "stanag30",
-        "prob": 50
+        "prob": 50,
+        "charges": [
+          15,
+          30
+        ]
       },
       {
         "item": "223",
@@ -266,6 +358,21 @@
     ]
   },
   {
+    "id": "nested_ssk950_110lb_store",
+    "type": "item_group",
+    "//": "SSK .950 rifle, 110 lb version, gun store display: unloaded, no loose ammo.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "ssk950_110lb",
+        "charges": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
     "id": "nested_ssk950_50lb",
     "type": "item_group",
     "//": "SSK .950 rifle, 50 lb version (rarer), with a few .950 JDJ rounds.",
@@ -281,6 +388,21 @@
         "charges": [
           3,
           6
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nested_ssk950_50lb_store",
+    "type": "item_group",
+    "//": "SSK .950 rifle, 50 lb version, gun store display: unloaded, no loose ammo.",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "ssk950_50lb",
+        "charges": [
+          0,
+          0
         ]
       }
     ]
