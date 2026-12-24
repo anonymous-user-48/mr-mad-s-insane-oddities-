@@ -1,0 +1,45 @@
+[
+  {
+    "result": "50beowulf_fmj",
+    "type": "uncraft",
+    "skill_used": "fabrication",
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "time": "7 s",
+    "qualities": [
+      {
+        "id": "PULL",
+        "level": 2
+      }
+    ],
+    "components": [
+      [
+        [
+          "50beowulf_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          12
+        ]
+      ],
+      [
+        [
+          "copper",
+          4
+        ]
+      ]
+    ],
+    "charges": 1
+  }
+]
