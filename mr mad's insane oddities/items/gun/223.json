@@ -7,11 +7,11 @@
       "str": "XM29 OICW"
     },
     "description": "A 5.56mm carbine with an integrated semi-automatic 20mm grenade launcher. A cancelled US Army program meant to replace both the rifle and the grenade launcher; it was nearly twice the weight of an M4 with an M203.",
-    "weight": "8200 g",
+    "weight": "5700 g",
     "volume": "3500 ml",
     "barrel_volume": "250 ml",
     "price": "35000 USD",
-    "price_postapoc": "800 USD",
+    "price_postapoc": "150 USD",
     "material": [
       "steel",
       "plastic"

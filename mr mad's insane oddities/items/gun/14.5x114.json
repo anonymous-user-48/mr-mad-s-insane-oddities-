@@ -10,7 +10,7 @@
     "weight": "20930 g",
     "volume": "4500 ml",
     "price": "7500 USD",
-    "price_postapoc": "600 USD",
+    "price_postapoc": "130 USD",
     "to_hit": -5,
     "bashing": 20,
     "material": [
@@ -84,7 +84,7 @@
     "weight": "17300 g",
     "volume": "4000 ml",
     "price": "4000 USD",
-    "price_postapoc": "400 USD",
+    "price_postapoc": "120 USD",
     "to_hit": -5,
     "bashing": 18,
     "material": [

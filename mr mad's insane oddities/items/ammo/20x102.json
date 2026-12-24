@@ -9,7 +9,7 @@
     "weight": "260 g",
     "volume": "400 ml",
     "price": "60 USD",
-    "price_postapoc": "135 USD",
+    "price_postapoc": "50 USD",
     "material": [
       "brass",
       "powder"
@@ -41,7 +41,7 @@
     },
     "description": "A 20x102mm armor-piercing round with a hardened penetrator core.  It trades some of its raw damage for much better armor penetration. 20mm ammunition is the smallest caliber classified as an autocannon round. These rounds are primarily designed to engage vehicles, buildings, and aircraft rather than individual personnel.",
     "price": "100 USD",
-    "price_postapoc": "225 USD",
+    "price_postapoc": "70 USD",
     "relative": {
       "damage": {
         "damage_type": "bullet",
@@ -63,7 +63,7 @@
     },
     "description": "A 20x102mm incendiary round.  The bullet carries a small incendiary charge that can set flammable targets alight. 20mm ammunition is the smallest caliber classified as an autocannon round. These rounds are primarily designed to engage vehicles, buildings, and aircraft rather than individual personnel.",
     "price": "75 USD",
-    "price_postapoc": "170 USD",
+    "price_postapoc": "60 USD",
     "relative": {
       "dispersion": 20
     },
@@ -82,7 +82,7 @@
     },
     "description": "A 20x102mm explosive round.  The bullet carries a small explosive charge that detonates on impact, trading some of its punch for a blast. 20mm ammunition is the smallest caliber classified as an autocannon round. These rounds are primarily designed to engage vehicles, buildings, and aircraft rather than individual personnel.",
     "price": "200 USD",
-    "price_postapoc": "400 USD",
+    "price_postapoc": "90 USD",
     "proportional": {
       "damage": {
         "damage_type": "bullet",

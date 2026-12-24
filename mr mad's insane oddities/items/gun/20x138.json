@@ -10,7 +10,7 @@
     "weight": "53500 g",
     "volume": "6500 ml",
     "price": "20000 USD",
-    "price_postapoc": "500 USD",
+    "price_postapoc": "140 USD",
     "to_hit": -6,
     "bashing": 24,
     "material": [
@@ -91,7 +91,7 @@
     "weight": "49500 g",
     "volume": "6500 ml",
     "price": "15000 USD",
-    "price_postapoc": "600 USD",
+    "price_postapoc": "130 USD",
     "to_hit": -6,
     "bashing": 24,
     "material": [
@@ -164,7 +164,7 @@
     "description": "A Swiss/German selective-fire 20mm anti-tank and anti-aircraft rifle from the Second World War, chambered in 20x138mmB Long Solothurn.  At 121 pounds empty and over two metres long, with a side-mounted magazine and a hand crank to cock it, it can fire semi-automatic or full-automatic from a mounted position.",
     "weight": "54700 g",
     "price": "25000 USD",
-    "price_postapoc": "400 USD",
+    "price_postapoc": "150 USD",
     "range": 135,
     "dispersion": 95,
     "handling": 20,

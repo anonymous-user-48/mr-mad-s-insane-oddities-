@@ -9,7 +9,7 @@
     "weight": "337 g",
     "volume": "450 ml",
     "price": "80 USD",
-    "price_postapoc": "180 USD",
+    "price_postapoc": "70 USD",
     "material": [
       "brass",
       "powder"
@@ -44,7 +44,7 @@
     "description": "A 20x138mmB Long Solothurn high-explosive cartridge for the Solothurn S-18/1000 anti-tank rifle.  The shell carries a large explosive charge trading armor penetration for a bigger blast.  The cartridge has been obsolete since the Second World War.",
     "weight": "300 g",
     "price": "100 USD",
-    "price_postapoc": "220 USD",
+    "price_postapoc": "80 USD",
     "relative": {
       "dispersion": 20
     },

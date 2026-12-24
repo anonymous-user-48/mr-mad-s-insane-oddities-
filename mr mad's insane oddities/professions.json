@@ -68,7 +68,7 @@
     "id": "bionic_boxer",
     "name": "Bionic Boxer",
     "description": "You were a prize fighter in the illegal underground augmented leagues, where banned bionics were the price of entry and back-alley clinics did the install work no sanctioned surgeon would touch.  Your myomer muscles, braced skeleton and adrenaline pump made you a champion in the cage, right up until the promoters started eating the audience.  Now the only bell that matters is the one that keeps you alive.",
-    "points": 5,
+    "points": 6,
     "traits": [
       "PROF_BOXER",
       "GOODCARDIO"

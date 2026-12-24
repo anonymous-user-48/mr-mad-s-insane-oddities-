@@ -10,7 +10,7 @@
     "weight": "22680 g",
     "volume": "4000 ml",
     "price": "4000 USD",
-    "price_postapoc": "600 USD",
+    "price_postapoc": "120 USD",
     "to_hit": -4,
     "bashing": 18,
     "material": [
@@ -89,7 +89,7 @@
     "weight": "49895 g",
     "volume": "5500 ml",
     "price": "8000 USD",
-    "price_postapoc": "400 USD",
+    "price_postapoc": "140 USD",
     "to_hit": -6,
     "bashing": 24,
     "material": [
@@ -104,7 +104,7 @@
       "amount": -5
     },
     "dispersion": 60,
-    "handling": 35,
+    "handling": 20,
     "durability": 9,
     "reload": 900,
     "barrel_volume": "4000 ml",

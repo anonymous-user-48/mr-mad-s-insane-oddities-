@@ -5,7 +5,6 @@
     "//": "Mansion gun safes.",
     "subtype": "collection",
     "items": [
-      { "item": "zip_gun_sealed", "prob": 10 },
       { "group": "nested_20mm", "prob": 5 },
       { "group": "nested_kolibri", "prob": 3 },
       { "group": "nested_ssk950_110lb", "prob": 2 },
