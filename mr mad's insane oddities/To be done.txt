@@ -4,10 +4,6 @@
 ( add conversion for m1911a1 to make it the lebman m1911a1 )
 
 [PROFESSIONS]
-(Add bionic boxer profession)
-(Add juggernaut profession)
-( add extreme cqb profession) 
-(add ww2 Gunner profession?)
 
 [ECT]
 
