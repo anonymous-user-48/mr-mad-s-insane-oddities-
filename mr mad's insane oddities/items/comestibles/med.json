@@ -40,5 +40,21 @@
     "category": "drugs",
     "flags": [ "NO_REPAIR", "NO_SALVAGE" ],
     "use_action": { "type": "unpack", "group": "trauma_bag_contents" }
+  },
+  {
+    "type": "GENERIC",
+    "id": "suicide_bag",
+    "name": { "str": "suicide bag" },
+    "description": "A last-ditch medical bag for the heat of battle, containing a syringe, a syringe of adrenaline, morphine, and a loaded Rivtech RX12 jet injector.  Disassemble to get its contents.",
+    "weight": "441 g",
+    "volume": "750 ml",
+    "price": "2100 USD",
+    "price_postapoc": "375 USD",
+    "material": "nylon",
+    "symbol": "!",
+    "color": "red",
+    "category": "drugs",
+    "flags": [ "NO_REPAIR", "NO_SALVAGE" ],
+    "use_action": { "type": "unpack", "group": "suicide_bag_contents" }
   }
 ]

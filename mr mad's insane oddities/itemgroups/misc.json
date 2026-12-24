@@ -67,5 +67,16 @@
       { "item": "manual_first_aid" },
       { "item": "textbook_firstaid" }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "suicide_bag_contents",
+    "subtype": "collection",
+    "items": [
+      { "item": "syringe" },
+      { "item": "adrenaline_injector" },
+      { "item": "morphine", "charges": 4 },
+      { "item": "rx12_injector", "charges": 2 }
+    ]
   }
 ]

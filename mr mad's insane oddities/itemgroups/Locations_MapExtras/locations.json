@@ -34,7 +34,8 @@
     "items": [
       { "item": "1st_aid_large", "prob": 10 },
       { "item": "1st_aid_huge", "prob": 5 },
-      { "item": "trauma_bag", "prob": 2 }
+      { "item": "trauma_bag", "prob": 2 },
+      { "item": "suicide_bag", "prob": 1 }
     ]
   },
   {
@@ -44,7 +45,8 @@
     "entries": [
       { "item": "1st_aid_large", "prob": 10 },
       { "item": "1st_aid_huge", "prob": 5 },
-      { "item": "trauma_bag", "prob": 3 }
+      { "item": "trauma_bag", "prob": 3 },
+      { "item": "suicide_bag", "prob": 2 }
     ]
   }
 ]
