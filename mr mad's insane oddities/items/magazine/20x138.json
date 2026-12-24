@@ -44,5 +44,28 @@
     "flags": [
       "MAG_BULKY"
     ]
+  },
+  {
+    "id": "solothurn_mag20",
+    "looks_like": "stanag30",
+    "type": "MAGAZINE",
+    "name": {
+      "str": "FlaK 30 magazine"
+    },
+    "description": "20-round side-mounted box magazine for a 2 cm FlaK 30 anti-aircraft gun.  It also fits the Solothurn S-18/1000 and S-18/1100 anti-tank rifles, which share its magazine well dimensions.",
+    "weight": "2800 g",
+    "volume": "4000 ml",
+    "price": "400 USD",
+    "price_postapoc": "80 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": "20x138",
+    "capacity": 20,
+    "reliability": 7,
+    "reload_time": 700,
+    "flags": [
+      "MAG_BULKY"
+    ]
   }
 ]

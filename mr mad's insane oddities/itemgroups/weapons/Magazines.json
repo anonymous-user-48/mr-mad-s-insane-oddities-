@@ -16,6 +16,10 @@
       {
         "item": "lahti_skis",
         "prob": 2
+      },
+      {
+        "item": "solothurn_mag20",
+        "prob": 2
       }
     ]
   }
