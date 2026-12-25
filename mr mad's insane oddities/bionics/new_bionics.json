@@ -2491,7 +2491,7 @@
     "name": {
       "str": "Gorilla Arms"
     },
-    "description": "Oversized reinforced arms end in heavy fists.  Activate them to wield the fists as a blunt striking weapon; they prevent holding anything else while wielded that way.",
+    "description": "Oversized reinforced arms end in heavy fists.  Your unarmed strikes deal extra bashing damage.  Passive and always on.",
     "occupied_bodyparts": [
       [
         "arm_l",
@@ -2510,42 +2510,16 @@
         2
       ]
     ],
-    "act_cost": "50 J",
-    "fake_item": "bio_gorilla_arms_weapon",
     "points": 3,
     "flags": [
-      "BIONIC_TOGGLED",
-      "BIONIC_WEAPON",
       "BIONIC_NPC_USABLE"
-    ]
-  },
-  {
-    "id": "bio_gorilla_arms_weapon",
-    "type": "GENERIC",
-    "category": "weapons",
-    "weapon_category": [
-      "BIONIC_WEAPONRY",
-      "FIST_WEAPONS"
     ],
-    "name": {
-      "str_sp": "gorilla arms"
-    },
-    "description": "this a pseudo item",
-    "volume": "1500 ml",
-    "price": "0 cent",
-    "material": [
-      "steel"
-    ],
-    "symbol": "{",
-    "color": "dark_gray",
-    "to_hit": 2,
-    "bashing": 28,
-    "flags": [
-      "UNARMED_WEAPON",
-      "NO_DROP",
-      "NO_UNWIELD",
-      "UNBREAKABLE_MELEE",
-      "TRADER_AVOID"
+    "bio_enchantments": [
+      {
+        "mutations": [
+          "BIO_GORILLA_ARMS"
+        ]
+      }
     ]
   },
   {
@@ -2556,7 +2530,7 @@
       "str": "Gorilla Arms CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "Oversized reinforced arms end in heavy fists.  Activate them to wield the fists as a blunt striking weapon; they prevent holding anything else while wielded that way.",
+    "description": "Oversized reinforced arms end in heavy fists.  Your unarmed strikes deal extra bashing damage.  Passive and always on.",
     "price": "5500 USD",
     "weight": "400 g",
     "difficulty": 6
