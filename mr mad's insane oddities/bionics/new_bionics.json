@@ -1109,7 +1109,7 @@
     "name": {
       "str": "Pacesetter Sport Heart"
     },
-    "description": "An overdrive sport heart.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.",
+    "description": "An upgrade for the Heart of the Warrior.  Requires the Heart of the Warrior to install.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25% on top of the Heart's effects.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -1140,7 +1140,8 @@
           }
         ]
       }
-    ]
+    ],
+    "required_bionics": [ "bio_creeyncaggii" ]
   },
   {
     "id": "bio_pacesetter",
@@ -1150,10 +1151,11 @@
       "str": "Pacesetter Sport Heart CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "An overdrive sport heart.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.",
+    "description": "An upgrade for the Heart of the Warrior.  Requires the Heart of the Warrior to install.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25% on top of the Heart's effects.",
     "price": "5500 USD",
     "weight": "400 g",
-    "difficulty": 7
+    "difficulty": 7,
+    "is_upgrade": true
   },
   {
     "id": "bio_taste_boost",
