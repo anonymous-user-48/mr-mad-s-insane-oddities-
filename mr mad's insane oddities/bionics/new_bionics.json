@@ -262,7 +262,6 @@
     "type": "bionic",
     "name": { "str": "Electromagnetic Leak" },
     "description": "A damaged shielding coil leaks electromagnetic interference through your power system, reducing your bionic power storage capacity by 25 kJ.  Multiple leaks stack.",
-    "occupied_bodyparts": [ [ "torso", 2 ] ],
     "capacity": "-25 kJ",
     "flags": [ "BIONIC_FAULTY", "MULTIINSTALL" ],
     "starting_bionic": true,
