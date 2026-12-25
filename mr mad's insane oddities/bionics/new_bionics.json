@@ -866,7 +866,7 @@
     "name": {
       "str": "QuickClot Hemofibrinic Nodes"
     },
-    "description": "Clotting nodes throughout your torso help wounds close: your injuries mend 15% faster.  Passive and always on.",
+    "description": "Clotting nodes throughout your torso.  While active, they draw a trickle of power and your broken bones mend 15% faster.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -874,11 +874,13 @@
       ]
     ],
     "points": 2,
-    "flags": [
-      "BIONIC_NPC_USABLE"
-    ],
+    "act_cost": "2 J",
+    "react_cost": "2 J",
+    "time": 1,
+    "flags": [ "BIONIC_TOGGLED", "BIONIC_SLEEP_FRIENDLY", "BIONIC_NPC_USABLE" ],
     "bio_enchantments": [
       {
+        "conditions": [ "ACTIVE" ],
         "values": [
           {
             "value": "MENDING_MULT",
@@ -896,7 +898,7 @@
       "str": "QuickClot Hemofibrinic Nodes CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "Clotting nodes throughout your torso help wounds close: your injuries mend 15% faster.  Passive and always on.",
+    "description": "Clotting nodes throughout your torso.  While active, they draw a trickle of power and your broken bones mend 15% faster.",
     "price": "3500 USD",
     "weight": "400 g",
     "difficulty": 5
