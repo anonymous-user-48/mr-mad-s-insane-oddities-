@@ -155,7 +155,7 @@
     "id": "bio_creeyncaggii",
     "type": "bionic",
     "name": { "str": "Heart of the Warrior" },
-    "description": "Your heart has been replaced by an oversized, tireless pump that never quite lets you rest.  While active it draws a trickle of power: you tire far more slowly, your stamina pool and recovery are greatly increased, wounds knit faster, and your blood runs hot enough to shrug off cold — but your metabolism burns through food much faster.  It is your heart now; it cannot be removed, and it overrides any natural cardio adaptations.",
+    "description": "An upgrade for the Pacesetter Sport Heart.  Requires the Pacesetter Sport Heart to install, and stacks with it rather than replacing it.  Your heart has been replaced by an oversized, tireless pump that never quite lets you rest.  While active it draws a trickle of power: you tire far more slowly, your stamina pool and recovery are greatly increased, wounds knit faster, and your blood runs hot enough to shrug off cold — but your metabolism burns through food much faster.  It is your heart now; it cannot be removed, and it overrides any natural cardio adaptations.",
     "occupied_bodyparts": [ [ "torso", 16 ] ],
     "act_cost": "1 J",
     "react_cost": "1 J",
@@ -165,6 +165,7 @@
     "canceled_mutations": [ "GOODCARDIO", "GOODCARDIO2", "BADCARDIO", "PERSISTENCE_HUNTER", "PERSISTENCE_HUNTER2" ],
     "can_uninstall": false,
     "no_uninstall_reason": "The Heart of the Warrior is the patient's heart now, remove it and the patient would die",
+    "required_bionics": [ "bio_pacesetter" ],
     "bio_enchantments": [
       {
         "conditions": [ "ACTIVE" ],
@@ -185,9 +186,10 @@
     "type": "BIONIC_ITEM",
     "name": { "str": "Heart of the Warrior CBM" },
     "looks_like": "bio_int_enhancer",
-    "description": "An oversized artificial heart meant to replace the user's own, permanently.  While active the user tires far more slowly, gains greatly increased stamina and recovery, heals faster, and resists cold, at the cost of a much faster metabolism.  It cannot be uninstalled.",
+    "description": "An upgrade for the Pacesetter Sport Heart.  Requires the Pacesetter Sport Heart to install, and stacks with it rather than replacing it.  An oversized artificial heart meant to replace the user's own, permanently.  While active the user tires far more slowly, gains greatly increased stamina and recovery, heals faster, and resists cold, at the cost of a much faster metabolism.  It cannot be uninstalled.",
     "price": "15 kUSD",
-    "difficulty": 8
+    "difficulty": 8,
+    "is_upgrade": true
   },
   {
     "id": "bio_pitch_perfect",
@@ -1084,7 +1086,7 @@
     "name": {
       "str": "Pacesetter Sport Heart"
     },
-    "description": "An upgrade for the Heart of the Warrior.  Requires the Heart of the Warrior to install.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25% on top of the Heart's effects.",
+    "description": "A sport heart built for sustained exertion.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.  The Heart of the Warrior can be installed as an upgrade on top of it.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -1115,8 +1117,7 @@
           }
         ]
       }
-    ],
-    "required_bionics": [ "bio_creeyncaggii" ]
+    ]
   },
   {
     "id": "bio_pacesetter",
@@ -1126,11 +1127,10 @@
       "str": "Pacesetter Sport Heart CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "An upgrade for the Heart of the Warrior.  Requires the Heart of the Warrior to install.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25% on top of the Heart's effects.",
+    "description": "A sport heart built for sustained exertion.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.  The Heart of the Warrior can be installed as an upgrade on top of it.",
     "price": "5500 USD",
     "weight": "400 g",
-    "difficulty": 7,
-    "is_upgrade": true
+    "difficulty": 7
   },
   {
     "id": "bio_taste_boost",
