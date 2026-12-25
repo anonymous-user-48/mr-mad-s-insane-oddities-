@@ -19,5 +19,22 @@
     "encumbrance_always": [ [ "torso", 10 ], [ "arm_l", 10 ], [ "arm_r", 10 ], [ "leg_l", 10 ], [ "leg_r", 10 ] ],
     "weight_capacity_modifier": 1.1,
     "body_size": "HUGE"
+  },
+  {
+    "type": "mutation",
+    "id": "BIO_COMBAT_TAIL",
+    "name": { "str": "Combat Tail" },
+    "points": 0,
+    "description": "An armored cybernetic tail grafted at the base of your spine lashes out on its own in melee, alongside whatever you are holding.",
+    "player_display": false,
+    "valid": false,
+    "purifiable": false,
+    "attacks": {
+      "attack_text_u": "You club %s with your combat tail",
+      "attack_text_npc": "%1$s clubs %2$s with their combat tail",
+      "chance": 20,
+      "base_damage": { "damage_type": "bash", "amount": 10 },
+      "strength_damage": { "damage_type": "bash", "amount": 1 }
+    }
   }
 ]

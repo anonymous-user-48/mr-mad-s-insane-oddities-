@@ -507,49 +507,23 @@
     "name": {
       "str": "Combat Tail"
     },
-    "description": "A muscular, armored tail is grafted at the base of your spine.  Activate it to wield the tail as a blunt striking weapon; it prevents holding anything else while wielded that way.",
+    "description": "A muscular, armored tail is grafted at the base of your spine.  It strikes on its own in melee as a bonus attack alongside whatever you are holding, so your hands stay free; how often it lands depends on your dexterity and unarmed skill, and harder hits scale with strength.",
     "occupied_bodyparts": [
       [
         "torso",
         4
       ]
     ],
-    "act_cost": "50 J",
-    "fake_item": "bio_combat_tail_weapon",
     "points": 2,
     "flags": [
-      "BIONIC_TOGGLED",
-      "BIONIC_WEAPON",
       "BIONIC_NPC_USABLE"
-    ]
-  },
-  {
-    "id": "bio_combat_tail_weapon",
-    "type": "GENERIC",
-    "category": "weapons",
-    "weapon_category": [
-      "BIONIC_WEAPONRY"
     ],
-    "name": {
-      "str": "combat tail"
-    },
-    "description": "this a pseudo item",
-    "volume": "1000 ml",
-    "price": "0 cent",
-    "material": [
-      "flesh",
-      "steel"
-    ],
-    "symbol": "{",
-    "color": "brown",
-    "to_hit": 1,
-    "bashing": 22,
-    "flags": [
-      "UNARMED_WEAPON",
-      "NO_DROP",
-      "NO_UNWIELD",
-      "UNBREAKABLE_MELEE",
-      "TRADER_AVOID"
+    "bio_enchantments": [
+      {
+        "mutations": [
+          "BIO_COMBAT_TAIL"
+        ]
+      }
     ]
   },
   {
@@ -560,7 +534,7 @@
       "str": "Combat Tail CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "A muscular, armored tail is grafted at the base of your spine.  Activate it to wield the tail as a blunt striking weapon; it prevents holding anything else while wielded that way.",
+    "description": "A muscular, armored tail is grafted at the base of your spine.  It strikes on its own in melee as a bonus attack alongside whatever you are holding, so your hands stay free; how often it lands depends on your dexterity and unarmed skill, and harder hits scale with strength.",
     "price": "3500 USD",
     "weight": "400 g",
     "difficulty": 6
@@ -712,7 +686,7 @@
       "str": "Kerenzikov Boost System CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "An upgrade for Kerenzikov wired reflexes.  Requires Kerenzikov to install. It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.",
+    "description": "An upgrade for Kerenzikov wired reflexes.  Requires Kerenzikov to install, and stacks with it rather than replacing it.  It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.",
     "price": "6000 USD",
     "weight": "400 g",
     "difficulty": 7,
