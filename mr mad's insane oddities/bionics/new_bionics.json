@@ -712,7 +712,7 @@
       "str": "Kerenzikov Boost System CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "An upgrade for Kerenzikov wired reflexes.  Requires Kerenzikov to install, and stacks with it rather than replacing it.  It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.",
+    "description": "An upgrade for Kerenzikov wired reflexes.  Requires Kerenzikov to install. It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.",
     "price": "6000 USD",
     "weight": "400 g",
     "difficulty": 7,
