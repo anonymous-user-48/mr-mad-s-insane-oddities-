@@ -1,0 +1,21 @@
+[
+  {
+    "id": "minigun_drum500",
+    "looks_like": "glock_drum_100rd",
+    "type": "MAGAZINE",
+    "name": { "str": "minigun 500-round drum" },
+    "description": "A massive 500-round drum magazine for the Prewar Minigun.  Holds 500 rounds of 9mm.",
+    "weight": "3 kg",
+    "volume": "3 L",
+    "price": "500 USD",
+    "price_postapoc": "25 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "dark_gray",
+    "ammo_type": "9mm",
+    "capacity": 500,
+    "reliability": 8,
+    "reload_time": 600,
+    "flags": [ "MAG_BULKY" ]
+  }
+]

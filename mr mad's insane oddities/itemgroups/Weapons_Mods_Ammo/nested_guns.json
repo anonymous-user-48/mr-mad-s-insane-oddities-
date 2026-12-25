@@ -256,5 +256,15 @@
       { "item": "wz35_mag4", "prob": 50 },
       { "item": "7.92x107_ds", "charges": [ 12, 24 ] }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_minigun",
+    "//": "Prewar Minigun with a loaded drum and a spare drum.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "minigun_9mm", "charges": [ 250, 500 ] },
+      { "item": "minigun_drum500", "charges": [ 250, 500 ] }
+    ]
   }
 ]

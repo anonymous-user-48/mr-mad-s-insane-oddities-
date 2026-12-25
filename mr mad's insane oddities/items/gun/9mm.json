@@ -1,0 +1,29 @@
+[
+  {
+    "id": "minigun_9mm",
+    "copy-from": "gatling_base",
+    "type": "GUN",
+    "name": { "str": "Prewar Minigun" },
+    "description": "A pre-war rotary cannon built for power-armored infantry, rechambered in common 9mm.  Six barrels spool up with a rising whine before unleashing a torrent of pistol rounds — devastating against soft targets, wasteful against armor, and hungry enough to empty a 500-round drum in seconds.  Heavy, slow to bring on target, and utterly impractical.  That's the point.",
+    "weight": "18 kg",
+    "volume": "6 L",
+    "barrel_volume": "750 ml",
+    "price": "40 kUSD",
+    "price_postapoc": "100 USD",
+    "material": "hardsteel",
+    "color": "dark_gray",
+    "ammo": "9mm",
+    "ups_charges": 1,
+    "ranged_damage": { "damage_type": "bullet", "amount": 0 },
+    "dispersion": 350,
+    "min_cycle_recoil": 500,
+    "durability": 9,
+    "handling": 8,
+    "reload": 600,
+    "range": 20,
+    "modes": [ [ "AUTO", "auto", 27 ] ],
+    "magazines": [ [ "9mm", [ "minigun_drum500" ] ] ],
+    "magazine_well": "500 ml",
+    "delete": { "flags": [ "MOUNTED_GUN" ] }
+  }
+]
