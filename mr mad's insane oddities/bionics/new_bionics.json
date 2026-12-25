@@ -195,12 +195,16 @@
     "id": "bio_pitch_perfect",
     "type": "bionic",
     "name": { "str": "Throwing Assist" },
-    "description": "A ballistic coprocessor and fine motor servos in your arms continuously calculate trajectories and correct your release.  Your effective throwing skill is increased by 3 and you throw 20% faster.  It does not make thrown objects hit harder on its own, and it does nothing for guns or bows.",
+    "description": "A ballistic coprocessor and fine motor servos in your arms calculate trajectories and correct your release.  While active, it draws power, your effective throwing skill is increased by 3 and you throw 20% faster.  It does not make thrown objects hit harder on its own, and it does nothing for guns or bows.",
     "occupied_bodyparts": [ [ "head", 2 ], [ "arm_l", 3 ], [ "arm_r", 3 ], [ "hand_l", 1 ], [ "hand_r", 1 ] ],
+    "act_cost": "10 J",
+    "react_cost": "10 J",
+    "time": 1,
     "points": 2,
-    "flags": [ "BIONIC_NPC_USABLE" ],
+    "flags": [ "BIONIC_TOGGLED", "BIONIC_NPC_USABLE" ],
     "bio_enchantments": [
       {
+        "conditions": [ "ACTIVE" ],
         "values": [
           { "value": "SKILL_LEVEL_THROW", "add": 3 },
           { "value": "THROW_ATTACK_COST", "multiply": -0.2 }
@@ -214,7 +218,7 @@
     "type": "BIONIC_ITEM",
     "name": { "str": "Throwing Assist CBM" },
     "looks_like": "bio_int_enhancer",
-    "description": "A ballistic coprocessor and arm servos meant to calculate trajectories and correct the user's release, increasing effective throwing skill by 3 and throwing speed by 20%.  It does not increase thrown damage on its own and does nothing for guns or bows.",
+    "description": "A ballistic coprocessor and arm servos meant to calculate trajectories and correct the user's release.  While active, it draws power, increasing effective throwing skill by 3 and throwing speed by 20%.  It does not increase thrown damage on its own and does nothing for guns or bows.",
     "price": "3000 USD",
     "weight": "400 g",
     "difficulty": 6
