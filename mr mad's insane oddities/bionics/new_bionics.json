@@ -698,7 +698,7 @@
     "name": {
       "str": "NeoFiber"
     },
-    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing, cutting, stabbing and ballistic damage by 5% each.  Passive and always on.",
+    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing and ballistic damage by 5% each.  It offers no protection against cutting or stabbing.  Passive and always on.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -733,14 +733,6 @@
             "multiply": -0.05
           },
           {
-            "value": "ARMOR_CUT",
-            "multiply": -0.05
-          },
-          {
-            "value": "ARMOR_STAB",
-            "multiply": -0.05
-          },
-          {
             "value": "ARMOR_BULLET",
             "multiply": -0.05
           }
@@ -756,7 +748,7 @@
       "str": "NeoFiber CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing, cutting, stabbing and ballistic damage by 5% each.  Passive and always on.",
+    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing and ballistic damage by 5% each.  It offers no protection against cutting or stabbing.  Passive and always on.",
     "price": "6500 USD",
     "weight": "400 g",
     "difficulty": 7
