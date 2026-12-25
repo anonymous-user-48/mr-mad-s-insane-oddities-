@@ -1,0 +1,23 @@
+[
+  {
+    "type": "recipe",
+    "result": "fuckit_energy_drink_sealed",
+    "result_mult": 6,
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_DRINKS",
+    "skill_used": "cooking",
+    "tools": [ [ [ "soda_machine", 20 ], [ "atomic_soda_machine", -1 ] ], [ [ "carbondioxide_tank", 1 ] ] ],
+    "difficulty": 4,
+    "time": "5m",
+    "autolearn": false,
+    "flags": [ "BLIND_EASY" ],
+    "components": [
+      [ [ "energy_drink_syrup", 1 ] ],
+      [ [ "water_clean", 5 ] ],
+      [ [ "vodka", 6 ] ],
+      [ [ "coke", 6 ] ],
+      [ [ "meth", 6 ] ],
+      [ [ "coffee_syrup", 2 ] ]
+    ]
+  }
+]

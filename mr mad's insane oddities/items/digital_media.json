@@ -1,0 +1,10 @@
+[
+  {
+    "id": "digital_fuckit_recipe",
+    "copy-from": "digital_collection",
+    "type": "GENERIC",
+    "name": { "str": "FUCKIT recipe file" },
+    "description": "A saved recipe file for canning FUCKIT energy drink.  Vodka, cocaine, methamphetamine and coffee syrup in an energy drink base.  Whoever wrote this was not well.",
+    "item_vars": { "digital_recipes": "[{\"id\":\"fuckit_energy_drink_sealed\",\"skill_level\":4}]" }
+  }
+]

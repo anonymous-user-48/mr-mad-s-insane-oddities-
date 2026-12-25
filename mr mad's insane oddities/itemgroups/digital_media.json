@@ -1,0 +1,8 @@
+[
+  {
+    "id": "digital_content_recipe_archives",
+    "type": "item_group",
+    "subtype": "distribution",
+    "entries": [ { "item": "digital_fuckit_recipe", "prob": 2 } ]
+  }
+]
