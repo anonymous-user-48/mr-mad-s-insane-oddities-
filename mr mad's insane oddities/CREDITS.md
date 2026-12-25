@@ -11,3 +11,8 @@ Radioactive Leak.
 
 Names and general concepts come from CDDA; descriptions were written fresh
 for this mod and mechanics were reimplemented against Bright Nights JSON.
+
+The Cyberpunk RPG-inspired CBMs in `bionics/new_bionics.json` use names and
+general concepts inspired by the Cyberpunk tabletop and video games;
+descriptions were written fresh for this mod and mechanics were implemented
+against Bright Nights JSON.  No text or assets from those works are included.

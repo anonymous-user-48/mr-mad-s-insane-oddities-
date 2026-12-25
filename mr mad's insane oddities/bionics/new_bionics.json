@@ -288,5 +288,2451 @@
     "description": "A bionic module with a cracked radioisotope cell.  It is faintly warm and clicks against a dosimeter.",
     "weight": "400 g",
     "difficulty": 8
+  },
+  {
+    "id": "bio_chainripp",
+    "type": "bionic",
+    "name": {
+      "str": "ChainRipp"
+    },
+    "description": "A retractable chainsaw is housed in your right arm.  Activate it to extend the bar and chain; while extended it draws bionic power, is very loud, prevents holding anything else, and hits with the same bashing and cutting damage as a handheld chainsaw.  It also works as a cutting tool.",
+    "occupied_bodyparts": [
+      [
+        "arm_r",
+        4
+      ],
+      [
+        "hand_r",
+        2
+      ]
+    ],
+    "act_cost": "100 J",
+    "fake_item": "bio_chainripp_weapon",
+    "points": 3,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_WEAPON",
+      "BIONIC_NPC_USABLE"
+    ],
+    "react_cost": "2 kJ",
+    "time": 1
+  },
+  {
+    "id": "bio_chainripp_weapon",
+    "type": "GENERIC",
+    "category": "weapons",
+    "weapon_category": [
+      "BIONIC_WEAPONRY"
+    ],
+    "name": {
+      "str": "ChainRipp"
+    },
+    "description": "this a pseudo item",
+    "volume": "1500 ml",
+    "price": "0 cent",
+    "material": [
+      "steel",
+      "plastic"
+    ],
+    "symbol": "/",
+    "color": "red",
+    "to_hit": -1,
+    "bashing": 4,
+    "cutting": 70,
+    "qualities": [
+      [
+        "CUT",
+        2
+      ],
+      [
+        "AXE",
+        3
+      ]
+    ],
+    "use_action": [
+      {
+        "type": "passivenoise",
+        "noise": 100,
+        "noise_chance": 10,
+        "held_message": "The ChainRipp rumbles.",
+        "noise_message": "a chainsaw rumbling.",
+        "noise_variant": "chainsaw"
+      }
+    ],
+    "flags": [
+      "UNARMED_WEAPON",
+      "NO_DROP",
+      "NO_UNWIELD",
+      "TRADER_AVOID",
+      "MESSY"
+    ]
+  },
+  {
+    "id": "bio_chainripp",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "ChainRipp CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A retractable chainsaw is housed in your right arm.  Activate it to extend the bar and chain; while extended it draws bionic power, is very loud, prevents holding anything else, and hits with the same bashing and cutting damage as a handheld chainsaw.  It also works as a cutting tool.",
+    "price": "4500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_dense_marrow",
+    "type": "bionic",
+    "name": {
+      "str": "Dense Marrow"
+    },
+    "description": "Your bone marrow has been engineered for density, adding mass behind every blow.  Your melee damage is increased by 12%, but your stamina regenerates 10% more slowly.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ],
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "MELEE_DAMAGE",
+            "multiply": 0.12
+          },
+          {
+            "value": "STAMINA_REGEN",
+            "multiply": -0.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_dense_marrow",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Dense Marrow CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Your bone marrow has been engineered for density, adding mass behind every blow.  Your melee damage is increased by 12%, but your stamina regenerates 10% more slowly.  Passive and always on.",
+    "price": "5000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_microrotors",
+    "type": "bionic",
+    "name": {
+      "str": "Microrotors"
+    },
+    "description": "Micro-rotors in your joints assist every swing.  Your melee attacks cost 15% less time.  Passive and always on; it does not increase damage per hit.",
+    "occupied_bodyparts": [
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "hand_l",
+        1
+      ],
+      [
+        "hand_r",
+        1
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "ATTACK_COST",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_microrotors",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Microrotors CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Micro-rotors in your joints assist every swing.  Your melee attacks cost 15% less time.  Passive and always on; it does not increase damage per hit.",
+    "price": "4000 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_combat_tail",
+    "type": "bionic",
+    "name": {
+      "str": "Combat Tail"
+    },
+    "description": "A muscular, armored tail is grafted at the base of your spine.  Activate it to wield the tail as a blunt striking weapon; it prevents holding anything else while wielded that way.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ]
+    ],
+    "act_cost": "50 J",
+    "fake_item": "bio_combat_tail_weapon",
+    "points": 2,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_WEAPON",
+      "BIONIC_NPC_USABLE"
+    ]
+  },
+  {
+    "id": "bio_combat_tail_weapon",
+    "type": "GENERIC",
+    "category": "weapons",
+    "weapon_category": [
+      "BIONIC_WEAPONRY"
+    ],
+    "name": {
+      "str": "combat tail"
+    },
+    "description": "this a pseudo item",
+    "volume": "1000 ml",
+    "price": "0 cent",
+    "material": [
+      "flesh",
+      "steel"
+    ],
+    "symbol": "{",
+    "color": "brown",
+    "to_hit": 1,
+    "bashing": 22,
+    "flags": [
+      "UNARMED_WEAPON",
+      "NO_DROP",
+      "NO_UNWIELD",
+      "UNBREAKABLE_MELEE",
+      "TRADER_AVOID"
+    ]
+  },
+  {
+    "id": "bio_combat_tail",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Combat Tail CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A muscular, armored tail is grafted at the base of your spine.  Activate it to wield the tail as a blunt striking weapon; it prevents holding anything else while wielded that way.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_catspaw",
+    "type": "bionic",
+    "name": {
+      "str": "Catspaw Stealth Foot"
+    },
+    "description": "Padded, sound-damping soles are built into your feet.  You make 30% less noise and take 20% less fall damage.  Passive and always on; it does not make you harder to see.",
+    "occupied_bodyparts": [
+      [
+        "foot_l",
+        1
+      ],
+      [
+        "foot_r",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "NOISE",
+            "multiply": -0.3
+          },
+          {
+            "value": "FALL_DAMAGE_MULT",
+            "multiply": -0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_catspaw",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Catspaw Stealth Foot CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Padded, sound-damping soles are built into your feet.  You make 30% less noise and take 20% less fall damage.  Passive and always on; it does not make you harder to see.",
+    "price": "2000 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_leeroy",
+    "type": "bionic",
+    "name": {
+      "str": "Leeroy Ligament System"
+    },
+    "description": "Reinforced ligaments and tendon assists in your legs let you move 8% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "leg_l",
+        3
+      ],
+      [
+        "leg_r",
+        3
+      ],
+      [
+        "foot_l",
+        1
+      ],
+      [
+        "foot_r",
+        1
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "MOVE_COST",
+            "multiply": -0.08
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_leeroy",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Leeroy Ligament System CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Reinforced ligaments and tendon assists in your legs let you move 8% faster.  Passive and always on.",
+    "price": "4500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_kerenzikov_boost",
+    "type": "bionic",
+    "name": {
+      "str": "Kerenzikov Boost System"
+    },
+    "description": "An upgrade package for Kerenzikov wired reflexes.  It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.  Requires Kerenzikov to install.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ],
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "DEXTERITY",
+            "add": 1
+          },
+          {
+            "value": "SPEED",
+            "multiply": 0.03
+          }
+        ]
+      }
+    ],
+    "upgraded_bionic": "bio_dex_enhancer"
+  },
+  {
+    "id": "bio_kerenzikov_boost",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Kerenzikov Boost System CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "An upgrade package for Kerenzikov wired reflexes.  It adds +1 dexterity and 3% speed on top of the base system.  Passive and always on.  Requires Kerenzikov to install.",
+    "price": "6000 USD",
+    "weight": "400 g",
+    "difficulty": 7,
+    "is_upgrade": true
+  },
+  {
+    "id": "bio_neofiber",
+    "type": "bionic",
+    "name": {
+      "str": "NeoFiber"
+    },
+    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing, cutting, stabbing and ballistic damage by 5% each.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        5
+      ],
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "points": 3,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "ARMOR_BASH",
+            "multiply": -0.05
+          },
+          {
+            "value": "ARMOR_CUT",
+            "multiply": -0.05
+          },
+          {
+            "value": "ARMOR_STAB",
+            "multiply": -0.05
+          },
+          {
+            "value": "ARMOR_BULLET",
+            "multiply": -0.05
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_neofiber",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "NeoFiber CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A woven fiber mesh under your skin spreads impacts across your body, reducing bashing, cutting, stabbing and ballistic damage by 5% each.  Passive and always on.",
+    "price": "6500 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_webbed",
+    "type": "bionic",
+    "name": {
+      "str": "Web Foot and Web Hand"
+    },
+    "description": "Retractable webbing between your fingers and toes makes you swim 15% faster.  Passive and always on; it does not let you breathe underwater.",
+    "occupied_bodyparts": [
+      [
+        "hand_l",
+        1
+      ],
+      [
+        "hand_r",
+        1
+      ],
+      [
+        "foot_l",
+        1
+      ],
+      [
+        "foot_r",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SWIM_MOVE_COST",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_webbed",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Web Foot and Web Hand CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Retractable webbing between your fingers and toes makes you swim 15% faster.  Passive and always on; it does not let you breathe underwater.",
+    "price": "1500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_icer",
+    "type": "bionic",
+    "name": {
+      "str": "Icer"
+    },
+    "description": "A CO2 extinguisher is housed in your right forearm.  Activate it to wield the extinguisher and put out adjacent fires; it holds a limited number of charges.",
+    "occupied_bodyparts": [
+      [
+        "arm_r",
+        3
+      ],
+      [
+        "hand_r",
+        1
+      ]
+    ],
+    "act_cost": "50 J",
+    "fake_item": "bio_icer_tool",
+    "points": 1,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_TOOLS",
+      "BIONIC_NPC_USABLE"
+    ]
+  },
+  {
+    "id": "bio_icer_tool",
+    "copy-from": "sm_extinguisher",
+    "type": "TOOL",
+    "name": {
+      "str": "Icer"
+    },
+    "description": "this a pseudo item",
+    "price": "0 cent",
+    "flags": [
+      "NO_DROP",
+      "NO_UNWIELD",
+      "TRADER_AVOID"
+    ]
+  },
+  {
+    "id": "bio_icer",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Icer CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A CO2 extinguisher is housed in your right forearm.  Activate it to wield the extinguisher and put out adjacent fires; it holds a limited number of charges.",
+    "price": "2000 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_quickclot",
+    "type": "bionic",
+    "name": {
+      "str": "QuickClot Hemofibrinic Nodes"
+    },
+    "description": "Clotting nodes throughout your torso help wounds close: your injuries mend 15% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "MENDING_MULT",
+            "multiply": 0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_quickclot",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "QuickClot Hemofibrinic Nodes CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Clotting nodes throughout your torso help wounds close: your injuries mend 15% faster.  Passive and always on.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_cyberliver",
+    "type": "bionic",
+    "name": {
+      "str": "Cyberliver"
+    },
+    "description": "A synthetic liver filters what you swallow.  You are immune to food poisoning and addiction takes hold 20% less strongly.  Passive and always on; it does not filter gases or injected drugs.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "ADDICTION_STRENGTH",
+            "multiply": -0.2
+          }
+        ],
+        "flags": [
+          "FOOD_POISON_IMMUNE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_cyberliver",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Cyberliver CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A synthetic liver filters what you swallow.  You are immune to food poisoning and addiction takes hold 20% less strongly.  Passive and always on; it does not filter gases or injected drugs.",
+    "price": "3000 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_antiplague",
+    "type": "bionic",
+    "name": {
+      "str": "Anti-Plague Nanotech"
+    },
+    "description": "Medical nanotech patrols your bloodstream, improving your general health by 20% so illness is less likely to take hold.  Passive and always on; it is not immunity to disease.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "HEALTHY_MULT",
+            "multiply": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_antiplague",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Anti-Plague Nanotech CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Medical nanotech patrols your bloodstream, improving your general health by 20% so illness is less likely to take hold.  Passive and always on; it is not immunity to disease.",
+    "price": "4000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_kaloric",
+    "type": "bionic",
+    "name": {
+      "str": "Kaloric Secondary Gut"
+    },
+    "description": "A secondary gut extracts more from every meal, slowing your hunger by 20%.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        6
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "METABOLISM",
+            "multiply": -0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_kaloric",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Kaloric Secondary Gut CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A secondary gut extracts more from every meal, slowing your hunger by 20%.  Passive and always on.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_metaheme",
+    "type": "bionic",
+    "name": {
+      "str": "Metaheme Blood Replacement"
+    },
+    "description": "Engineered blood carries oxygen far more efficiently: your stamina capacity and regeneration are increased by 15% each, but your wounds mend 15% more slowly.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        6
+      ]
+    ],
+    "points": 3,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "STAMINA_CAP",
+            "multiply": 0.15
+          },
+          {
+            "value": "STAMINA_REGEN",
+            "multiply": 0.15
+          },
+          {
+            "value": "MENDING_MULT",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_metaheme",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Metaheme Blood Replacement CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Engineered blood carries oxygen far more efficiently: your stamina capacity and regeneration are increased by 15% each, but your wounds mend 15% more slowly.  Passive and always on.",
+    "price": "5000 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_pacesetter",
+    "type": "bionic",
+    "name": {
+      "str": "Pacesetter Sport Heart"
+    },
+    "description": "An overdrive sport heart.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        8
+      ]
+    ],
+    "act_cost": "1 kJ",
+    "react_cost": "1 kJ",
+    "time": 1,
+    "points": 3,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "conditions": [
+          "ACTIVE"
+        ],
+        "values": [
+          {
+            "value": "SPEED",
+            "multiply": 0.08
+          },
+          {
+            "value": "STAMINA_REGEN",
+            "multiply": 0.25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_pacesetter",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Pacesetter Sport Heart CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "An overdrive sport heart.  While active it draws bionic power, increasing your speed by 8% and stamina regeneration by 25%.",
+    "price": "5500 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_taste_boost",
+    "type": "bionic",
+    "name": {
+      "str": "Taste Boost"
+    },
+    "description": "Heightened taste buds make food more enjoyable: meals give +2 fun.  Passive and always on; it does not tell you whether food is spoiled.",
+    "occupied_bodyparts": [
+      [
+        "mouth",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "FOOD_FUN",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_taste_boost",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Taste Boost CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Heightened taste buds make food more enjoyable: meals give +2 fun.  Passive and always on; it does not tell you whether food is spoiled.",
+    "price": "1000 USD",
+    "weight": "400 g",
+    "difficulty": 3
+  },
+  {
+    "id": "bio_extra_jointed",
+    "type": "bionic",
+    "name": {
+      "str": "Extra-Jointed Limbs"
+    },
+    "description": "Extra articulation in your limbs makes you harder to pin down: +1 dodge, 15% faster movement through obstacles, and 2 less encumbrance.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "BONUS_DODGE",
+            "add": 1
+          },
+          {
+            "value": "OBSTACLE_MOVE_COST",
+            "multiply": -0.15
+          },
+          {
+            "value": "ENCUMBRANCE",
+            "add": -2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_extra_jointed",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Extra-Jointed Limbs CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Extra articulation in your limbs makes you harder to pin down: +1 dodge, 15% faster movement through obstacles, and 2 less encumbrance.  Passive and always on.",
+    "price": "3000 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_reinforced_limb",
+    "type": "bionic",
+    "name": {
+      "str": "Reinforced Cyberlimb"
+    },
+    "description": "Reinforced cyberlimb framing and skull plating protect your arms and legs with 3 bash, 3 cut and 2 ballistic protection, and your head with 2 bash, 2 cut and 1 ballistic protection.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "arm_l",
+        3
+      ],
+      [
+        "arm_r",
+        3
+      ],
+      [
+        "leg_l",
+        3
+      ],
+      [
+        "leg_r",
+        3
+      ],
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 3,
+    "flags": [
+      "BIONIC_NPC_USABLE",
+      "BIONIC_SHOCKPROOF"
+    ],
+    "bash_protec": [
+      [
+        "arm_l",
+        3
+      ],
+      [
+        "arm_r",
+        3
+      ],
+      [
+        "leg_l",
+        3
+      ],
+      [
+        "leg_r",
+        3
+      ],
+      [
+        "head",
+        2
+      ]
+    ],
+    "cut_protec": [
+      [
+        "arm_l",
+        3
+      ],
+      [
+        "arm_r",
+        3
+      ],
+      [
+        "leg_l",
+        3
+      ],
+      [
+        "leg_r",
+        3
+      ],
+      [
+        "head",
+        2
+      ]
+    ],
+    "bullet_protec": [
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ],
+      [
+        "head",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "bio_reinforced_limb",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Reinforced Cyberlimb CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Reinforced cyberlimb framing and skull plating protect your arms and legs with 3 bash, 3 cut and 2 ballistic protection, and your head with 2 bash, 2 cut and 1 ballistic protection.  Passive and always on.",
+    "price": "5000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_isometric",
+    "type": "bionic",
+    "name": {
+      "str": "Isometric Stabilizer"
+    },
+    "description": "Isometric stabilizers in your arms and torso steady your exertion: your stamina regenerates 20% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "torso",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "STAMINA_REGEN",
+            "multiply": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_isometric",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Isometric Stabilizer CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Isometric stabilizers in your arms and torso steady your exertion: your stamina regenerates 20% faster.  Passive and always on.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_dragons_breath",
+    "type": "bionic",
+    "name": {
+      "str": "Dragon's Breath"
+    },
+    "description": "A flamethrower nozzle and fuel reservoir are built into your throat and torso, spraying fire from your mouth.  Activate it to wield it; it burns flammable fuel such as napalm, reaches 4 tiles, and is very loud.  It prevents holding anything else while wielded.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        4
+      ],
+      [
+        "mouth",
+        2
+      ],
+      [
+        "torso",
+        4
+      ]
+    ],
+    "act_cost": "100 J",
+    "fake_item": "bio_dragons_breath_gun",
+    "points": 3,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_WEAPON",
+      "BIONIC_NPC_USABLE"
+    ]
+  },
+  {
+    "id": "bio_dragons_breath_gun",
+    "copy-from": "flamethrower_base",
+    "type": "GUN",
+    "name": {
+      "str": "Dragon's Breath"
+    },
+    "description": "this a pseudo item",
+    "volume": "1000 ml",
+    "price": "0 cent",
+    "material": [
+      "steel"
+    ],
+    "symbol": "(",
+    "color": "red",
+    "range": 4,
+    "dispersion": 350,
+    "loudness": 45,
+    "clip_size": 500,
+    "reload": 400,
+    "modes": [
+      [
+        "DEFAULT",
+        "semi",
+        1
+      ]
+    ],
+    "flags": [
+      "NEVER_JAMS",
+      "NO_DROP",
+      "NO_UNWIELD",
+      "TRADER_AVOID",
+      "FIRESTARTER",
+      "PYROMANIAC_WEAPON"
+    ]
+  },
+  {
+    "id": "bio_dragons_breath",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Dragon's Breath CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A flamethrower nozzle and fuel reservoir are built into your throat and torso, spraying fire from your mouth.  Activate it to wield it; it burns flammable fuel such as napalm, reaches 4 tiles, and is very loud.  It prevents holding anything else while wielded.",
+    "price": "6000 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_skill_chip_melee",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Melee"
+    },
+    "description": "A slotted skill chip loaded with melee routines.  Your effective melee skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_MELEE",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_melee",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Melee CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with melee routines.  Your effective melee skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_gun",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Marksmanship"
+    },
+    "description": "A slotted skill chip loaded with marksmanship routines.  Your effective marksmanship skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_GUN",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_gun",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Marksmanship CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with marksmanship routines.  Your effective marksmanship skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_mechanics",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Mechanics"
+    },
+    "description": "A slotted skill chip loaded with mechanics routines.  Your effective mechanics skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_MECHANICS",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_mechanics",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Mechanics CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with mechanics routines.  Your effective mechanics skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_firstaid",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: First Aid"
+    },
+    "description": "A slotted skill chip loaded with first aid routines.  Your effective first aid skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_FIRSTAID",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_firstaid",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: First Aid CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with first aid routines.  Your effective first aid skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_computer",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Computer"
+    },
+    "description": "A slotted skill chip loaded with computer routines.  Your effective computer skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_COMPUTER",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_computer",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Computer CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with computer routines.  Your effective computer skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_electronics",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Electronics"
+    },
+    "description": "A slotted skill chip loaded with electronics routines.  Your effective electronics skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_ELECTRONICS",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_electronics",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Electronics CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with electronics routines.  Your effective electronics skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_skill_chip_survival",
+    "type": "bionic",
+    "name": {
+      "str": "Skill Chip: Survival"
+    },
+    "description": "A slotted skill chip loaded with survival routines.  Your effective survival skill is increased by 2 while it is installed.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_SURVIVAL",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_skill_chip_survival",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Skill Chip: Survival CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A slotted skill chip loaded with survival routines.  Your effective survival skill is increased by 2 while it is installed.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_explicit_memory",
+    "type": "bionic",
+    "name": {
+      "str": "Explicit Memory Stimulator"
+    },
+    "description": "A memory stimulator sharpens recall: you read 15% faster and gain skill experience 10% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        3
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "READING_SPEED",
+            "multiply": -0.15
+          },
+          {
+            "value": "SKILL_EXP",
+            "multiply": 0.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_explicit_memory",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Explicit Memory Stimulator CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A memory stimulator sharpens recall: you read 15% faster and gain skill experience 10% faster.  Passive and always on.",
+    "price": "4000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_interface_plugs",
+    "type": "bionic",
+    "name": {
+      "str": "Interface Plugs"
+    },
+    "description": "Jacking-in plugs in your wrist and skull let you plug straight into machines, cable to cortex.  Your effective computer and electronics skills are each increased by 1.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        2
+      ],
+      [
+        "hand_r",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_COMPUTER",
+            "add": 1
+          },
+          {
+            "value": "SKILL_LEVEL_ELECTRONICS",
+            "add": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_interface_plugs",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Interface Plugs CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Jacking-in plugs in your wrist and skull let you plug straight into machines, cable to cortex.  Your effective computer and electronics skills are each increased by 1.  Passive and always on.",
+    "price": "2000 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_microoptics",
+    "type": "bionic",
+    "name": {
+      "str": "MicroOptics"
+    },
+    "description": "Microscope optics in your eyes magnify fine work: you craft 25% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "eyes",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "CRAFTING_SPEED",
+            "multiply": -0.25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_microoptics",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "MicroOptics CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Microscope optics in your eyes magnify fine work: you craft 25% faster.  Passive and always on.",
+    "price": "2500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_leg_boosters",
+    "type": "bionic",
+    "name": {
+      "str": "Leg Boosters"
+    },
+    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not let you jump.",
+    "occupied_bodyparts": [
+      [
+        "leg_l",
+        3
+      ],
+      [
+        "leg_r",
+        3
+      ],
+      [
+        "foot_l",
+        1
+      ],
+      [
+        "foot_r",
+        1
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "FALL_DAMAGE_MULT",
+            "multiply": -0.3
+          },
+          {
+            "value": "BONUS_DODGE",
+            "add": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_leg_boosters",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Leg Boosters CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not let you jump.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_freezeban",
+    "type": "bionic",
+    "name": {
+      "str": "Freezeban / Brimstone Coating"
+    },
+    "description": "A temperature-regulating coating under your skin widens your comfort range by 10 degrees against both cold and heat.  Passive and always on; it does not make you immune to fire.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ],
+      [
+        "arm_l",
+        1
+      ],
+      [
+        "arm_r",
+        1
+      ],
+      [
+        "leg_l",
+        1
+      ],
+      [
+        "leg_r",
+        1
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "BODYTEMP_MIN",
+            "add": -10
+          },
+          {
+            "value": "BODYTEMP_MAX",
+            "add": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_freezeban",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Freezeban / Brimstone Coating CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A temperature-regulating coating under your skin widens your comfort range by 10 degrees against both cold and heat.  Passive and always on; it does not make you immune to fire.",
+    "price": "3500 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_extending_legs",
+    "type": "bionic",
+    "name": {
+      "str": "Extending Leg Units"
+    },
+    "description": "Telescoping leg units lengthen your stride.  While active they draw bionic power, reducing your movement cost by 12% and obstacle movement cost by 20%.",
+    "occupied_bodyparts": [
+      [
+        "leg_l",
+        4
+      ],
+      [
+        "leg_r",
+        4
+      ]
+    ],
+    "act_cost": "500 J",
+    "react_cost": "500 J",
+    "time": 1,
+    "points": 2,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "conditions": [
+          "ACTIVE"
+        ],
+        "values": [
+          {
+            "value": "MOVE_COST",
+            "multiply": -0.12
+          },
+          {
+            "value": "OBSTACLE_MOVE_COST",
+            "multiply": -0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_extending_legs",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Extending Leg Units CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Telescoping leg units lengthen your stride.  While active they draw bionic power, reducing your movement cost by 12% and obstacle movement cost by 20%.",
+    "price": "4000 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_black_mamba",
+    "type": "bionic",
+    "name": {
+      "str": "Black Mamba"
+    },
+    "description": "Anti-toxin bloodwork modeled on the black mamba: you are immune to food poisoning and your general health improves 15% faster.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "HEALTHY_MULT",
+            "multiply": 0.15
+          }
+        ],
+        "flags": [
+          "FOOD_POISON_IMMUNE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_black_mamba",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Black Mamba CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Anti-toxin bloodwork modeled on the black mamba: you are immune to food poisoning and your general health improves 15% faster.  Passive and always on.",
+    "price": "4500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_handle_wrap",
+    "type": "bionic",
+    "name": {
+      "str": "Handle Wrap"
+    },
+    "description": "A grip coating on your palms improves your release: +1 effective throwing skill and throwing attacks cost 10% less time.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "hand_l",
+        1
+      ],
+      [
+        "hand_r",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "SKILL_LEVEL_THROW",
+            "add": 1
+          },
+          {
+            "value": "THROW_ATTACK_COST",
+            "multiply": -0.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_handle_wrap",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Handle Wrap CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A grip coating on your palms improves your release: +1 effective throwing skill and throwing attacks cost 10% less time.  Passive and always on.",
+    "price": "1500 USD",
+    "weight": "400 g",
+    "difficulty": 3
+  },
+  {
+    "id": "bio_ballistic_coprocessor",
+    "type": "bionic",
+    "name": {
+      "str": "Ballistic Coprocessor"
+    },
+    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time: shots you fire have 35% less dispersion.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "hand_r",
+        2
+      ],
+      [
+        "head",
+        2
+      ]
+    ],
+    "points": 3,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "RANGED_DISPERSION",
+            "multiply": -0.35
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_ballistic_coprocessor",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Ballistic Coprocessor CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time: shots you fire have 35% less dispersion.  Passive and always on.",
+    "price": "6500 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_deepfield",
+    "type": "bionic",
+    "name": {
+      "str": "Deep-field Visual Interface"
+    },
+    "description": "A deep-field visual interface sharpens distant targets: shots you fire have 10% less dispersion and your sight range is increased by 2.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "eyes",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "RANGED_DISPERSION",
+            "multiply": -0.1
+          },
+          {
+            "value": "SIGHT_RANGE",
+            "add": 2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_deepfield",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Deep-field Visual Interface CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A deep-field visual interface sharpens distant targets: shots you fire have 10% less dispersion and your sight range is increased by 2.  Passive and always on.",
+    "price": "4500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_countershell",
+    "type": "bionic",
+    "name": {
+      "str": "Countershell"
+    },
+    "description": "Emergency shell plating locks over your body.  While active it draws heavy bionic power, reducing bashing, cutting, stabbing and ballistic damage by 15% each, but your movement cost increases by 20%.  You must activate it yourself.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        8
+      ],
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "act_cost": "2 kJ",
+    "react_cost": "2 kJ",
+    "time": 1,
+    "points": 4,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "conditions": [
+          "ACTIVE"
+        ],
+        "values": [
+          {
+            "value": "ARMOR_BASH",
+            "multiply": -0.15
+          },
+          {
+            "value": "ARMOR_CUT",
+            "multiply": -0.15
+          },
+          {
+            "value": "ARMOR_STAB",
+            "multiply": -0.15
+          },
+          {
+            "value": "ARMOR_BULLET",
+            "multiply": -0.15
+          },
+          {
+            "value": "MOVE_COST",
+            "multiply": 0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_countershell",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Countershell CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Emergency shell plating locks over your body.  While active it draws heavy bionic power, reducing bashing, cutting, stabbing and ballistic damage by 15% each, but your movement cost increases by 20%.  You must activate it yourself.",
+    "price": "7500 USD",
+    "weight": "400 g",
+    "difficulty": 8
+  },
+  {
+    "id": "bio_epimorphic_skeleton",
+    "type": "bionic",
+    "name": {
+      "str": "Epimorphic Skeleton"
+    },
+    "description": "A self-repairing skeletal frame reinforces your whole body: your maximum health is increased by 12%.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        4
+      ],
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "points": 3,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "HEALTH_POINTS",
+            "multiply": 0.12
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_epimorphic_skeleton",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Epimorphic Skeleton CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A self-repairing skeletal frame reinforces your whole body: your maximum health is increased by 12%.  Passive and always on.",
+    "price": "6000 USD",
+    "weight": "400 g",
+    "difficulty": 7
+  },
+  {
+    "id": "bio_appetite_controller",
+    "type": "bionic",
+    "name": {
+      "str": "Appetite Controller"
+    },
+    "description": "An appetite controller meters your digestion, slowing your hunger by 10%.  Passive and always on; you still need to eat.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "METABOLISM",
+            "multiply": -0.1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_appetite_controller",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Appetite Controller CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "An appetite controller meters your digestion, slowing your hunger by 10%.  Passive and always on; you still need to eat.",
+    "price": "1500 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_reflex_coprocessor",
+    "type": "bionic",
+    "name": {
+      "str": "Reflex Co-Processor"
+    },
+    "description": "A reflex co-processor predicts incoming attacks: +1 dodge.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "head",
+        3
+      ],
+      [
+        "torso",
+        2
+      ]
+    ],
+    "points": 2,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "BONUS_DODGE",
+            "add": 1
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_reflex_coprocessor",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Reflex Co-Processor CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A reflex co-processor predicts incoming attacks: +1 dodge.  Passive and always on.",
+    "price": "4500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_gorilla_arms",
+    "type": "bionic",
+    "name": {
+      "str": "Gorilla Arms"
+    },
+    "description": "Oversized reinforced arms end in heavy fists.  Activate them to wield the fists as a blunt striking weapon; they prevent holding anything else while wielded that way.",
+    "occupied_bodyparts": [
+      [
+        "arm_l",
+        4
+      ],
+      [
+        "arm_r",
+        4
+      ],
+      [
+        "hand_l",
+        2
+      ],
+      [
+        "hand_r",
+        2
+      ]
+    ],
+    "act_cost": "50 J",
+    "fake_item": "bio_gorilla_arms_weapon",
+    "points": 3,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_WEAPON",
+      "BIONIC_NPC_USABLE"
+    ]
+  },
+  {
+    "id": "bio_gorilla_arms_weapon",
+    "type": "GENERIC",
+    "category": "weapons",
+    "weapon_category": [
+      "BIONIC_WEAPONRY",
+      "FIST_WEAPONS"
+    ],
+    "name": {
+      "str_sp": "gorilla arms"
+    },
+    "description": "this a pseudo item",
+    "volume": "1500 ml",
+    "price": "0 cent",
+    "material": [
+      "steel"
+    ],
+    "symbol": "{",
+    "color": "dark_gray",
+    "to_hit": 2,
+    "bashing": 28,
+    "flags": [
+      "UNARMED_WEAPON",
+      "NO_DROP",
+      "NO_UNWIELD",
+      "UNBREAKABLE_MELEE",
+      "TRADER_AVOID"
+    ]
+  },
+  {
+    "id": "bio_gorilla_arms",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Gorilla Arms CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Oversized reinforced arms end in heavy fists.  Activate them to wield the fists as a blunt striking weapon; they prevent holding anything else while wielded that way.",
+    "price": "5500 USD",
+    "weight": "400 g",
+    "difficulty": 6
+  },
+  {
+    "id": "bio_prehensile_foot",
+    "type": "bionic",
+    "name": {
+      "str": "Prehensile Cyberfoot"
+    },
+    "description": "Opposable toes let your feet grip and climb: movement through obstacles costs 15% less time.  Passive and always on; you cannot hold objects with your feet.",
+    "occupied_bodyparts": [
+      [
+        "foot_l",
+        2
+      ],
+      [
+        "foot_r",
+        2
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "OBSTACLE_MOVE_COST",
+            "multiply": -0.15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_prehensile_foot",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Prehensile Cyberfoot CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Opposable toes let your feet grip and climb: movement through obstacles costs 15% less time.  Passive and always on; you cannot hold objects with your feet.",
+    "price": "2000 USD",
+    "weight": "400 g",
+    "difficulty": 4
+  },
+  {
+    "id": "bio_cam_o_skin",
+    "type": "bionic",
+    "name": {
+      "str": "Cam-O-Skin"
+    },
+    "description": "Budget camouflage skin shifts its pattern to break up your outline.  While active it draws bionic power, increasing your stealth and reducing your noise by 20%.  It does not make you invisible.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        6
+      ],
+      [
+        "arm_l",
+        2
+      ],
+      [
+        "arm_r",
+        2
+      ],
+      [
+        "leg_l",
+        2
+      ],
+      [
+        "leg_r",
+        2
+      ]
+    ],
+    "act_cost": "500 J",
+    "react_cost": "500 J",
+    "time": 1,
+    "points": 2,
+    "flags": [
+      "BIONIC_TOGGLED",
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "conditions": [
+          "ACTIVE"
+        ],
+        "values": [
+          {
+            "value": "STEALTH",
+            "add": 20
+          },
+          {
+            "value": "NOISE",
+            "multiply": -0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_cam_o_skin",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Cam-O-Skin CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "Budget camouflage skin shifts its pattern to break up your outline.  While active it draws bionic power, increasing your stealth and reducing your noise by 20%.  It does not make you invisible.",
+    "price": "4000 USD",
+    "weight": "400 g",
+    "difficulty": 5
+  },
+  {
+    "id": "bio_tyrosine_injector",
+    "type": "bionic",
+    "name": {
+      "str": "Tyrosine Injector"
+    },
+    "description": "A tyrosine injector meters stimulant into your bloodstream: you accumulate fatigue 20% more slowly.  Passive and always on.",
+    "occupied_bodyparts": [
+      [
+        "torso",
+        2
+      ],
+      [
+        "head",
+        1
+      ]
+    ],
+    "points": 1,
+    "flags": [
+      "BIONIC_NPC_USABLE"
+    ],
+    "bio_enchantments": [
+      {
+        "values": [
+          {
+            "value": "FATIGUE",
+            "multiply": -0.2
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bio_tyrosine_injector",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": {
+      "str": "Tyrosine Injector CBM"
+    },
+    "looks_like": "bio_int_enhancer",
+    "description": "A tyrosine injector meters stimulant into your bloodstream: you accumulate fatigue 20% more slowly.  Passive and always on.",
+    "price": "2000 USD",
+    "weight": "400 g",
+    "difficulty": 4
   }
 ]

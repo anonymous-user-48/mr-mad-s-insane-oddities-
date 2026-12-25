@@ -26,6 +26,34 @@
       {
         "item": "bio_synlungs",
         "prob": 5
+      },
+      {
+        "item": "bio_chainripp",
+        "prob": 5
+      },
+      {
+        "item": "bio_microrotors",
+        "prob": 5
+      },
+      {
+        "item": "bio_quickclot",
+        "prob": 5
+      },
+      {
+        "item": "bio_cyberliver",
+        "prob": 5
+      },
+      {
+        "item": "bio_extra_jointed",
+        "prob": 5
+      },
+      {
+        "item": "bio_isometric",
+        "prob": 5
+      },
+      {
+        "item": "bio_leg_boosters",
+        "prob": 5
       }
     ]
   },
@@ -37,6 +65,58 @@
       {
         "item": "bio_lampoil",
         "prob": 5
+      },
+      {
+        "item": "bio_catspaw",
+        "prob": 5
+      },
+      {
+        "item": "bio_webbed",
+        "prob": 5
+      },
+      {
+        "item": "bio_icer",
+        "prob": 5
+      },
+      {
+        "item": "bio_cyberliver",
+        "prob": 5
+      },
+      {
+        "item": "bio_kaloric",
+        "prob": 5
+      },
+      {
+        "item": "bio_taste_boost",
+        "prob": 10
+      },
+      {
+        "item": "bio_extra_jointed",
+        "prob": 5
+      },
+      {
+        "item": "bio_interface_plugs",
+        "prob": 5
+      },
+      {
+        "item": "bio_freezeban",
+        "prob": 5
+      },
+      {
+        "item": "bio_handle_wrap",
+        "prob": 5
+      },
+      {
+        "item": "bio_appetite_controller",
+        "prob": 5
+      },
+      {
+        "item": "bio_prehensile_foot",
+        "prob": 5
+      },
+      {
+        "item": "bio_tyrosine_injector",
+        "prob": 5
       }
     ]
   },
@@ -47,6 +127,26 @@
     "items": [
       {
         "item": "bio_taser",
+        "prob": 5
+      },
+      {
+        "item": "bio_catspaw",
+        "prob": 5
+      },
+      {
+        "item": "bio_webbed",
+        "prob": 5
+      },
+      {
+        "item": "bio_kaloric",
+        "prob": 5
+      },
+      {
+        "item": "bio_freezeban",
+        "prob": 5
+      },
+      {
+        "item": "bio_prehensile_foot",
         "prob": 5
       }
     ]
@@ -66,6 +166,70 @@
       {
         "item": "bio_pitch_perfect",
         "prob": 5
+      },
+      {
+        "item": "bio_chainripp",
+        "prob": 5
+      },
+      {
+        "item": "bio_dense_marrow",
+        "prob": 3
+      },
+      {
+        "item": "bio_microrotors",
+        "prob": 5
+      },
+      {
+        "item": "bio_leeroy",
+        "prob": 3
+      },
+      {
+        "item": "bio_quickclot",
+        "prob": 5
+      },
+      {
+        "item": "bio_pacesetter",
+        "prob": 3
+      },
+      {
+        "item": "bio_reinforced_limb",
+        "prob": 5
+      },
+      {
+        "item": "bio_isometric",
+        "prob": 5
+      },
+      {
+        "item": "bio_dragons_breath",
+        "prob": 3
+      },
+      {
+        "item": "bio_leg_boosters",
+        "prob": 3
+      },
+      {
+        "item": "bio_handle_wrap",
+        "prob": 5
+      },
+      {
+        "item": "bio_ballistic_coprocessor",
+        "prob": 3
+      },
+      {
+        "item": "bio_deepfield",
+        "prob": 3
+      },
+      {
+        "item": "bio_reflex_coprocessor",
+        "prob": 3
+      },
+      {
+        "item": "bio_gorilla_arms",
+        "prob": 5
+      },
+      {
+        "item": "bio_cam_o_skin",
+        "prob": 3
       }
     ]
   },
@@ -81,6 +245,78 @@
       {
         "item": "bio_creeyncaggii",
         "prob": 1
+      },
+      {
+        "item": "bio_dense_marrow",
+        "prob": 3
+      },
+      {
+        "item": "bio_combat_tail",
+        "prob": 3
+      },
+      {
+        "item": "bio_leeroy",
+        "prob": 3
+      },
+      {
+        "item": "bio_kerenzikov_boost",
+        "prob": 2
+      },
+      {
+        "item": "bio_neofiber",
+        "prob": 2
+      },
+      {
+        "item": "bio_antiplague",
+        "prob": 3
+      },
+      {
+        "item": "bio_metaheme",
+        "prob": 3
+      },
+      {
+        "item": "bio_pacesetter",
+        "prob": 3
+      },
+      {
+        "item": "bio_reinforced_limb",
+        "prob": 3
+      },
+      {
+        "item": "bio_dragons_breath",
+        "prob": 2
+      },
+      {
+        "item": "bio_extending_legs",
+        "prob": 3
+      },
+      {
+        "item": "bio_black_mamba",
+        "prob": 3
+      },
+      {
+        "item": "bio_ballistic_coprocessor",
+        "prob": 2
+      },
+      {
+        "item": "bio_countershell",
+        "prob": 1
+      },
+      {
+        "item": "bio_epimorphic_skeleton",
+        "prob": 3
+      },
+      {
+        "item": "bio_reflex_coprocessor",
+        "prob": 3
+      },
+      {
+        "item": "bio_gorilla_arms",
+        "prob": 3
+      },
+      {
+        "item": "bio_cam_o_skin",
+        "prob": 3
       }
     ]
   },
@@ -88,7 +324,56 @@
     "type": "item_group",
     "id": "bionics_tech",
     "subtype": "distribution",
-    "items": []
+    "items": [
+      {
+        "item": "bio_icer",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_melee",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_gun",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_mechanics",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_firstaid",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_computer",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_electronics",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_survival",
+        "prob": 5
+      },
+      {
+        "item": "bio_explicit_memory",
+        "prob": 5
+      },
+      {
+        "item": "bio_interface_plugs",
+        "prob": 10
+      },
+      {
+        "item": "bio_microoptics",
+        "prob": 5
+      },
+      {
+        "item": "bio_extending_legs",
+        "prob": 3
+      }
+    ]
   },
   {
     "type": "item_group",
@@ -105,6 +390,70 @@
       },
       {
         "item": "bio_synlungs",
+        "prob": 5
+      },
+      {
+        "item": "bio_kerenzikov_boost",
+        "prob": 3
+      },
+      {
+        "item": "bio_antiplague",
+        "prob": 5
+      },
+      {
+        "item": "bio_metaheme",
+        "prob": 3
+      },
+      {
+        "item": "bio_skill_chip_melee",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_gun",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_mechanics",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_firstaid",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_computer",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_electronics",
+        "prob": 5
+      },
+      {
+        "item": "bio_skill_chip_survival",
+        "prob": 5
+      },
+      {
+        "item": "bio_explicit_memory",
+        "prob": 5
+      },
+      {
+        "item": "bio_microoptics",
+        "prob": 5
+      },
+      {
+        "item": "bio_black_mamba",
+        "prob": 3
+      },
+      {
+        "item": "bio_deepfield",
+        "prob": 3
+      },
+      {
+        "item": "bio_epimorphic_skeleton",
+        "prob": 3
+      },
+      {
+        "item": "bio_tyrosine_injector",
         "prob": 5
       }
     ]
