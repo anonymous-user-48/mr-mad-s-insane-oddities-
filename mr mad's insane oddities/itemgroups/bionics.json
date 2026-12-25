@@ -63,6 +63,10 @@
     "subtype": "distribution",
     "items": [
       {
+        "item": "bio_flashlight_highmode",
+        "prob": 5
+      },
+      {
         "item": "bio_lampoil",
         "prob": 5
       },

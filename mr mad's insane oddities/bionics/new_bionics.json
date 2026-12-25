@@ -74,27 +74,35 @@
     "difficulty": 5
   },
   {
-    "id": "bio_flashlight",
-    "copy-from": "bio_flashlight",
-    "type": "bionic",
-    "included_bionics": [ "bio_flashlight_highmode" ]
-  },
-  {
     "id": "bio_flashlight_highmode",
     "type": "bionic",
     "name": { "str": "Ultrabright Flashlight" },
-    "description": "Your cranial flashlight can be overdriven far beyond its normal brightness, flooding the area with light at a much higher power cost.",
+    "description": "An upgrade for the Cranial Flashlight.  Requires the Cranial Flashlight to install, and stacks with it rather than replacing it.  While active it overdrives your cranial flashlight far beyond its normal brightness, flooding the area with light at a much higher power cost.",
+    "occupied_bodyparts": [ [ "eyes", 1 ] ],
     "act_cost": "20 J",
     "react_cost": "20 J",
     "time": 1,
-    "included": true,
+    "points": 1,
     "flags": [ "BIONIC_TOGGLED" ],
+    "required_bionics": [ "bio_flashlight" ],
     "bio_enchantments": [
       {
         "conditions": [ "ACTIVE" ],
         "values": [ { "value": "LUMINATION", "max": 800 } ]
       }
     ]
+  },
+  {
+    "id": "bio_flashlight_highmode",
+    "copy-from": "bionic_general",
+    "type": "BIONIC_ITEM",
+    "name": { "str": "Ultrabright Flashlight CBM" },
+    "looks_like": "bio_int_enhancer",
+    "description": "An upgrade for the Cranial Flashlight.  Requires the Cranial Flashlight to install, and stacks with it rather than replacing it.  Once installed and active, it overdrives the cranial flashlight far beyond its normal brightness at a much higher power cost.",
+    "price": "500 USD",
+    "weight": "250 g",
+    "difficulty": 3,
+    "is_upgrade": true
   },
   {
     "id": "bio_lampoil",
