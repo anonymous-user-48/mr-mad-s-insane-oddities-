@@ -2171,7 +2171,7 @@
     "name": {
       "str": "Ballistic Coprocessor"
     },
-    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time: shots you fire have 35% less dispersion.  Passive and always on.",
+    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time.  While active, it draws power and shots you fire have 35% less dispersion.",
     "occupied_bodyparts": [
       [
         "hand_r",
@@ -2182,12 +2182,19 @@
         2
       ]
     ],
+    "act_cost": "25 J",
+    "react_cost": "25 J",
+    "time": 1,
     "points": 3,
     "flags": [
+      "BIONIC_TOGGLED",
       "BIONIC_NPC_USABLE"
     ],
     "bio_enchantments": [
       {
+        "conditions": [
+          "ACTIVE"
+        ],
         "values": [
           {
             "value": "RANGED_DISPERSION",
@@ -2205,7 +2212,7 @@
       "str": "Ballistic Coprocessor CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time: shots you fire have 35% less dispersion.  Passive and always on.",
+    "description": "A ballistic coprocessor linked to your firing hand corrects your aim in real time.  While active, it draws power and shots you fire have 35% less dispersion.",
     "price": "6500 USD",
     "weight": "400 g",
     "difficulty": 7
