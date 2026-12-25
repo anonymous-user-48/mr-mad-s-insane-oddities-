@@ -36,5 +36,16 @@
       "base_damage": { "damage_type": "bash", "amount": 10 },
       "strength_damage": { "damage_type": "bash", "amount": 1 }
     }
+    },
+  {
+    "type": "mutation",
+    "id": "BIO_GORILLA_ARMS",
+    "name": { "str": "Gorilla Arms" },
+    "points": 0,
+    "description": "Oversized reinforced arms end in heavy fists that add bashing damage to your unarmed strikes.",
+    "player_display": false,
+    "valid": false,
+    "purifiable": false,
+    "bash_dmg_bonus": 6
   }
 ]
