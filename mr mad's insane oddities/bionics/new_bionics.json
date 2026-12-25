@@ -1904,7 +1904,7 @@
     "name": {
       "str": "Leg Boosters"
     },
-    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not let you jump.",
+    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not help you jump.",
     "occupied_bodyparts": [
       [
         "leg_l",
@@ -1950,7 +1950,7 @@
       "str": "Leg Boosters CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not let you jump.",
+    "description": "Spring-assisted leg boosters cushion landings and sharpen footwork: 30% less fall damage and +1 dodge.  Passive and always on; they do not help you jump.",
     "price": "3500 USD",
     "weight": "400 g",
     "difficulty": 5
