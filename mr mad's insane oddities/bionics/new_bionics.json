@@ -2078,7 +2078,7 @@
     "name": {
       "str": "Black Mamba"
     },
-    "description": "Anti-toxin bloodwork modeled on the black mamba: you are immune to food poisoning and your general health improves 15% faster.  Passive and always on.",
+    "description": "Anti-toxin bloodwork modeled on the black mamba: poisons and venoms affect you less and your general health improves 15% faster.  Passive and always on.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -2097,8 +2097,8 @@
             "multiply": 0.15
           }
         ],
-        "flags": [
-          "FOOD_POISON_IMMUNE"
+        "mutations": [
+          "POISRESIST"
         ]
       }
     ]
@@ -2111,7 +2111,7 @@
       "str": "Black Mamba CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "Anti-toxin bloodwork modeled on the black mamba: you are immune to food poisoning and your general health improves 15% faster.  Passive and always on.",
+    "description": "Anti-toxin bloodwork modeled on the black mamba: poisons and venoms affect you less and your general health improves 15% faster.  Passive and always on.",
     "price": "4500 USD",
     "weight": "400 g",
     "difficulty": 6
