@@ -105,7 +105,7 @@
     "items": [
       { "item": "syringe" },
       { "item": "adrenaline_injector" },
-      { "item": "morphine", "charges": 4 },
+      { "item": "morphine", "charges": 1 },
       { "item": "rx12_injector", "charges": 2 }
     ]
   }
