@@ -1,0 +1,11 @@
+[
+  {
+    "type": "item_group",
+    "id": "military",
+    "//": "Adds a rare backpack nuke to the base military loot group.",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "backpack_nuke", "prob": 1 }
+    ]
+  }
+]

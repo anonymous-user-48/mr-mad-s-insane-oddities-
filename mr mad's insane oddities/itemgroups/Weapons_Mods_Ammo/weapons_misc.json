@@ -1,0 +1,11 @@
+[
+  {
+    "type": "item_group",
+    "id": "grenades",
+    "//": "Adds a rare backpack nuke to the base grenade group used by military sites.",
+    "subtype": "distribution",
+    "entries": [
+      { "item": "backpack_nuke", "prob": 1 }
+    ]
+  }
+]
