@@ -1,0 +1,22 @@
+[
+  {
+    "id": "compendium_rifle",
+    "type": "BOOK",
+    "name": {
+      "str": "Compendium of Rifles",
+      "str_pl": "copies of Compendium of Rifles"
+    },
+    "description": "An enormous, extremely in-depth compendium containing everything there is to know about rifles: every technique, theory, and hard-won lesson on the subject, explored in exhaustive detail and bound into one oversized tome. That depth is why it takes so long to read — even a single study session runs about two hours — but there is nothing about rifles it does not cover.",
+    "copy-from": "paperback_novel",
+    "weight": "3 kg",
+    "volume": "3 L",
+    "price": "200 USD",
+    "price_postapoc": "20 USD",
+    "intelligence": 5,
+    "time": "120 m",
+    "fun": -2,
+    "skill": "rifle",
+    "required_level": 0,
+    "max_level": 10
+  }
+]
