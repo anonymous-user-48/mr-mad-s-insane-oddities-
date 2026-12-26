@@ -1,0 +1,86 @@
+[
+  {
+    "id": "minigun_barrel_incendiary",
+    "type": "GUNMOD",
+    "name": {
+      "str": "incendiary barrel assembly"
+    },
+    "description": "A pre-war experimental barrel assembly for the Prewar Minigun, its six barrels lined with incendiary compound that coats every round as it leaves.  Targets hit by its fire tend to catch alight.  Heavier, louder, and slower to bring on target than the standard barrels.",
+    "weight": "2500 g",
+    "volume": "1500 ml",
+    "integral_volume": "750 ml",
+    "price": "8 kUSD",
+    "price_postapoc": "75 USD",
+    "material": [
+      "hardsteel"
+    ],
+    "symbol": ":",
+    "color": "dark_gray",
+    "location": "minigun barrel",
+    "mod_targets": [
+      "minigun_9mm"
+    ],
+    "install_time": "20 m",
+    "min_skills": [
+      [
+        "weapon",
+        2
+      ],
+      [
+        "mechanics",
+        2
+      ]
+    ],
+    "ammo_effects": [
+      "INCENDIARY"
+    ],
+    "damage_modifier": {
+      "damage_type": "heat",
+      "amount": 1
+    },
+    "dispersion_modifier": 50,
+    "loudness_modifier": 4,
+    "handling_modifier": -2,
+    "ups_charges_modifier": 1
+  },
+  {
+    "id": "minigun_barrel_explosive",
+    "type": "GUNMOD",
+    "name": {
+      "str": "explosive barrel assembly"
+    },
+    "description": "A pre-war experimental barrel assembly for the Prewar Minigun, built around a charge-lining system that makes every round burst on impact.  Devastating against groups and cover, dangerous to everything near the target — including you.  Much louder and slower to aim than the standard barrels.",
+    "weight": "2500 g",
+    "volume": "1500 ml",
+    "integral_volume": "750 ml",
+    "price": "12 kUSD",
+    "price_postapoc": "100 USD",
+    "material": [
+      "hardsteel"
+    ],
+    "symbol": ":",
+    "color": "dark_gray",
+    "location": "minigun barrel",
+    "mod_targets": [
+      "minigun_9mm"
+    ],
+    "install_time": "20 m",
+    "min_skills": [
+      [
+        "weapon",
+        2
+      ],
+      [
+        "mechanics",
+        2
+      ]
+    ],
+    "ammo_effects": [
+      "MINIGUN_EXPLOSIVE"
+    ],
+    "dispersion_modifier": 100,
+    "loudness_modifier": 10,
+    "handling_modifier": -4,
+    "ups_charges_modifier": 2
+  }
+]

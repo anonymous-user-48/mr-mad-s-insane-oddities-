@@ -1,0 +1,16 @@
+[
+  {
+    "type": "item_group",
+    "id": "gunmod_milspec",
+    "items": [
+      [
+        "minigun_barrel_incendiary",
+        2
+      ],
+      [
+        "minigun_barrel_explosive",
+        2
+      ]
+    ]
+  }
+]

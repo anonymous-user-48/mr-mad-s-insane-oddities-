@@ -1,0 +1,10 @@
+[
+  {
+    "id": "MINIGUN_EXPLOSIVE",
+    "type": "ammo_effect",
+    "explosion": {
+      "damage": 8,
+      "radius": 1
+    }
+  }
+]
