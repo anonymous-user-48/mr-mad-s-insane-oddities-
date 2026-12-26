@@ -1,4 +1,4 @@
-# Mr. Mad's Insane Oddities
+# Mr. Mad's Insane Oddities #
 
 A mod for [Cataclysm: Bright Nights](https://github.com/cataclysmbn/Cataclysm-BN)
 that adds various guns, attachments and other fun items as well — mostly
@@ -10,42 +10,37 @@ and medical gear.
 > duplicate entries. Enable "mr mad's insane oddities" at world creation;
 > already-generated areas won't gain the new spawns.
 
-## Firearms
+## Firearms ##
 
 Anti-tank and anti-materiel rifles, hand cannons, and other oddities, each
-with its own ammunition, magazines, crafting, and disassembly where applicable,
+with its own ammunition, magazines,
 including:
 
 - SSK .950 Fat Mac
-- Solothurn S-18/1000 and S-18/1100
 - Lahti L-39
 - AK-50
-- XM29 OICW
 - Pancor Jackhammer
 - ASH-12
-- Prewar Minigun
 
 And more.
 
 Attachments include an underbarrel .50 BMG mini sniper, a .50 Beowulf AR-15
-conversion kit, the Jericho carbine kit, and the Lahti ski mount.
+conversion kit.
 
-Gun-store display guns and magazines spawn unloaded; the same guns found
-elsewhere may spawn loaded. All of the mod's ammunition can be crafted and
+All of the mod's ammunition can be crafted and
 disassembled.
 
-## Bionics
+## Bionics ##
 
 **56 new bionics**, including Cyberpunk RPG-inspired cyberware, plus
 **40 Cyberpunk reflavours** of existing bionics — name and description
 changes only; mechanics are unchanged.
 
-## Professions and traits
+## Professions ##
 
-- **Bionic Boxer** — augmented underground league fighter
-- **Heavy Gunner** — built around the Massive Frame trait and an M2
+- **Bionic Boxer**
+- **Heavy Gunner**
 - **Big Bore Prepper**
-- **Massive Frame** — Huge size, penalty-free hip-firing of mounted guns
 
 ## Credits
 
