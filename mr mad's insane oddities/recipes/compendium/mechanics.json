@@ -1,0 +1,8459 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "1cyl_combustion",
+    "result": "1cyl_combustion",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "welding_book",
+        4
+      ],
+      [
+        "textbook_carpentry",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ],
+        [
+          "drivebelt_makeshift",
+          2
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ],
+        [
+          "filter_air_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ],
+        [
+          "filter_liquid_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          40
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "engine_block_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          900
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "1cyl_combustion_large",
+    "result": "1cyl_combustion_large",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "textbook_carpentry",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ],
+        [
+          "drivebelt_makeshift",
+          2
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ],
+        [
+          "filter_air_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ],
+        [
+          "filter_liquid_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          40
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "engine_block_small",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          1450
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "2_shot_special",
+    "result": "2_shot_special",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "scrap",
+          1
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          50
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "3d_printer_advancedrig",
+    "result": "3d_printer_advancedrig",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        6
+      ],
+      [
+        "textbook_electronics",
+        8
+      ],
+      [
+        "textbook_fabrication",
+        8
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "3d_printer_advanced",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "3d_printer_basicrig",
+    "result": "3d_printer_basicrig",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        6
+      ],
+      [
+        "textbook_electronics",
+        8
+      ],
+      [
+        "textbook_fabrication",
+        8
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "3d_printer_basic",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "android_arms",
+    "result": "android_arms",
+    "book_learn": [
+      [
+        "textbook_robots",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor_tiny",
+          4
+        ]
+      ],
+      [
+        [
+          "motor_micro",
+          10
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          6
+        ]
+      ],
+      [
+        [
+          "cable",
+          12
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          2
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          2
+        ]
+      ],
+      [
+        [
+          "scrap",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "android_chassis",
+    "result": "android_chassis",
+    "book_learn": [
+      [
+        "textbook_robots",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          40
+        ]
+      ],
+      [
+        [
+          "scrap",
+          40
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "android_legs",
+    "result": "android_legs",
+    "book_learn": [
+      [
+        "textbook_robots",
+        6
+      ],
+      [
+        "recipe_lab_elec",
+        6
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor_tiny",
+          4
+        ]
+      ],
+      [
+        [
+          "motor_micro",
+          10
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          6
+        ]
+      ],
+      [
+        [
+          "cable",
+          12
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          4
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          4
+        ]
+      ],
+      [
+        [
+          "scrap",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "arredondo_chute",
+    "result": "arredondo_chute",
+    "book_learn": [
+      [
+        "mag_guns",
+        4
+      ],
+      [
+        "mag_pistol",
+        4
+      ],
+      [
+        "mag_shotgun",
+        4
+      ],
+      [
+        "mag_rifle",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "ashot",
+    "result": "ashot",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "auger",
+    "result": "auger",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "textbook_carpentry",
+        5
+      ],
+      [
+        "book_icef",
+        5
+      ],
+      [
+        "textbook_electronics",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "1cyl_combustion",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "rebar",
+          2
+        ],
+        [
+          "pipe",
+          4
+        ]
+      ],
+      [
+        [
+          "steel_lump",
+          2
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          7
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          4
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "mold_plastic",
+          -1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "aux_flamer",
+    "result": "aux_flamer",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "barrel_ported",
+    "result": "barrel_ported",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "manual_pistol",
+        4
+      ],
+      [
+        "manual_shotgun",
+        4
+      ],
+      [
+        "manual_smg",
+        4
+      ],
+      [
+        "manual_rifle",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "large_repairkit",
+          75
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SWAGING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bigun",
+    "result": "bigun",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "xlframe",
+          1
+        ]
+      ],
+      [
+        [
+          "foot_crank",
+          1
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          12
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          2
+        ]
+      ],
+      [
+        [
+          "cable",
+          4
+        ]
+      ],
+      [
+        [
+          "spring",
+          7
+        ]
+      ],
+      [
+        [
+          "scrap",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bomber_controls",
+    "result": "bomber_controls",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          2
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ],
+      [
+        [
+          "wire",
+          2
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "broadfire_off",
+    "result": "broadfire_off",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "aux_pressurized_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "broadsword",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cantilever_medium",
+    "result": "cantilever_medium",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        6
+      ],
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          32
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cantilever_small",
+    "result": "cantilever_small",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        2
+      ],
+      [
+        "manual_mechanics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          8
+        ]
+      ],
+      [
+        [
+          "wire",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "car_headlight",
+    "result": "car_headlight",
+    "book_learn": [
+      [
+        "manual_electronics",
+        1
+      ],
+      [
+        "mag_electronics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          2
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          2
+        ],
+        [
+          "scrap",
+          3
+        ]
+      ],
+      [
+        [
+          "light_bulb",
+          2
+        ],
+        [
+          "lightstrip_inactive",
+          2
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "car_wide_headlight",
+    "result": "car_wide_headlight",
+    "book_learn": [
+      [
+        "manual_electronics",
+        1
+      ],
+      [
+        "mag_electronics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          3
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          3
+        ],
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "light_bulb",
+          3
+        ],
+        [
+          "lightstrip_inactive",
+          3
+        ]
+      ],
+      [
+        [
+          "cable",
+          12
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cargo_lock",
+    "result": "cargo_lock",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          1
+        ],
+        [
+          "steel_standard",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "clockworks",
+          2
+        ],
+        [
+          "lock",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "chainsaw_off",
+    "result": "chainsaw_off",
+    "book_learn": [
+      [
+        "book_icef",
+        3
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "textbook_carpentry",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "1cyl_combustion",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "chemical_thrower",
+    "result": "chemical_thrower",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ],
+        [
+          "makeshift_hose",
+          2
+        ]
+      ],
+      [
+        [
+          "steel_lump",
+          1
+        ],
+        [
+          "steel_chunk",
+          4
+        ],
+        [
+          "scrap",
+          12
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "clockworks",
+    "result": "clockworks",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "manual_mechanics",
+        4
+      ],
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "steel_tiny",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "CUT_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 2
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "combatsaw_off",
+    "result": "combatsaw_off",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "recipe_melee",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "chainsaw_off",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "condensor_coil",
+    "result": "condensor_coil",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cu_pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          5
+        ]
+      ],
+      [
+        [
+          "steel_tiny",
+          4,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "copbot_chassis",
+    "result": "copbot_chassis",
+    "book_learn": [
+      [
+        "textbook_robots",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "alloy_sheet",
+          10
+        ]
+      ],
+      [
+        [
+          "scrap",
+          60
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "crafted_suppressor",
+    "result": "crafted_suppressor",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          4,
+          "LIST"
+        ],
+        [
+          "plastic_chunk",
+          4
+        ],
+        [
+          "felt_patch",
+          4
+        ],
+        [
+          "fabric_hides_any",
+          4,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "crossbow_draw_assist",
+    "result": "crossbow_draw_assist",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "duct_tape",
+          35
+        ],
+        [
+          "medical_tape",
+          35
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "e_scrap",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          4
+        ]
+      ],
+      [
+        [
+          "string_6",
+          4
+        ]
+      ],
+      [
+        [
+          "adhesive_proper",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "crude_picklock",
+    "result": "crude_picklock",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "scrap",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "delay_fuze",
+    "result": "delay_fuze",
+    "book_learn": [
+      [
+        "manual_traps_mil",
+        6
+      ],
+      [
+        "manual_launcher",
+        7
+      ],
+      [
+        "textbook_launcher",
+        6
+      ],
+      [
+        "textbook_anarch",
+        8
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "copper",
+          2
+        ],
+        [
+          "cartridgebrass",
+          4
+        ],
+        [
+          "aluminum_foil",
+          4
+        ]
+      ],
+      [
+        [
+          "smpistol_primer",
+          1
+        ],
+        [
+          "lgpistol_primer",
+          1
+        ],
+        [
+          "smrifle_primer",
+          1
+        ],
+        [
+          "lgrifle_primer",
+          1
+        ],
+        [
+          "shotgun_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "chem_hmtd",
+          3
+        ],
+        [
+          "gunpowder",
+          2
+        ],
+        [
+          "chem_black_powder",
+          4
+        ],
+        [
+          "chem_match_head_powder",
+          8
+        ]
+      ],
+      [
+        [
+          "fuse",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      },
+      {
+        "id": "CASING_FORMING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "directed_floodlight",
+    "result": "directed_floodlight",
+    "book_learn": [
+      [
+        "manual_electronics",
+        1
+      ],
+      [
+        "mag_electronics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          4
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          2
+        ],
+        [
+          "scrap",
+          6
+        ]
+      ],
+      [
+        [
+          "light_bulb",
+          4
+        ],
+        [
+          "lightstrip_inactive",
+          4
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "doublespeargun",
+    "result": "doublespeargun",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "2x4",
+          3
+        ],
+        [
+          "stick",
+          3
+        ]
+      ],
+      [
+        [
+          "hose",
+          8
+        ]
+      ],
+      [
+        [
+          "scrap",
+          6
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "drive_by_wire_controls",
+    "result": "drive_by_wire_controls",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        8
+      ],
+      [
+        "textbook_robots",
+        7
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "vehicle_controls",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          3
+        ]
+      ],
+      [
+        [
+          "receiver",
+          3
+        ]
+      ],
+      [
+        [
+          "processor",
+          3
+        ]
+      ],
+      [
+        [
+          "RAM",
+          3
+        ]
+      ],
+      [
+        [
+          "circuit",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "drivebelt_makeshift",
+    "result": "drivebelt_makeshift",
+    "book_learn": [
+      [
+        "mag_fieldrepair",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rag",
+          4
+        ],
+        [
+          "leather_belt",
+          1
+        ],
+        [
+          "rope_superior_short",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "e_combatsaw_off",
+    "result": "e_combatsaw_off",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "recipe_melee",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "elec_chainsaw_off",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "evaporator_coil",
+    "result": "evaporator_coil",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cu_pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          6
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "ANVIL",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "filter_air_makeshift",
+    "result": "filter_air_makeshift",
+    "book_learn": [
+      [
+        "mag_fieldrepair",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bottle_plastic",
+          1
+        ]
+      ],
+      [
+        [
+          "paper",
+          50
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "filter_liquid_makeshift",
+    "result": "filter_liquid_makeshift",
+    "book_learn": [
+      [
+        "mag_fieldrepair",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "can_drink_unsealed",
+          1
+        ],
+        [
+          "can_food_unsealed",
+          1
+        ],
+        [
+          "canister_empty",
+          1
+        ]
+      ],
+      [
+        [
+          "paper",
+          50
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "firekatana_off",
+    "result": "firekatana_off",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "aux_pressurized_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "katana",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "flamethrower_crude",
+    "result": "flamethrower_crude",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive_proper",
+          3,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "bottle_glass",
+          4
+        ],
+        [
+          "bottle_plastic",
+          6
+        ],
+        [
+          "bottle_plastic_small",
+          12
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "flamethrower_simple",
+    "result": "flamethrower_simple",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pilot_light",
+          2
+        ]
+      ],
+      [
+        [
+          "scrap",
+          6
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "floodlight",
+    "result": "floodlight",
+    "book_learn": [
+      [
+        "manual_electronics",
+        1
+      ],
+      [
+        "mag_electronics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          4
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          2
+        ],
+        [
+          "scrap",
+          6
+        ]
+      ],
+      [
+        [
+          "light_bulb",
+          4
+        ],
+        [
+          "lightstrip_inactive",
+          4
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "folding_bicycle",
+    "result": "folding_bicycle",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "manual_mechanics",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "frame",
+          2
+        ]
+      ],
+      [
+        [
+          "saddle",
+          1
+        ]
+      ],
+      [
+        [
+          "vehicle_controls",
+          1
+        ]
+      ],
+      [
+        [
+          "foot_crank",
+          1
+        ]
+      ],
+      [
+        [
+          "wheel_bicycle",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "folding_skateboard",
+    "result": "folding_skateboard",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wheel_mount_skateboard",
+          1
+        ]
+      ],
+      [
+        [
+          "frame_wood_deck",
+          1
+        ]
+      ],
+      [
+        [
+          "wheel_skateboard",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "foot_crank",
+    "result": "foot_crank",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          2
+        ],
+        [
+          "scrap",
+          6
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fridgetank",
+    "result": "fridgetank",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "manual_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "metal_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "condensor_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "evaporator_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "thermostat",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "refrigerant_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "goggles_welding",
+    "result": "goggles_welding",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        3
+      ],
+      [
+        "welding_book",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "goggles_ski",
+          1
+        ],
+        [
+          "goggles_swim",
+          1
+        ],
+        [
+          "glasses_safety",
+          1
+        ]
+      ],
+      [
+        [
+          "eclipse_glasses",
+          1
+        ],
+        [
+          "glass_tinted",
+          3
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          40
+        ],
+        [
+          "medical_tape",
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "goggles_welding_alt_creation",
+    "result": "goggles_welding",
+    "id_suffix": "alt_creation",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        3
+      ],
+      [
+        "welding_book",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "goggles_ski",
+          1
+        ],
+        [
+          "goggles_swim",
+          1
+        ],
+        [
+          "glasses_safety",
+          1
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          40
+        ],
+        [
+          "medical_tape",
+          40
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "spray_can",
+          1
+        ],
+        [
+          "char_smoker",
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "handmade_carbine",
+    "result": "handmade_carbine",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "handmade_revolver",
+    "result": "handmade_revolver",
+    "book_learn": [
+      [
+        "manual_pistol",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "helsing",
+    "result": "helsing",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "hand_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          8
+        ]
+      ],
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hover_repulsor",
+    "result": "hover_repulsor",
+    "book_learn": [
+      [
+        "recipe_lab_elec",
+        10
+      ],
+      [
+        "compendium_mechanics",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          4
+        ]
+      ],
+      [
+        [
+          "nanomaterial",
+          50
+        ]
+      ],
+      [
+        [
+          "huge_atomic_battery_cell",
+          1
+        ]
+      ],
+      [
+        [
+          "portal",
+          2
+        ]
+      ],
+      [
+        [
+          "e_scrap",
+          10
+        ]
+      ],
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "teleporter",
+          1
+        ],
+        [
+          "portal",
+          1
+        ],
+        [
+          "telepad",
+          1
+        ]
+      ],
+      [
+        [
+          "alloy_sheet",
+          16
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      },
+      {
+        "id": "VOLT_MEASURE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hovercraft_section",
+    "result": "hovercraft_section",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          10,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          2
+        ],
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ],
+      [
+        [
+          "chunk_rubber",
+          10
+        ],
+        [
+          "neoprene",
+          10
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hydrogen_cell",
+    "result": "hydrogen_cell",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "textbook_electronics",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          2
+        ]
+      ],
+      [
+        [
+          "material_aluminium_ingot",
+          9
+        ]
+      ],
+      [
+        [
+          "zinc_metal",
+          500
+        ]
+      ],
+      [
+        [
+          "chem_potassium_hydroxide",
+          60
+        ],
+        [
+          "chem_lye",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ],
+      [
+        [
+          "circuit",
+          4
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          4
+        ]
+      ],
+      [
+        [
+          "amplifier",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "i4_combustion",
+    "result": "i4_combustion",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "textbook_carpentry",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ],
+        [
+          "drivebelt_makeshift",
+          2
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ],
+        [
+          "filter_air_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ],
+        [
+          "filter_liquid_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          40
+        ]
+      ],
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "engine_block_small",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          4700
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "i6_diesel",
+    "result": "i6_diesel",
+    "book_learn": [
+      [
+        "textbook_biodiesel",
+        5
+      ],
+      [
+        "book_icef",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "glowplug",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          6600
+        ]
+      ],
+      [
+        [
+          "engine_block_medium",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          50
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "impact_fuze",
+    "result": "impact_fuze",
+    "book_learn": [
+      [
+        "manual_traps_mil",
+        5
+      ],
+      [
+        "manual_launcher",
+        6
+      ],
+      [
+        "textbook_launcher",
+        6
+      ],
+      [
+        "textbook_anarch",
+        7
+      ],
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "copper",
+          1
+        ],
+        [
+          "cartridgebrass",
+          2
+        ],
+        [
+          "aluminum_foil",
+          2
+        ]
+      ],
+      [
+        [
+          "smpistol_primer",
+          1
+        ],
+        [
+          "lgpistol_primer",
+          1
+        ],
+        [
+          "smrifle_primer",
+          1
+        ],
+        [
+          "lgrifle_primer",
+          1
+        ],
+        [
+          "shotgun_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "chem_hmtd",
+          3
+        ],
+        [
+          "gunpowder",
+          2
+        ],
+        [
+          "chem_black_powder",
+          4
+        ],
+        [
+          "chem_match_head_powder",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      },
+      {
+        "id": "CASING_FORMING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jackhammer",
+    "result": "jackhammer",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "textbook_carpentry",
+        5
+      ],
+      [
+        "book_icef",
+        6
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "1cyl_combustion",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "rebar",
+          2
+        ],
+        [
+          "steel_chunk",
+          4
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jet_thruster",
+    "result": "jet_thruster",
+    "book_learn": [
+      [
+        "book_icef",
+        10
+      ],
+      [
+        "textbook_mechanics",
+        10
+      ],
+      [
+        "compendium_mechanics",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          2
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "processor",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          4
+        ]
+      ],
+      [
+        [
+          "small_turbine_engine",
+          1
+        ]
+      ],
+      [
+        [
+          "e_scrap",
+          10
+        ]
+      ],
+      [
+        [
+          "cable",
+          150
+        ]
+      ],
+      [
+        [
+          "frame",
+          2
+        ]
+      ],
+      [
+        [
+          "alloy_sheet",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "kitchen_unit",
+    "result": "kitchen_unit",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "hotplate",
+          1
+        ]
+      ],
+      [
+        [
+          "pot",
+          1
+        ],
+        [
+          "iron_pot",
+          1
+        ],
+        [
+          "pot_copper",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_pan",
+          1
+        ],
+        [
+          "pan",
+          1
+        ],
+        [
+          "copper_pan",
+          1
+        ]
+      ],
+      [
+        [
+          "water_faucet",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "large_repairkit",
+    "result": "large_repairkit",
+    "book_learn": [
+      [
+        "manual_gun",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        1
+      ],
+      [
+        "mag_mechanics",
+        2
+      ],
+      [
+        "mag_rifle",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "small_repairkit",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ],
+      [
+        [
+          "puller",
+          1
+        ]
+      ],
+      [
+        [
+          "cordless_drill",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "m1919browning_stinger",
+    "result": "m1919browning_stinger",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "m1919browning",
+          1
+        ]
+      ],
+      [
+        [
+          "wood_structural_small",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "m2browning_sawn",
+    "result": "m2browning_sawn",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "m2browning",
+          1
+        ]
+      ],
+      [
+        [
+          "wood_structural_small",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "minifreezer",
+    "result": "minifreezer",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "manual_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          10
+        ]
+      ],
+      [
+        [
+          "condensor_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "evaporator_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "thermostat",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "refrigerant_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          10
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "minifridge",
+    "result": "minifridge",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "manual_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          10
+        ]
+      ],
+      [
+        [
+          "condensor_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "evaporator_coil",
+          1
+        ]
+      ],
+      [
+        [
+          "thermostat",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "refrigerant_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mininuke_launcher",
+    "result": "mininuke_launcher",
+    "book_learn": [
+      [
+        "recipe_mininuke_launch",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ],
+        [
+          "rebar",
+          2
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          200
+        ]
+      ],
+      [
+        [
+          "2x4",
+          2
+        ],
+        [
+          "stick",
+          2
+        ]
+      ],
+      [
+        [
+          "spring",
+          2
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "minispeargun",
+    "result": "minispeargun",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mod_flamethrower_nozzle",
+    "result": "mod_flamethrower_nozzle",
+    "book_learn": [
+      [
+        "textbook_gaswarfare",
+        5
+      ],
+      [
+        "book_icef",
+        5
+      ],
+      [
+        "textbook_anarch",
+        6
+      ],
+      [
+        "manual_launcher",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          2
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mountable_cooler",
+    "result": "mountable_cooler",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "manual_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "ac_unit_item",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ],
+      [
+        [
+          "wire",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mounted_spare_tire",
+    "result": "mounted_spare_tire",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wheel_wide_or",
+          1
+        ],
+        [
+          "wheel_wide",
+          1
+        ],
+        [
+          "wheel",
+          1
+        ],
+        [
+          "wheel_slick",
+          1
+        ],
+        [
+          "wheel_armor",
+          1
+        ]
+      ],
+      [
+        [
+          "spare_tire_carrier",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "muffler",
+    "result": "muffler",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "muzzle_brake",
+    "result": "muzzle_brake",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "manual_shotgun",
+        5
+      ],
+      [
+        "manual_rifle",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "large_repairkit",
+          150
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SWAGING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "omni_wheel",
+    "result": "omni_wheel",
+    "book_learn": [
+      [
+        "textbook_robots",
+        3
+      ],
+      [
+        "recipe_lab_elec",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor_small",
+          3
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          3
+        ]
+      ],
+      [
+        [
+          "cable",
+          6
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          6
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pallet_lifter",
+    "result": "pallet_lifter",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "jack",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "picklocks",
+    "result": "picklocks",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pipe_cleaner",
+    "result": "pipe_cleaner",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wire",
+          2
+        ],
+        [
+          "cable",
+          2
+        ]
+      ],
+      [
+        [
+          "fabric_standard",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pipe_pistol",
+    "result": "pipe_pistol",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          1
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          25
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "plumber_toolkit",
+    "result": "plumber_toolkit",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        1
+      ],
+      [
+        "mag_mechanics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wrench",
+          1
+        ]
+      ],
+      [
+        [
+          "pliers",
+          1
+        ]
+      ],
+      [
+        [
+          "clamp",
+          1
+        ]
+      ],
+      [
+        [
+          "boltcutters",
+          1
+        ]
+      ],
+      [
+        [
+          "cordless_drill",
+          1
+        ]
+      ],
+      [
+        [
+          "funnel",
+          1
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          200
+        ]
+      ],
+      [
+        [
+          "hacksaw",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pneumatic_shotgun",
+    "result": "pneumatic_shotgun",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "hand_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          4
+        ],
+        [
+          "scrap",
+          12
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pocketwatch_crude",
+    "result": "pocketwatch_crude",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "manual_mechanics",
+        4
+      ],
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "clockworks",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "CUT_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 2
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_2lcanteen",
+    "result": "power_armor_2lcanteen",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "2lcanteen",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_XL_holster",
+    "result": "power_armor_XL_holster",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "XL_holster",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_ammo_pouch",
+    "result": "power_armor_ammo_pouch",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "ammo_pouch",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_ammo_satchel",
+    "result": "power_armor_ammo_satchel",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "ammo_satchel",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_ammo_satchel_leg",
+    "result": "power_armor_ammo_satchel_leg",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "ammo_satchel_leg",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_axe_ring",
+    "result": "power_armor_axe_ring",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ],
+    "components": [
+      [
+        [
+          "axe_ring",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_back_holster",
+    "result": "power_armor_back_holster",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "back_holster",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_baldric",
+    "result": "power_armor_baldric",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "baldric",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_bscabbard",
+    "result": "power_armor_bscabbard",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bscabbard",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_canteen",
+    "result": "power_armor_canteen",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "canteen",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_grenade_pouch",
+    "result": "power_armor_grenade_pouch",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "grenade_pouch",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_grenadebandolier",
+    "result": "power_armor_grenadebandolier",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "grenadebandolier",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_holster",
+    "result": "power_armor_holster",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "holster",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_legpouch_large",
+    "result": "power_armor_legpouch_large",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "legpouch_large",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_mag_satchel_leg",
+    "result": "power_armor_mag_satchel_leg",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "mag_satchel_leg",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_scabbard",
+    "result": "power_armor_scabbard",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "scabbard",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_sheath",
+    "result": "power_armor_sheath",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheath",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_sholster",
+    "result": "power_armor_sholster",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sholster",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_shoulder_holster",
+    "result": "power_armor_shoulder_holster",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "shoulder_holster",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "power_armor_shoulder_pouch",
+    "result": "power_armor_shoulder_pouch",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "shoulder_pouch",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pump_complex",
+    "result": "pump_complex",
+    "book_learn": [
+      [
+        "book_icef",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "steel_lump",
+          5
+        ]
+      ],
+      [
+        [
+          "cu_pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "chunk_rubber",
+          3
+        ]
+      ],
+      [
+        [
+          "scrap",
+          30
+        ]
+      ],
+      [
+        [
+          "copper",
+          100
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "reverse_jointed_legs",
+    "result": "reverse_jointed_legs",
+    "book_learn": [
+      [
+        "textbook_robots",
+        4
+      ],
+      [
+        "recipe_lab_elec",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor_small",
+          6
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          6
+        ]
+      ],
+      [
+        [
+          "cable",
+          12
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          6
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "revolver_shotgun",
+    "result": "revolver_shotgun",
+    "book_learn": [
+      [
+        "manual_shotgun",
+        2
+      ],
+      [
+        "manual_pistol",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "shotgun_s",
+          1
+        ],
+        [
+          "pipe_shotgun",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shishkebab_off",
+    "result": "shishkebab_off",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "aux_pressurized_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "machete",
+          1
+        ],
+        [
+          "survivor_machete",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shot_crafted_suppressor",
+    "result": "shot_crafted_suppressor",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal_small",
+          2
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shot_suppressor",
+    "result": "shot_suppressor",
+    "book_learn": [
+      [
+        "manual_shotgun",
+        8
+      ],
+      [
+        "compendium_mechanics",
+        9
+      ]
+    ],
+    "components": [
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          2
+        ]
+      ],
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "wire",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "large_repairkit",
+          300
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "small_repairkit",
+    "result": "small_repairkit",
+    "book_learn": [
+      [
+        "manual_shotgun",
+        0
+      ],
+      [
+        "manual_rifle",
+        0
+      ],
+      [
+        "manual_smg",
+        0
+      ],
+      [
+        "manual_pistol",
+        0
+      ],
+      [
+        "recipe_bullets",
+        0
+      ],
+      [
+        "textbook_mechanics",
+        1
+      ],
+      [
+        "mag_mechanics",
+        2
+      ],
+      [
+        "mag_rifle",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe_cleaner",
+          1
+        ]
+      ],
+      [
+        [
+          "soldering_iron",
+          1
+        ]
+      ],
+      [
+        [
+          "screwdriver_set",
+          1
+        ]
+      ],
+      [
+        [
+          "wrench",
+          1
+        ]
+      ],
+      [
+        [
+          "chisel",
+          1
+        ]
+      ],
+      [
+        [
+          "hacksaw",
+          1
+        ]
+      ],
+      [
+        [
+          "hammer",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "smg_luty",
+    "result": "smg_luty",
+    "book_learn": [
+      [
+        "manual_luty",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "2x4",
+          2
+        ]
+      ],
+      [
+        [
+          "sheet_metal",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "speargun",
+    "result": "speargun",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "2x4",
+          2
+        ],
+        [
+          "stick",
+          2
+        ]
+      ],
+      [
+        [
+          "hose",
+          4
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "spidery_legs_small",
+    "result": "spidery_legs_small",
+    "book_learn": [
+      [
+        "textbook_robots",
+        4
+      ],
+      [
+        "recipe_lab_elec",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor_tiny",
+          24
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          8
+        ]
+      ],
+      [
+        [
+          "cable",
+          16
+        ]
+      ],
+      [
+        [
+          "scrap",
+          14
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "steam_watts_small",
+    "result": "steam_watts_small",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        4
+      ],
+      [
+        "welding_book",
+        4
+      ],
+      [
+        "textbook_carpentry",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          16
+        ]
+      ],
+      [
+        [
+          "scrap",
+          90
+        ],
+        [
+          "steel_chunk",
+          30
+        ],
+        [
+          "steel_lump",
+          10
+        ]
+      ],
+      [
+        [
+          "chain",
+          4
+        ]
+      ],
+      [
+        [
+          "spring",
+          4
+        ]
+      ],
+      [
+        [
+          "30gal_drum",
+          3
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ],
+        [
+          "filter_air_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "cable",
+          40
+        ]
+      ],
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_plate",
+          8
+        ]
+      ],
+      [
+        [
+          "water",
+          150
+        ],
+        [
+          "water_clean",
+          150
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "suppressor",
+    "result": "suppressor",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "scrap",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          2
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "large_repairkit",
+          250
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tank_tread",
+    "result": "tank_tread",
+    "book_learn": [
+      [
+        "textbook_robots",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          6
+        ]
+      ],
+      [
+        [
+          "cable",
+          4
+        ]
+      ],
+      [
+        [
+          "steel_lump",
+          6
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          6
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tihar",
+    "result": "tihar",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "hand_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          4
+        ]
+      ],
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "turret_autoloader",
+    "result": "turret_autoloader",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "spring",
+          4
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          4
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          4
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ],
+      [
+        [
+          "scrap",
+          10
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "turret_mount",
+    "result": "turret_mount",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          2
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "u_shotgun",
+    "result": "u_shotgun",
+    "book_learn": [
+      [
+        "manual_shotgun",
+        4
+      ],
+      [
+        "mag_shotgun",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          75
+        ]
+      ],
+      [
+        [
+          "nail",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v12_combustion",
+    "result": "v12_combustion",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        9
+      ],
+      [
+        "book_icef",
+        9
+      ],
+      [
+        "compendium_mechanics",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          12000
+        ]
+      ],
+      [
+        [
+          "engine_block_massive",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          70
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v12_diesel",
+    "result": "v12_diesel",
+    "book_learn": [
+      [
+        "textbook_biodiesel",
+        9
+      ],
+      [
+        "book_icef",
+        10
+      ],
+      [
+        "compendium_mechanics",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "chain",
+          2
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "glowplug",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          12000
+        ]
+      ],
+      [
+        [
+          "engine_block_massive",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          70
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v2_combustion",
+    "result": "v2_combustion",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "textbook_carpentry",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ],
+        [
+          "drivebelt_makeshift",
+          2
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ],
+        [
+          "filter_air_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ],
+        [
+          "filter_liquid_makeshift",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          30
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "engine_block_tiny",
+          1
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          2200
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v6_combustion",
+    "result": "v6_combustion",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "book_icef",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          6600
+        ]
+      ],
+      [
+        [
+          "engine_block_medium",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          50
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v6_diesel",
+    "result": "v6_diesel",
+    "book_learn": [
+      [
+        "textbook_biodiesel",
+        5
+      ],
+      [
+        "book_icef",
+        7
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "glowplug",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          6600
+        ]
+      ],
+      [
+        [
+          "engine_block_medium",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          3
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          50
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v8_combustion",
+    "result": "v8_combustion",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        8
+      ],
+      [
+        "book_icef",
+        8
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          8800
+        ]
+      ],
+      [
+        [
+          "engine_block_large",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          4
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          60
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v8_diesel",
+    "result": "v8_diesel",
+    "book_learn": [
+      [
+        "textbook_biodiesel",
+        7
+      ],
+      [
+        "book_icef",
+        8
+      ],
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "drivebelt",
+          2
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_air",
+          1
+        ]
+      ],
+      [
+        [
+          "filter_liquid",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          1
+        ]
+      ],
+      [
+        [
+          "well_pump",
+          1
+        ]
+      ],
+      [
+        [
+          "pump_complex",
+          1
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "glowplug",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_oil",
+          8800
+        ]
+      ],
+      [
+        [
+          "engine_block_large",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "metal_tank_little",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          60
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v_planter_item",
+    "result": "v_planter_item",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "sheet_metal",
+          1
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          2
+        ]
+      ],
+      [
+        [
+          "wheel",
+          1
+        ]
+      ],
+      [
+        [
+          "processor",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v_plow_item",
+    "result": "v_plow_item",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "steel_plate",
+          2
+        ]
+      ],
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "wheel",
+          1
+        ]
+      ],
+      [
+        [
+          "motor",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v_reaper_item",
+    "result": "v_reaper_item",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "sheet_metal",
+          1
+        ]
+      ],
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "wheel",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "v_scoop_item",
+    "result": "v_scoop_item",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "sheet_metal",
+          1
+        ]
+      ],
+      [
+        [
+          "motor",
+          2
+        ]
+      ],
+      [
+        [
+          "processor",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "vehicle_controls",
+    "result": "vehicle_controls",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "manual_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          4
+        ],
+        [
+          "scrap",
+          12
+        ]
+      ],
+      [
+        [
+          "wire",
+          3
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "vtol_thruster",
+    "result": "vtol_thruster",
+    "book_learn": [
+      [
+        "book_icef",
+        10
+      ],
+      [
+        "textbook_mechanics",
+        10
+      ],
+      [
+        "compendium_mechanics",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "amplifier",
+          2
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          2
+        ]
+      ],
+      [
+        [
+          "pipe",
+          6
+        ]
+      ],
+      [
+        [
+          "processor",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_small",
+          4
+        ]
+      ],
+      [
+        [
+          "large_turbine_engine",
+          1
+        ]
+      ],
+      [
+        [
+          "e_scrap",
+          10
+        ]
+      ],
+      [
+        [
+          "cable",
+          150
+        ]
+      ],
+      [
+        [
+          "frame",
+          2
+        ]
+      ],
+      [
+        [
+          "alloy_sheet",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "water_purifier",
+    "result": "water_purifier",
+    "book_learn": [
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "manual_electronics",
+        2
+      ],
+      [
+        "compendium_mechanics",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "element",
+          8
+        ]
+      ],
+      [
+        [
+          "bottle_glass",
+          2
+        ],
+        [
+          "bottle_plastic",
+          5
+        ],
+        [
+          "bottle_plastic_small",
+          10
+        ]
+      ],
+      [
+        [
+          "hose",
+          1
+        ],
+        [
+          "makeshift_hose",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "waterproof_gunmod",
+    "result": "waterproof_gunmod",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "manual_pistol",
+        4
+      ],
+      [
+        "manual_shotgun",
+        4
+      ],
+      [
+        "manual_smg",
+        4
+      ],
+      [
+        "manual_rifle",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "welding_components",
+    "result": "welding_components",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        6
+      ],
+      [
+        "textbook_electronics",
+        8
+      ],
+      [
+        "textbook_fabrication",
+        8
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "soldering_iron",
+          1
+        ]
+      ],
+      [
+        [
+          "welder",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "weldrig",
+    "result": "weldrig",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        6
+      ],
+      [
+        "textbook_electronics",
+        8
+      ],
+      [
+        "textbook_fabrication",
+        8
+      ],
+      [
+        "welding_book",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "frame",
+          1
+        ]
+      ],
+      [
+        [
+          "welding_components",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "wheel_mount_light",
+    "result": "wheel_mount_light",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "DRILL",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "wheel_mount_light_wood",
+    "result": "wheel_mount_light_wood",
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "nail_glue",
+          2,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "wood_structural_small",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_W",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "zweifire_off",
+    "result": "zweifire_off",
+    "book_learn": [
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "textbook_mechanics",
+        3
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "aux_pressurized_tank",
+          1
+        ]
+      ],
+      [
+        [
+          "pilot_light",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          2
+        ]
+      ],
+      [
+        [
+          "zweihander",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  }
+]

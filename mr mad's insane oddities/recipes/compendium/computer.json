@@ -1,0 +1,2622 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "armor_carbonplate",
+    "result": "armor_carbonplate",
+    "book_learn": [
+      [
+        "textbook_robots",
+        0
+      ],
+      [
+        "advanced_electronics",
+        0
+      ],
+      [
+        "reference_fabrication1",
+        0
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          1330
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "arrow_cf",
+    "result": "arrow_cf",
+    "book_learn": [
+      [
+        "textbook_computer",
+        2
+      ],
+      [
+        "advanced_electronics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          30
+        ]
+      ],
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ],
+        [
+          "scrap_bronze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "aug_nato_conversion",
+    "result": "aug_nato_conversion",
+    "book_learn": [
+      [
+        "manual_rifle",
+        5
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          8
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "steyr_aug",
+          -1
+        ],
+        [
+          "large_repairkit",
+          25
+        ],
+        [
+          "small_repairkit",
+          45
+        ]
+      ],
+      [
+        [
+          "mold_plastic",
+          -1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bag_plastic_printed",
+    "result": "bag_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bag_zipper_printed",
+    "result": "bag_zipper",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bag_zipper_small_printed",
+    "result": "bag_zipper_small",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "blank_card",
+    "result": "blank_card",
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "id_military",
+          1
+        ],
+        [
+          "id_industrial",
+          1
+        ],
+        [
+          "id_science",
+          1
+        ],
+        [
+          "gasdiscount_platinum",
+          1
+        ],
+        [
+          "gasdiscount_gold",
+          1
+        ],
+        [
+          "gasdiscount_silver",
+          1
+        ],
+        [
+          "cash_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bolt_cf",
+    "result": "bolt_cf",
+    "book_learn": [
+      [
+        "textbook_computer",
+        2
+      ],
+      [
+        "advanced_electronics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          30
+        ]
+      ],
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ],
+        [
+          "scrap_bronze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bottle_plastic_printed",
+    "result": "bottle_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bottle_plastic_small_printed",
+    "result": "bottle_plastic_small",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bottle_twoliter_printed",
+    "result": "bottle_twoliter",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          8
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "broadsword_carbon",
+    "result": "broadsword_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "broadsword_carbon_blade",
+    "result": "broadsword_carbon",
+    "id_suffix": "blade",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ],
+      [
+        [
+          "blade",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "c_fishspear",
+    "result": "c_fishspear",
+    "book_learn": [
+      [
+        "textbook_computer",
+        2
+      ],
+      [
+        "advanced_electronics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_armguard",
+    "result": "carbon_armguard",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          330
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_boots",
+    "result": "carbon_boots",
+    "book_learn": [
+      [
+        "textbook_computer",
+        2
+      ],
+      [
+        "advanced_electronics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          230
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_buckler",
+    "result": "carbon_buckler",
+    "book_learn": [
+      [
+        "textbook_robots",
+        0
+      ],
+      [
+        "advanced_electronics",
+        0
+      ],
+      [
+        "reference_fabrication1",
+        0
+      ],
+      [
+        "compendium_computer",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          170
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_chestguard",
+    "result": "carbon_chestguard",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          510
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_fiber_filament",
+    "result": "carbon_fiber_filament",
+    "book_learn": [
+      [
+        "textbook_computer",
+        5
+      ],
+      [
+        "advanced_electronics",
+        5
+      ],
+      [
+        "adv_chemistry",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ],
+        [
+          "pitch_wood",
+          2
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "3d_printer_advanced",
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_gloves",
+    "result": "carbon_gloves",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          120
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_grip",
+    "result": "carbon_grip",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "textbook_anarch",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          30
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_helmet",
+    "result": "carbon_helmet",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          145
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_legguard",
+    "result": "carbon_legguard",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          490
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_pistol",
+    "result": "carbon_pistol",
+    "book_learn": [
+      [
+        "textbook_robots",
+        6
+      ],
+      [
+        "advanced_electronics",
+        6
+      ],
+      [
+        "textbook_anarch",
+        6
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_plate",
+    "result": "carbon_plate",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          400
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_receiver",
+    "result": "carbon_receiver",
+    "book_learn": [
+      [
+        "textbook_computer",
+        5
+      ],
+      [
+        "advanced_electronics",
+        5
+      ],
+      [
+        "textbook_anarch",
+        5
+      ],
+      [
+        "reference_fabrication1",
+        5
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_rifle",
+    "result": "carbon_rifle",
+    "book_learn": [
+      [
+        "textbook_computer",
+        6
+      ],
+      [
+        "advanced_electronics",
+        6
+      ],
+      [
+        "textbook_anarch",
+        6
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          200
+        ]
+      ],
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_shield",
+    "result": "carbon_shield",
+    "book_learn": [
+      [
+        "textbook_computer",
+        0
+      ],
+      [
+        "advanced_electronics",
+        0
+      ],
+      [
+        "reference_fabrication1",
+        0
+      ],
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          300
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbon_stock",
+    "result": "carbon_stock",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "textbook_anarch",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          25
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbonfiber_boat_hull",
+    "result": "carbonfiber_boat_hull",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "carbonmag_223",
+    "result": "carbonmag_223",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cargo_aisle_carbon",
+    "result": "cargo_aisle_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_carbon",
+          3
+        ]
+      ],
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cargo_rack_carbon",
+    "result": "cargo_rack_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          1800
+        ],
+        [
+          "frame_carbon",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cash_card",
+    "result": "cash_card",
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "crossbow_carbon",
+    "result": "crossbow_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        6
+      ],
+      [
+        "advanced_electronics",
+        6
+      ],
+      [
+        "textbook_anarch",
+        6
+      ],
+      [
+        "reference_fabrication1",
+        6
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          500
+        ]
+      ],
+      [
+        [
+          "cordage_superior",
+          3,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "frame_carbon",
+    "result": "frame_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          300
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "frame_plastic_printed",
+    "result": "frame_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "funnel_printed",
+    "result": "funnel",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "g36_stanag_adapter",
+    "result": "g36_stanag_adapter",
+    "book_learn": [
+      [
+        "manual_rifle",
+        4
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          4
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "hk_g36",
+          -1
+        ],
+        [
+          "large_repairkit",
+          25
+        ],
+        [
+          "small_repairkit",
+          45
+        ]
+      ],
+      [
+        [
+          "mold_plastic",
+          -1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "gasdiscount_platinum",
+    "result": "gasdiscount_platinum",
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "glock40bigmag",
+    "result": "glock40bigmag",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "glock40mag",
+    "result": "glock40mag",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "glockbigmag",
+    "result": "glockbigmag",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "glockmag",
+    "result": "glockmag",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "greatsword_carbon",
+    "result": "greatsword_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          200
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "greatsword_carbon_blade",
+    "result": "greatsword_carbon",
+    "id_suffix": "blade",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          200
+        ]
+      ],
+      [
+        [
+          "blade",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hat_hard_printed",
+    "result": "hat_hard",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "id_industrial",
+    "result": "id_industrial",
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "id_military",
+    "result": "id_military",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "id_science",
+    "result": "id_science",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jamadhar_carbon",
+    "result": "jamadhar_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jerrycan_carbon",
+    "result": "jerrycan_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jerrycan_printed",
+    "result": "jerrycan",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "jug_plastic_printed",
+    "result": "jug_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          15
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "katar_carbon",
+    "result": "katar_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        4
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "knife_carbon",
+    "result": "knife_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mil_gps_device",
+    "result": "mil_gps_device",
+    "book_learn": [
+      [
+        "textbook_anarch",
+        5
+      ],
+      [
+        "recipe_lab_elec",
+        5
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "gps_device",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mil_scouter",
+    "result": "mil_scouter",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "scouter",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "mil_gps_device",
+          -1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "nodachi_carbon",
+    "result": "nodachi_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          200
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "nodachi_carbon_blade",
+    "result": "nodachi_carbon",
+    "id_suffix": "blade",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          200
+        ]
+      ],
+      [
+        [
+          "blade",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "plastic_boat_hull_printed",
+    "result": "plastic_boat_hull",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "plastic_sheet_printed",
+    "result": "plastic_sheet",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "programmable_autopilot",
+    "result": "programmable_autopilot",
+    "book_learn": [
+      [
+        "manual_electronics",
+        3
+      ],
+      [
+        "textbook_electronics",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "recipe_lab_elec",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet_metal",
+          2
+        ]
+      ],
+      [
+        [
+          "motor_tiny",
+          3
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          10
+        ]
+      ],
+      [
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "cable",
+          10
+        ]
+      ],
+      [
+        [
+          "antenna",
+          1
+        ]
+      ],
+      [
+        [
+          "e_scrap",
+          5
+        ]
+      ],
+      [
+        [
+          "amplifier",
+          1
+        ]
+      ],
+      [
+        [
+          "wire",
+          6
+        ]
+      ],
+      [
+        [
+          "circuit",
+          2
+        ]
+      ],
+      [
+        [
+          "processor",
+          1
+        ]
+      ],
+      [
+        [
+          "RAM",
+          1
+        ]
+      ],
+      [
+        [
+          "small_lcd_screen",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rigid_plastic_sheet_printed",
+    "result": "rigid_plastic_sheet",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          125
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rope_30_plastic_printed",
+    "result": "rope_30_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rope_6_plastic_printed",
+    "result": "rope_6_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "saiga10mag",
+    "result": "saiga10mag",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "textbook_anarch",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "saiga410mag_10rd",
+    "result": "saiga410mag_10rd",
+    "book_learn": [
+      [
+        "textbook_computer",
+        4
+      ],
+      [
+        "advanced_electronics",
+        4
+      ],
+      [
+        "textbook_anarch",
+        4
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          5
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sarcophagus_access_code",
+    "result": "sarcophagus_access_code",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "paper",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "sa_cryptology_key",
+          -1
+        ]
+      ],
+      [
+        [
+          "black_box",
+          -1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "satellitemap",
+    "result": "satellitemap",
+    "book_learn": [
+      [
+        "compendium_computer",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sd_memory_card",
+    "result": "sd_memory_card",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sheet_carbon",
+    "result": "sheet_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          150
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shield_riot_printed",
+    "result": "shield_riot",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "textbook_computer",
+        2
+      ],
+      [
+        "advanced_electronics",
+        2
+      ],
+      [
+        "reference_fabrication1",
+        2
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          45
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "software_hacking",
+    "result": "software_hacking",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        10
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ],
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "software_math",
+    "result": "software_math",
+    "book_learn": [
+      [
+        "reference_cooking",
+        8
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ],
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "software_medical",
+    "result": "software_medical",
+    "book_learn": [
+      [
+        "reference_firstaid1",
+        8
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ],
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "software_useless",
+    "result": "software_useless",
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ],
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "software_utility",
+    "result": "software_utility",
+    "book_learn": [
+      [
+        "compendium_computer",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "spear_carbon",
+    "result": "spear_carbon",
+    "book_learn": [
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "string_36_plastic_printed",
+    "result": "string_36_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "string_6_plastic_printed",
+    "result": "string_6_plastic",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sword_carbon",
+    "result": "sword_carbon",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sword_carbon_blade",
+    "result": "sword_carbon",
+    "id_suffix": "blade",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          100
+        ]
+      ],
+      [
+        [
+          "blade",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tonfa_printed",
+    "result": "tonfa",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "recipe_melee",
+        4
+      ],
+      [
+        "compendium_computer",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "trash_can_empty_printed",
+    "result": "trash_can_empty",
+    "id_suffix": "printed",
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "wing_carbon_item",
+    "result": "wing_carbon_item",
+    "book_learn": [
+      [
+        "textbook_computer",
+        1
+      ],
+      [
+        "advanced_electronics",
+        1
+      ],
+      [
+        "reference_fabrication1",
+        1
+      ],
+      [
+        "compendium_computer",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          400
+        ]
+      ]
+    ]
+  }
+]

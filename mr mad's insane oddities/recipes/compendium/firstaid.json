@@ -1,0 +1,786 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "ampoule",
+    "result": "ampoule",
+    "book_learn": [
+      [
+        "recipe_caseless",
+        6
+      ],
+      [
+        "recipe_labchem",
+        8
+      ],
+      [
+        "compendium_firstaid",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "test_tube",
+          1
+        ]
+      ],
+      [
+        [
+          "saline",
+          1
+        ]
+      ],
+      [
+        [
+          "quikclot",
+          2
+        ]
+      ],
+      [
+        [
+          "strong_antibiotic",
+          1
+        ],
+        [
+          "antibiotics",
+          2
+        ]
+      ],
+      [
+        [
+          "nanomaterial",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "anesthetic",
+    "result": "anesthetic",
+    "book_learn": [
+      [
+        "textbook_firstaid",
+        6
+      ],
+      [
+        "emergency_book",
+        5
+      ],
+      [
+        "reference_firstaid1",
+        5
+      ],
+      [
+        "compendium_firstaid",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "ether",
+          540
+        ]
+      ],
+      [
+        [
+          "heroin",
+          1
+        ],
+        [
+          "oxycodone",
+          2
+        ],
+        [
+          "tramadol",
+          3
+        ],
+        [
+          "ghb",
+          2
+        ],
+        [
+          "codeine",
+          4
+        ],
+        [
+          "poppy_pain",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "anesthetic_kit",
+    "result": "anesthetic_kit",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "jar_3l_glass",
+          1
+        ]
+      ],
+      [
+        [
+          "hose",
+          1
+        ],
+        [
+          "makeshift_hose",
+          1
+        ]
+      ],
+      [
+        [
+          "fabric_standard",
+          2,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "arm_splint",
+    "result": "arm_splint",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          5,
+          "LIST"
+        ],
+        [
+          "medical_gauze",
+          2
+        ]
+      ],
+      [
+        [
+          "cordage",
+          1,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          50
+        ],
+        [
+          "medical_tape",
+          25
+        ]
+      ],
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "broom",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "pool_cue",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "arm_xlsplint",
+    "result": "arm_xlsplint",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          10,
+          "LIST"
+        ],
+        [
+          "medical_gauze",
+          4
+        ]
+      ],
+      [
+        [
+          "cordage",
+          2,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          100
+        ],
+        [
+          "medical_tape",
+          50
+        ]
+      ],
+      [
+        [
+          "stick",
+          2
+        ],
+        [
+          "broom",
+          2
+        ],
+        [
+          "2x4",
+          2
+        ],
+        [
+          "pool_cue",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bandages",
+    "result": "bandages",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rag",
+          3
+        ],
+        [
+          "medical_gauze",
+          1
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          20
+        ],
+        [
+          "medical_tape",
+          5
+        ]
+      ],
+      [
+        [
+          "disinfectant",
+          5
+        ],
+        [
+          "chem_hydrogen_peroxide",
+          5
+        ],
+        [
+          "thyme_oil",
+          1
+        ],
+        [
+          "chem_ethanol",
+          250
+        ],
+        [
+          "denat_alcohol",
+          250
+        ],
+        [
+          "disinfectant_makeshift",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bandages_makeshift",
+    "result": "bandages_makeshift",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rag",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "disincotton_ball",
+    "result": "disincotton_ball",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cotton_ball",
+          8
+        ]
+      ],
+      [
+        [
+          "disinfectant",
+          1
+        ],
+        [
+          "chem_hydrogen_peroxide",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "disinrag",
+    "result": "disinrag",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rag",
+          4
+        ]
+      ],
+      [
+        [
+          "disinfectant",
+          1
+        ],
+        [
+          "chem_hydrogen_peroxide",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "eyedrops",
+    "result": "eyedrops",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "saline",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "leg_splint",
+    "result": "leg_splint",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          10,
+          "LIST"
+        ],
+        [
+          "medical_gauze",
+          4
+        ]
+      ],
+      [
+        [
+          "cordage",
+          1,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          100
+        ],
+        [
+          "medical_tape",
+          50
+        ]
+      ],
+      [
+        [
+          "stick",
+          2
+        ],
+        [
+          "broom",
+          2
+        ],
+        [
+          "2x4",
+          2
+        ],
+        [
+          "pool_cue",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "leg_xlsplint",
+    "result": "leg_xlsplint",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          10,
+          "LIST"
+        ],
+        [
+          "medical_gauze",
+          4
+        ]
+      ],
+      [
+        [
+          "cordage",
+          2,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          100
+        ],
+        [
+          "medical_tape",
+          50
+        ]
+      ],
+      [
+        [
+          "stick",
+          4
+        ],
+        [
+          "broom",
+          4
+        ],
+        [
+          "2x4",
+          4
+        ],
+        [
+          "pool_cue",
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pouch_autoclave",
+    "result": "pouch_autoclave",
+    "book_learn": [
+      [
+        "textbook_fabrication",
+        6
+      ],
+      [
+        "recipe_augs",
+        5
+      ],
+      [
+        "recipe_mil_augs",
+        5
+      ],
+      [
+        "recipe_lab_elec",
+        4
+      ],
+      [
+        "reference_firstaid1",
+        6
+      ],
+      [
+        "compendium_firstaid",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bag_plastic",
+          1
+        ],
+        [
+          "bag_zipper",
+          1
+        ],
+        [
+          "bag_zipper_small",
+          4
+        ]
+      ],
+      [
+        [
+          "paper",
+          2
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "vac_sealer",
+          15
+        ],
+        [
+          "makeshift_sealer",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "saline",
+    "result": "saline",
+    "book_learn": [
+      [
+        "textbook_firstaid",
+        2
+      ],
+      [
+        "pocket_firstaid",
+        2
+      ],
+      [
+        "manual_first_aid",
+        2
+      ],
+      [
+        "atomic_survival",
+        4
+      ],
+      [
+        "textbook_chemistry",
+        5
+      ],
+      [
+        "adv_chemistry",
+        4
+      ],
+      [
+        "emergency_book",
+        3
+      ],
+      [
+        "reference_cooking",
+        4
+      ],
+      [
+        "compendium_firstaid",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water_clean",
+          1
+        ]
+      ],
+      [
+        [
+          "salt",
+          10
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "stimpack_ammo",
+    "result": "stimpack_ammo",
+    "book_learn": [
+      [
+        "recipe_caseless",
+        6
+      ],
+      [
+        "recipe_labchem",
+        8
+      ],
+      [
+        "compendium_firstaid",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "test_tube",
+          1
+        ]
+      ],
+      [
+        [
+          "saline",
+          1
+        ]
+      ],
+      [
+        [
+          "adderall",
+          2
+        ],
+        [
+          "caffeine",
+          4
+        ]
+      ],
+      [
+        [
+          "diazepam",
+          1
+        ],
+        [
+          "ghb",
+          2
+        ]
+      ],
+      [
+        [
+          "nanomaterial",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "vacutainer",
+    "result": "vacutainer",
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "syringe",
+          1
+        ]
+      ],
+      [
+        [
+          "flask_glass",
+          1
+        ],
+        [
+          "bottle_plastic_small",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  }
+]

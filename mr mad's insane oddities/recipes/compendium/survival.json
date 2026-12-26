@@ -1,0 +1,4688 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "30gal_firebarrel",
+    "result": "30gal_firebarrel",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "30gal_drum",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "nail",
+          -1
+        ],
+        [
+          "spike",
+          -1
+        ],
+        [
+          "sharp_rock",
+          -1
+        ],
+        [
+          "rebar",
+          -1
+        ],
+        [
+          "spear_rebar",
+          -1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "55gal_firebarrel",
+    "result": "55gal_firebarrel",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "55gal_drum",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "nail",
+          -1
+        ],
+        [
+          "spike",
+          -1
+        ],
+        [
+          "sharp_rock",
+          -1
+        ],
+        [
+          "rebar",
+          -1
+        ],
+        [
+          "spear_rebar",
+          -1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "ash",
+    "result": "ash",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "splinter",
+          5
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "stick",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          5,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bindle",
+    "result": "bindle",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fabric_standard",
+          4,
+          "LIST"
+        ],
+        [
+          "fabric_hides_any",
+          4,
+          "LIST"
+        ],
+        [
+          "cured_hide",
+          4
+        ],
+        [
+          "cured_pelt",
+          4
+        ]
+      ],
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "broom",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "pool_cue",
+          1
+        ],
+        [
+          "pointy_stick",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bolas",
+    "result": "bolas",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rope_natural_short",
+          3,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "rock",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bone_flute",
+    "result": "bone_flute",
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bone_sturdy",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bone_glue",
+    "result": "bone_glue",
+    "book_learn": [
+      [
+        "recipe_arrows",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "reference_firstaid2",
+        2
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          1
+        ],
+        [
+          "water_clean",
+          1
+        ]
+      ],
+      [
+        [
+          "bone",
+          10
+        ],
+        [
+          "bone_human",
+          10
+        ],
+        [
+          "bone_tainted",
+          20
+        ],
+        [
+          "teeth_serrated",
+          10
+        ],
+        [
+          "bone_heavy",
+          5
+        ],
+        [
+          "scute_piece",
+          5
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "bone_knife",
+    "result": "bone_knife",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bone_sturdy",
+          1,
+          "LIST"
+        ],
+        [
+          "bone_heavy",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cattail_jelly",
+    "result": "cattail_jelly",
+    "book_learn": [
+      [
+        "emergency_book",
+        1
+      ],
+      [
+        "mag_survival",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "pocket_survival",
+        1
+      ],
+      [
+        "isherwood_herbal_remedies",
+        1
+      ],
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cattail_stalk",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "char_purifier",
+    "result": "char_purifier",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "jug_plastic",
+          1
+        ]
+      ],
+      [
+        [
+          "rag",
+          4
+        ]
+      ],
+      [
+        [
+          "charcoal",
+          75
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "charcoal",
+    "result": "charcoal",
+    "book_learn": [
+      [
+        "mag_survival",
+        1
+      ],
+      [
+        "manual_survival",
+        1
+      ],
+      [
+        "pocket_survival",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "splinter",
+          2
+        ],
+        [
+          "bone",
+          2
+        ],
+        [
+          "bone_human",
+          2
+        ],
+        [
+          "bone_tainted",
+          2
+        ],
+        [
+          "bone_heavy",
+          1
+        ],
+        [
+          "pine_bough",
+          1
+        ],
+        [
+          "birchbark",
+          2
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          10,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "char_kiln",
+          -1
+        ],
+        [
+          "tinderbox",
+          -1
+        ],
+        [
+          "metal_tank_little",
+          -1
+        ],
+        [
+          "can_food_big_unsealed",
+          -1
+        ],
+        [
+          "can_medium_unsealed",
+          -1
+        ],
+        [
+          "can_food_unsealed",
+          -1
+        ],
+        [
+          "can_drink_unsealed",
+          -1
+        ],
+        [
+          "canister_empty",
+          -1
+        ],
+        [
+          "clay_canister",
+          -1
+        ],
+        [
+          "survival_kit_box",
+          -1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "clay_fish_trap",
+    "result": "clay_fish_trap",
+    "book_learn": [
+      [
+        "mag_survival",
+        2
+      ],
+      [
+        "textbook_survival",
+        2
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "pocket_survival",
+        1
+      ],
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "clay_canister",
+          5
+        ]
+      ],
+      [
+        [
+          "cordage",
+          2,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          50
+        ],
+        [
+          "medical_tape",
+          25
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cordage_36_leather",
+    "result": "cordage_36_leather",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "leather",
+          2
+        ],
+        [
+          "fur",
+          2
+        ],
+        [
+          "cured_hide",
+          2
+        ],
+        [
+          "cured_pelt",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cordage_36_leather_weaving",
+    "result": "cordage_36_leather",
+    "id_suffix": "weaving",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cordage_6_leather",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cordage_6_leather",
+    "result": "cordage_6_leather",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "leather",
+          1
+        ],
+        [
+          "fur",
+          1
+        ],
+        [
+          "cured_hide",
+          1
+        ],
+        [
+          "cured_pelt",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cured_hide",
+    "result": "cured_hide",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "salt_water",
+          1
+        ],
+        [
+          "saline",
+          2
+        ],
+        [
+          "salt",
+          2
+        ]
+      ],
+      [
+        [
+          "raw_leather",
+          1
+        ],
+        [
+          "raw_tainted_leather",
+          1
+        ],
+        [
+          "raw_hleather",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cured_hide_scraped",
+    "result": "cured_hide",
+    "id_suffix": "scraped",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cured_pelt",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cured_hide_smoked",
+    "result": "cured_hide",
+    "id_suffix": "smoked",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_leather",
+          1
+        ],
+        [
+          "raw_tainted_leather",
+          1
+        ],
+        [
+          "raw_hleather",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "char_smoker",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cured_pelt",
+    "result": "cured_pelt",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "salt_water",
+          1
+        ],
+        [
+          "saline",
+          2
+        ],
+        [
+          "salt",
+          2
+        ]
+      ],
+      [
+        [
+          "raw_fur",
+          1
+        ],
+        [
+          "raw_hfur",
+          1
+        ],
+        [
+          "raw_tainted_fur",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "cured_pelt_smoked",
+    "result": "cured_pelt",
+    "id_suffix": "smoked",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_fur",
+          1
+        ],
+        [
+          "raw_hfur",
+          1
+        ],
+        [
+          "raw_tainted_fur",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "char_smoker",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "digging_stick",
+    "result": "digging_stick",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fire_drill",
+    "result": "fire_drill",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          2
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "splinter",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fire_drill_large",
+    "result": "fire_drill_large",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          4
+        ],
+        [
+          "2x4",
+          2
+        ]
+      ],
+      [
+        [
+          "rock",
+          1
+        ],
+        [
+          "ceramic_shard",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fish_bait",
+    "result": "fish_bait",
+    "book_learn": [
+      [
+        "mag_survival",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "pocket_survival",
+        1
+      ],
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "meat_sausage_raw",
+          1,
+          "LIST"
+        ],
+        [
+          "sausage_cooked",
+          1,
+          "LIST"
+        ],
+        [
+          "fish",
+          1
+        ],
+        [
+          "corn",
+          1
+        ],
+        [
+          "irradiated_corn",
+          1
+        ],
+        [
+          "irradiated_carrot",
+          1
+        ],
+        [
+          "carrot",
+          1
+        ],
+        [
+          "bread_sandwich",
+          1,
+          "LIST"
+        ],
+        [
+          "macaroni_raw",
+          1
+        ],
+        [
+          "spaghetti_raw",
+          1
+        ],
+        [
+          "noodles_fast",
+          1
+        ],
+        [
+          "assorted_bugs",
+          1
+        ],
+        [
+          "clam",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fish_trap",
+    "result": "fish_trap",
+    "book_learn": [
+      [
+        "mag_survival",
+        2
+      ],
+      [
+        "textbook_survival",
+        2
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "pocket_survival",
+        1
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "jug_plastic",
+          2
+        ],
+        [
+          "bottle_plastic",
+          10
+        ],
+        [
+          "bottle_plastic_small",
+          20
+        ]
+      ],
+      [
+        [
+          "cordage",
+          1,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          50
+        ],
+        [
+          "medical_tape",
+          25
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fishing_rod_basic",
+    "result": "fishing_rod_basic",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ]
+      ],
+      [
+        [
+          "fishing_hook_bone",
+          1
+        ],
+        [
+          "fishing_hook_basic",
+          1
+        ]
+      ]
+    ],
+    "tools": []
+  },
+  {
+    "type": "recipe",
+    "copy-from": "flint_steel",
+    "result": "flint_steel",
+    "book_learn": [
+      [
+        "textbook_survival",
+        2
+      ],
+      [
+        "mag_survival",
+        3
+      ],
+      [
+        "compendium_survival",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sharp_rock",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fur",
+    "result": "fur",
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water_clean",
+          1
+        ],
+        [
+          "water",
+          1
+        ]
+      ],
+      [
+        [
+          "tanbark",
+          1
+        ],
+        [
+          "acorns",
+          1
+        ],
+        [
+          "hops",
+          1
+        ],
+        [
+          "pine_bough",
+          1
+        ],
+        [
+          "brain",
+          1
+        ]
+      ],
+      [
+        [
+          "salt_water",
+          1
+        ],
+        [
+          "saline",
+          2
+        ],
+        [
+          "salt",
+          2
+        ]
+      ],
+      [
+        [
+          "edible_tallow_lard",
+          1,
+          "LIST"
+        ],
+        [
+          "tallow_tainted",
+          1
+        ]
+      ],
+      [
+        [
+          "cured_pelt",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          4,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 2
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fur_modern",
+    "result": "fur",
+    "id_suffix": "modern",
+    "book_learn": [
+      [
+        "textbook_survival",
+        2
+      ],
+      [
+        "modern_tanner",
+        2
+      ],
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water_clean",
+          1
+        ],
+        [
+          "water",
+          1
+        ]
+      ],
+      [
+        [
+          "lye_powder",
+          2
+        ],
+        [
+          "aspirin",
+          2
+        ],
+        [
+          "chem_phenol",
+          20
+        ]
+      ],
+      [
+        [
+          "cured_pelt",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 2
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "fur_rollmat",
+    "result": "fur_rollmat",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fur",
+          24
+        ]
+      ],
+      [
+        [
+          "filament",
+          10,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "gloves_bag",
+    "result": "gloves_bag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_shopping_bag",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hide_bag",
+    "result": "hide_bag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_leather",
+          6
+        ],
+        [
+          "raw_hleather",
+          6
+        ],
+        [
+          "raw_fur",
+          6
+        ],
+        [
+          "raw_hfur",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hide_tainted_bag",
+    "result": "hide_tainted_bag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_tainted_leather",
+          6
+        ],
+        [
+          "raw_tainted_fur",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "hobo_stove",
+    "result": "hobo_stove",
+    "book_learn": [
+      [
+        "mag_survival",
+        2
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "cookbook",
+        2
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "can_medium_unsealed",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "nail",
+          -1
+        ],
+        [
+          "spike",
+          -1
+        ],
+        [
+          "sharp_rock",
+          -1
+        ],
+        [
+          "rebar",
+          -1
+        ],
+        [
+          "spear_rebar",
+          -1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "large_stomach_sealed",
+    "result": "large_stomach_sealed",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          8
+        ],
+        [
+          "water_clean",
+          8
+        ]
+      ],
+      [
+        [
+          "stomach_large",
+          1
+        ],
+        [
+          "hstomach_large",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          3,
+          "LIST"
+        ],
+        [
+          "filament",
+          150,
+          "LIST"
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "water_boiling_heat",
+          4,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "leather",
+    "result": "leather",
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water_clean",
+          1
+        ],
+        [
+          "water",
+          1
+        ]
+      ],
+      [
+        [
+          "tanbark",
+          1
+        ],
+        [
+          "acorns",
+          1
+        ],
+        [
+          "hops",
+          1
+        ],
+        [
+          "pine_bough",
+          1
+        ],
+        [
+          "brain",
+          1
+        ]
+      ],
+      [
+        [
+          "salt_water",
+          1
+        ],
+        [
+          "saline",
+          2
+        ],
+        [
+          "salt",
+          2
+        ]
+      ],
+      [
+        [
+          "edible_tallow_lard",
+          1,
+          "LIST"
+        ],
+        [
+          "tallow_tainted",
+          1
+        ]
+      ],
+      [
+        [
+          "cured_hide",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          4,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 2
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "leather_modern",
+    "result": "leather",
+    "id_suffix": "modern",
+    "book_learn": [
+      [
+        "textbook_survival",
+        2
+      ],
+      [
+        "modern_tanner",
+        2
+      ],
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water_clean",
+          1
+        ],
+        [
+          "water",
+          1
+        ]
+      ],
+      [
+        [
+          "lye_powder",
+          2
+        ],
+        [
+          "aspirin",
+          2
+        ],
+        [
+          "chem_phenol",
+          20
+        ]
+      ],
+      [
+        [
+          "cured_hide",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 2
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "leather_shaving",
+    "result": "leather",
+    "id_suffix": "shaving",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "fur",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "legguard_paper",
+    "result": "legguard_paper",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "paper",
+          60
+        ]
+      ],
+      [
+        [
+          "duct_tape",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "lye",
+    "result": "lye",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          1
+        ],
+        [
+          "water_clean",
+          1
+        ]
+      ],
+      [
+        [
+          "ash",
+          500
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          5,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "makeshift_hammer",
+    "result": "makeshift_hammer",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          1
+        ],
+        [
+          "steel_lump",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ],
+        [
+          "filament",
+          100,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "makeshift_headwrap",
+    "result": "makeshift_headwrap",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sheet",
+          1
+        ],
+        [
+          "blanket",
+          1
+        ],
+        [
+          "electric_blanket",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "makeshift_knapsack",
+    "result": "makeshift_knapsack",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pants",
+          1
+        ],
+        [
+          "pants_cargo",
+          1
+        ],
+        [
+          "pants_army",
+          1
+        ],
+        [
+          "pants_checkered",
+          1
+        ],
+        [
+          "striped_pants",
+          1
+        ],
+        [
+          "technician_pants_gray",
+          1
+        ],
+        [
+          "jeans",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "makeshift_sap",
+    "result": "makeshift_sap",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "leather",
+          2
+        ]
+      ],
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ],
+        [
+          "weights",
+          8,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "makeshift_sling",
+    "result": "makeshift_sling",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blanket",
+          1
+        ],
+        [
+          "down_blanket",
+          1
+        ],
+        [
+          "fur_blanket",
+          1
+        ],
+        [
+          "electric_blanket",
+          1
+        ],
+        [
+          "emer_blanket",
+          1
+        ],
+        [
+          "afs_quilt",
+          1
+        ],
+        [
+          "afs_quilt_patchwork",
+          1
+        ],
+        [
+          "sheet",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mushroom_culture",
+    "result": "mushroom_culture",
+    "book_learn": [
+      [
+        "pocket_survival",
+        3
+      ],
+      [
+        "textbook_survival",
+        3
+      ],
+      [
+        "atomic_survival",
+        3
+      ],
+      [
+        "survival_book",
+        3
+      ],
+      [
+        "compendium_survival",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "splinter",
+          8
+        ],
+        [
+          "paper",
+          100
+        ],
+        [
+          "cardboard",
+          20
+        ],
+        [
+          "tinder",
+          20
+        ],
+        [
+          "withered",
+          10
+        ],
+        [
+          "straw_pile",
+          10
+        ],
+        [
+          "fertilizer_liquid",
+          1
+        ],
+        [
+          "fertilizer_commercial",
+          1
+        ],
+        [
+          "cattlefodder",
+          1
+        ]
+      ],
+      [
+        [
+          "mushroom",
+          1
+        ]
+      ],
+      [
+        [
+          "water_clean",
+          3
+        ],
+        [
+          "water",
+          3
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          10,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mushroom_morel_culture",
+    "result": "mushroom_morel_culture",
+    "book_learn": [
+      [
+        "pocket_survival",
+        5
+      ],
+      [
+        "textbook_survival",
+        5
+      ],
+      [
+        "atomic_survival",
+        5
+      ],
+      [
+        "survival_book",
+        5
+      ],
+      [
+        "compendium_survival",
+        6
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "splinter",
+          8
+        ],
+        [
+          "paper",
+          100
+        ],
+        [
+          "cardboard",
+          20
+        ],
+        [
+          "tinder",
+          20
+        ],
+        [
+          "withered",
+          10
+        ],
+        [
+          "straw_pile",
+          10
+        ],
+        [
+          "fertilizer_liquid",
+          1
+        ],
+        [
+          "fertilizer_commercial",
+          1
+        ],
+        [
+          "cattlefodder",
+          1
+        ]
+      ],
+      [
+        [
+          "mushroom_morel",
+          1
+        ]
+      ],
+      [
+        [
+          "water_clean",
+          3
+        ],
+        [
+          "water",
+          3
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          100,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mutagen_jabberblood",
+    "result": "mutagen_jabberblood",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "jabberwock_heart",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "needle_bone",
+    "result": "needle_bone",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bone_sturdy",
+          1,
+          "LIST"
+        ],
+        [
+          "skewer_bone",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "net",
+    "result": "net",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cordage",
+          32,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "rock",
+          8
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "pitch_wood",
+    "result": "pitch_wood",
+    "book_learn": [
+      [
+        "recipe_arrows",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "survival_book",
+        1
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pine_bough",
+          5
+        ],
+        [
+          "birchbark",
+          5
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 2
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "plant_fibre",
+    "result": "plant_fibre",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "dogbane",
+          1
+        ],
+        [
+          "cattail_stalk",
+          5
+        ],
+        [
+          "cattail_rhizome",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "press_dowel",
+    "result": "press_dowel",
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "mop",
+          1
+        ],
+        [
+          "broom",
+          1
+        ],
+        [
+          "hoe",
+          1
+        ]
+      ],
+      [
+        [
+          "2x4",
+          1
+        ],
+        [
+          "puck",
+          1
+        ]
+      ],
+      [
+        [
+          "nail",
+          1
+        ],
+        [
+          "antenna",
+          1
+        ]
+      ],
+      [
+        [
+          "shot_hull",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "primitive_hammer",
+    "result": "primitive_hammer",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "rock",
+          1
+        ]
+      ],
+      [
+        [
+          "filament",
+          100,
+          "LIST"
+        ],
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "primitive_knife",
+    "result": "primitive_knife",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "bone_sturdy",
+          1,
+          "LIST"
+        ],
+        [
+          "bone_heavy",
+          1
+        ]
+      ],
+      [
+        [
+          "rock",
+          1
+        ],
+        [
+          "ceramic_shard",
+          1
+        ],
+        [
+          "sharp_rock",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          1,
+          "LIST"
+        ],
+        [
+          "filament",
+          50,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "primitive_shovel",
+    "result": "primitive_shovel",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "rock",
+          1
+        ],
+        [
+          "ceramic_shard",
+          1
+        ],
+        [
+          "sharp_rock",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "propick_alpha",
+    "result": "propick_alpha",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ],
+      [
+        [
+          "sharp_rock",
+          1
+        ]
+      ],
+      [
+        [
+          "filament",
+          100,
+          "LIST"
+        ],
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rag",
+    "result": "rag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          1
+        ],
+        [
+          "water_clean",
+          1
+        ]
+      ],
+      [
+        [
+          "rag_bloody",
+          1
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "resin_knife",
+    "result": "resin_knife",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "resin_chunk",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ],
+        [
+          "filament",
+          100,
+          "LIST"
+        ],
+        [
+          "fabric_standard",
+          1,
+          "LIST"
+        ],
+        [
+          "fabric_hides_any",
+          1,
+          "LIST"
+        ],
+        [
+          "duct_tape",
+          10
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rope_makeshift_30",
+    "result": "rope_makeshift_30",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rope_makeshift_6",
+          5
+        ],
+        [
+          "cordage_36",
+          30
+        ],
+        [
+          "withered",
+          180
+        ],
+        [
+          "straw_pile",
+          180
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "rope_makeshift_6",
+    "result": "rope_makeshift_6",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cordage_36",
+          6
+        ],
+        [
+          "withered",
+          36
+        ],
+        [
+          "straw_pile",
+          36
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_barley",
+    "result": "seed_barley",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "barley",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_beans",
+    "result": "seed_beans",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_beans",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_bee_balm",
+    "result": "seed_bee_balm",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bee_balm",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_blackberries",
+    "result": "seed_blackberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blackberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_blueberries",
+    "result": "seed_blueberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blueberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_broccoli",
+    "result": "seed_broccoli",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "broccoli",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_buckwheat",
+    "result": "seed_buckwheat",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "buckwheat",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cabbage",
+    "result": "seed_cabbage",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cabbage",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cactus",
+    "result": "seed_cactus",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cactus_pad",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_carrot",
+    "result": "seed_carrot",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carrot",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cattail",
+    "result": "seed_cattail",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cattail_stalk",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_celery",
+    "result": "seed_celery",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "celery",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_chamomile",
+    "result": "seed_chamomile",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "chamomile",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_chicory",
+    "result": "seed_chicory",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "chicory_raw",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_chili_pepper",
+    "result": "seed_chili_pepper",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "chili_pepper",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_corn",
+    "result": "seed_corn",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "corn",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cotton_boll",
+    "result": "seed_cotton_boll",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cotton_boll",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cranberries",
+    "result": "seed_cranberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cranberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_cucumber",
+    "result": "seed_cucumber",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cucumber",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_dahlia",
+    "result": "seed_dahlia",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "dahlia_root",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_dogbane",
+    "result": "seed_dogbane",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "dogbane",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_elderberries",
+    "result": "seed_elderberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "elderberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_garlic",
+    "result": "seed_garlic",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "garlic",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_grapes",
+    "result": "seed_grapes",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "grapes",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_hops",
+    "result": "seed_hops",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "hops",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_horseradish",
+    "result": "seed_horseradish",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "horseradish_root",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_huckleberries",
+    "result": "seed_huckleberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "huckleberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_lentils",
+    "result": "seed_lentils",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_lentils",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_lettuce",
+    "result": "seed_lettuce",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "lettuce",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_mugwort",
+    "result": "seed_mugwort",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "mugwort",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_mulberries",
+    "result": "seed_mulberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "mulberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_mycus_fruit",
+    "result": "seed_mycus_fruit",
+    "book_learn": [
+      [
+        "compendium_survival",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "mycus_fruit",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_oats",
+    "result": "seed_oats",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "oats",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_onion",
+    "result": "seed_onion",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "onion",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_potato_raw",
+    "result": "seed_potato_raw",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "potato",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_pumpkin",
+    "result": "seed_pumpkin",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pumpkin",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_raspberries",
+    "result": "seed_raspberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raspberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_raw_burdock",
+    "result": "seed_raw_burdock",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_burdock",
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_raw_dandelion",
+    "result": "seed_raw_dandelion",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "raw_dandelion",
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_rhubarb",
+    "result": "seed_rhubarb",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rhubarb",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_rose",
+    "result": "seed_rose",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rose_hips",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_salsify_raw",
+    "result": "seed_salsify_raw",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "salsify_raw",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_strawberries",
+    "result": "seed_strawberries",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "strawberries",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_sugar_beet",
+    "result": "seed_sugar_beet",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sugar_beet",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_sunflower",
+    "result": "seed_sunflower",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "sunflower",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_thyme",
+    "result": "seed_thyme",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "thyme",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_tobacco",
+    "result": "seed_tobacco",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tobacco_raw",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_tomato",
+    "result": "seed_tomato",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tomato",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_veggy_wild",
+    "result": "seed_veggy_wild",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "veggy_wild",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_weed",
+    "result": "seed_weed",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "weed",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_wheat",
+    "result": "seed_wheat",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wheat",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_wild_herbs",
+    "result": "seed_wild_herbs",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "wild_herbs",
+          20
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_wildcarrot",
+    "result": "seed_wildcarrot",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carrot_wild",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "seed_zucchini",
+    "result": "seed_zucchini",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "zucchini",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sharp_rock",
+    "result": "sharp_rock",
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "rock",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shelter_kit",
+    "result": "shelter_kit",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          10
+        ],
+        [
+          "2x4",
+          5
+        ]
+      ],
+      [
+        [
+          "leather",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shelter_kit_repair",
+    "result": "shelter_kit",
+    "id_suffix": "repair",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          3
+        ],
+        [
+          "2x4",
+          2
+        ]
+      ],
+      [
+        [
+          "leather",
+          4
+        ]
+      ],
+      [
+        [
+          "damaged_shelter_kit",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sockmitts",
+    "result": "sockmitts",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "socks",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "socks_bag",
+    "result": "socks_bag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_shopping_bag",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "soybean_seed",
+    "result": "soybean_seed",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "soybean",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "stomach_sealed",
+    "result": "stomach_sealed",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          5
+        ],
+        [
+          "water_clean",
+          5
+        ]
+      ],
+      [
+        [
+          "stomach",
+          1
+        ],
+        [
+          "hstomach",
+          1
+        ]
+      ],
+      [
+        [
+          "cordage_short",
+          2,
+          "LIST"
+        ],
+        [
+          "filament",
+          50,
+          "LIST"
+        ]
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "water_boiling_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "swag_bag",
+    "result": "swag_bag",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bag_canvas",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tarp_raincatcher",
+    "result": "tarp_raincatcher",
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pointy_stick",
+          3
+        ]
+      ],
+      [
+        [
+          "cordage",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "tarp",
+          1
+        ],
+        [
+          "plastic_sheet",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "throwing_stick",
+    "result": "throwing_stick",
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tinder",
+    "result": "tinder",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "stick",
+          1
+        ],
+        [
+          "2x4",
+          1
+        ],
+        [
+          "splinter",
+          2
+        ],
+        [
+          "pine_bough",
+          1
+        ],
+        [
+          "rag",
+          1
+        ],
+        [
+          "paper",
+          5
+        ],
+        [
+          "cardboard",
+          1
+        ],
+        [
+          "rolling_paper",
+          30
+        ],
+        [
+          "wrapper",
+          5
+        ],
+        [
+          "withered",
+          2
+        ],
+        [
+          "cattail_stalk",
+          1
+        ],
+        [
+          "birchbark",
+          1
+        ],
+        [
+          "willowbark",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tinderbox",
+    "result": "tinderbox",
+    "book_learn": [
+      [
+        "mag_survival",
+        1
+      ],
+      [
+        "textbook_survival",
+        1
+      ],
+      [
+        "compendium_survival",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "can_drink_unsealed",
+          1
+        ],
+        [
+          "can_food_unsealed",
+          1
+        ],
+        [
+          "canister_empty",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "towel",
+    "result": "towel",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "water",
+          1
+        ],
+        [
+          "water_clean",
+          1
+        ]
+      ],
+      [
+        [
+          "towel_soiled",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "wash_kit",
+    "result": "wash_kit",
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "washboard",
+          1
+        ]
+      ],
+      [
+        [
+          "sponge",
+          1
+        ],
+        [
+          "rag",
+          1
+        ],
+        [
+          "brush",
+          1
+        ]
+      ]
+    ]
+  }
+]

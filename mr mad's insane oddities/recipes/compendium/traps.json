@@ -1,0 +1,1048 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "beartrap",
+    "result": "beartrap",
+    "book_learn": [
+      [
+        "mag_traps",
+        1
+      ],
+      [
+        "manual_mechanics",
+        2
+      ],
+      [
+        "manual_traps",
+        1
+      ],
+      [
+        "howto_traps",
+        1
+      ],
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "spring",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "blade_trap",
+    "result": "blade_trap",
+    "book_learn": [
+      [
+        "manual_mechanics",
+        3
+      ],
+      [
+        "manual_traps",
+        3
+      ],
+      [
+        "howto_traps",
+        3
+      ],
+      [
+        "book_icef",
+        4
+      ],
+      [
+        "compendium_traps",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "motor",
+          1
+        ]
+      ],
+      [
+        [
+          "blade",
+          2
+        ]
+      ],
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "board_trap",
+    "result": "board_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "2x4",
+          3
+        ],
+        [
+          "stick",
+          3
+        ]
+      ],
+      [
+        [
+          "nail",
+          18
+        ]
+      ],
+      [
+        [
+          "nail_glue",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "board_trap_use_nailboards",
+    "result": "board_trap",
+    "id_suffix": "use_nailboards",
+    "book_learn": [
+      [
+        "compendium_traps",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "nailboard",
+          3
+        ]
+      ],
+      [
+        [
+          "nail_glue",
+          2,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "boobytrap_closed_cans_such_as_drinks",
+    "result": "boobytrap",
+    "id_suffix": "closed_cans_such_as_drinks",
+    "book_learn": [
+      [
+        "manual_traps_mil",
+        3
+      ],
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "grenade",
+          1
+        ]
+      ],
+      [
+        [
+          "clay_canister",
+          1
+        ],
+        [
+          "can_drink_unsealed",
+          1
+        ],
+        [
+          "can_food_unsealed",
+          1
+        ],
+        [
+          "canister_empty",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "can_alarm_trap",
+    "result": "can_alarm_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "can_drink_unsealed",
+          4
+        ],
+        [
+          "can_food_unsealed",
+          4
+        ]
+      ],
+      [
+        [
+          "bb",
+          12
+        ],
+        [
+          "pebble",
+          4
+        ],
+        [
+          "pebble_clay",
+          4
+        ],
+        [
+          "marble",
+          4
+        ],
+        [
+          "bearing",
+          4
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "crossbow_trap",
+    "result": "crossbow_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "crossbow",
+          1
+        ]
+      ],
+      [
+        [
+          "bolt_steel",
+          1
+        ],
+        [
+          "bolt_wood",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "emp_trap",
+    "result": "emp_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ],
+        [
+          "cordage",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ],
+        [
+          "can_food_unsealed",
+          1
+        ],
+        [
+          "can_drink_unsealed",
+          1
+        ],
+        [
+          "clay_canister",
+          1
+        ],
+        [
+          "canister_empty",
+          1
+        ]
+      ],
+      [
+        [
+          "solder_wire",
+          5
+        ]
+      ],
+      [
+        [
+          "battery_car",
+          1
+        ]
+      ],
+      [
+        [
+          "platinum_small",
+          4
+        ]
+      ],
+      [
+        [
+          "amplifier",
+          1
+        ],
+        [
+          "power_supply",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          5
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "glass_shard_trap",
+    "result": "glass_shard_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "glass_shard",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "landmine",
+    "result": "landmine",
+    "book_learn": [
+      [
+        "manual_traps_mil",
+        5
+      ],
+      [
+        "compendium_traps",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ],
+        [
+          "material_aluminium_ingot",
+          1
+        ],
+        [
+          "can_medium_unsealed",
+          1
+        ]
+      ],
+      [
+        [
+          "bearing",
+          50
+        ],
+        [
+          "scrap",
+          10
+        ],
+        [
+          "nail",
+          100
+        ],
+        [
+          "bb",
+          200
+        ],
+        [
+          "solder_wire",
+          100
+        ],
+        [
+          "platinum_small",
+          40
+        ],
+        [
+          "gold_small",
+          40
+        ],
+        [
+          "lead",
+          70
+        ],
+        [
+          "silver_small",
+          70
+        ],
+        [
+          "bismuth",
+          70
+        ],
+        [
+          "shrapnel",
+          40
+        ]
+      ],
+      [
+        [
+          "military_explosive",
+          30,
+          "LIST"
+        ],
+        [
+          "stable_explosive",
+          30,
+          "LIST"
+        ],
+        [
+          "volatile_explosive",
+          30,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ],
+        [
+          "delay_fuze",
+          1
+        ],
+        [
+          "fuse",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "manhack_hatch_from_manhack",
+    "result": "manhack_hatch",
+    "id_suffix": "from_manhack",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "bot_manhack",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          2
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "mine_incendiary",
+    "result": "mine_incendiary",
+    "book_learn": [
+      [
+        "manual_traps_mil",
+        4
+      ],
+      [
+        "compendium_traps",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "grenade_inc",
+          1
+        ]
+      ],
+      [
+        [
+          "canister_empty",
+          1
+        ],
+        [
+          "clay_canister",
+          1
+        ],
+        [
+          "can_food_unsealed",
+          1
+        ]
+      ],
+      [
+        [
+          "adhesive",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shotgun_trap",
+    "result": "shotgun_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "shotgun_d",
+          1
+        ]
+      ],
+      [
+        [
+          "shot_00",
+          2
+        ],
+        [
+          "shot_slug",
+          2
+        ],
+        [
+          "shot_flechette",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "shotgun_trap_single",
+    "result": "shotgun_trap_single",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "shotgun_s",
+          1
+        ]
+      ],
+      [
+        [
+          "shot_00",
+          1
+        ],
+        [
+          "shot_slug",
+          1
+        ],
+        [
+          "shot_flechette",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "snare_spear",
+    "result": "snare_spear",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "spear_spike",
+          2
+        ],
+        [
+          "spear_knife",
+          2
+        ],
+        [
+          "spear_wood",
+          2
+        ]
+      ],
+      [
+        [
+          "spring",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          4
+        ],
+        [
+          "scrap",
+          4
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "sprinkler_trap",
+    "result": "sprinkler_trap",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          2
+        ]
+      ],
+      [
+        [
+          "hose",
+          1
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          2
+        ],
+        [
+          "scrap",
+          2
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "telepad",
+    "result": "telepad",
+    "book_learn": [
+      [
+        "recipe_lab_elec",
+        8
+      ],
+      [
+        "compendium_traps",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "teleporter",
+          1
+        ]
+      ],
+      [
+        [
+          "amplifier",
+          1
+        ]
+      ],
+      [
+        [
+          "solar_cell",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          3
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tesla_wire",
+    "result": "tesla_wire",
+    "book_learn": [
+      [
+        "compendium_traps",
+        4
+      ]
+    ],
+    "components": [
+      [
+        [
+          "cable",
+          3
+        ]
+      ],
+      [
+        [
+          "copper",
+          2
+        ]
+      ],
+      [
+        [
+          "plastic_chunk",
+          2
+        ],
+        [
+          "duct_tape",
+          2
+        ]
+      ],
+      [
+        [
+          "battery",
+          1
+        ],
+        [
+          "battery_car",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tripwire",
+    "result": "tripwire",
+    "book_learn": [
+      [
+        "compendium_traps",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "nail_glue",
+          2,
+          "LIST"
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tripwire_acid",
+    "result": "tripwire_acid",
+    "book_learn": [
+      [
+        "compendium_traps",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "acid",
+          2
+        ]
+      ],
+      [
+        [
+          "canister_empty",
+          1
+        ],
+        [
+          "bottle_glass",
+          1
+        ],
+        [
+          "jar_glass",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tripwire_incendiary",
+    "result": "tripwire_incendiary",
+    "book_learn": [
+      [
+        "compendium_traps",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "grenade_inc",
+          1
+        ],
+        [
+          "molotov",
+          1
+        ],
+        [
+          "molotov_lit",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "copy-from": "tripwire_shock",
+    "result": "tripwire_shock",
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "tripwire",
+          1
+        ]
+      ],
+      [
+        [
+          "cable",
+          2
+        ]
+      ],
+      [
+        [
+          "battery",
+          1
+        ],
+        [
+          "battery_car",
+          1
+        ]
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ]
+  }
+]

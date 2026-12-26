@@ -1,0 +1,31 @@
+[
+  {
+    "type": "recipe",
+    "copy-from": "m320",
+    "result": "m320",
+    "book_learn": [
+      [
+        "compendium_launcher",
+        0
+      ]
+    ],
+    "components": [
+      [
+        [
+          "m320_mod",
+          1
+        ],
+        [
+          "m320_mod_mod",
+          1
+        ]
+      ],
+      [
+        [
+          "ugl_buttstock",
+          1
+        ]
+      ]
+    ]
+  }
+]
