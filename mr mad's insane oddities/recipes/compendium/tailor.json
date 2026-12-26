@@ -11881,6 +11881,12 @@
         15
       ]
     ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [

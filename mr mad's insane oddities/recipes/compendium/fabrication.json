@@ -34419,6 +34419,20 @@
         5
       ]
     ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -34535,6 +34549,20 @@
         "mechanics",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
