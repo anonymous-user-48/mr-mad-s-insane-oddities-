@@ -1,9 +1,17 @@
 [
   {
-    "type": "recipe",
-    "copy-from": "ampoule",
     "result": "ampoule",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "firstaid",
+    "difficulty": 8,
+    "skills_required": [
+      "cooking",
+      6
+    ],
+    "time": "15 m",
+    "charges": 1,
     "book_learn": [
       [
         "recipe_caseless",
@@ -17,6 +25,18 @@
         "compendium_firstaid",
         8
       ]
+    ],
+    "using": [
+      [
+        "surface_heat",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -54,18 +74,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CHEM",
-        "level": 2
-      }
+    "flags": [
+      "SECRET"
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "anesthetic",
     "result": "anesthetic",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
+    "difficulty": 3,
+    "batch_time_factors": [
+      99,
+      1
+    ],
+    "//": "This difficulty assumes that anaesthesia administration will be handled by the autodoc or the person using the kit. The included amount of ether is an estimate, based on average body size.",
+    "time": "2 m 30 s",
     "book_learn": [
       [
         "textbook_firstaid",
@@ -83,6 +108,12 @@
         "compendium_firstaid",
         3
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -117,23 +148,22 @@
           4
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CONTAIN",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "anesthetic_kit",
     "result": "anesthetic_kit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
+    "difficulty": 3,
+    "time": "2 m 30 s",
+    "reversible": true,
+    "autolearn": true,
+    "using": [
       [
-        "compendium_firstaid",
-        3
+        "sewing_standard",
+        5
       ]
     ],
     "components": [
@@ -160,19 +190,27 @@
           "LIST"
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "arm_splint",
     "result": "arm_splint",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
-      [
-        "compendium_firstaid",
-        1
-      ]
+    "skills_required": [
+      "survival",
+      1
     ],
+    "difficulty": 1,
+    "time": "1 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -218,19 +256,27 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "arm_xlsplint",
-    "result": "arm_xlsplint",
-    "skill_used": "firstaid",
+    ],
     "book_learn": [
       [
         "compendium_firstaid",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "arm_xlsplint",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
+    "skill_used": "firstaid",
+    "skills_required": [
+      "survival",
+      1
     ],
+    "difficulty": 1,
+    "time": "2 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -276,19 +322,23 @@
           2
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bandages",
-    "result": "bandages",
-    "skill_used": "firstaid",
+    ],
     "book_learn": [
       [
         "compendium_firstaid",
         1
       ]
-    ],
+    ]
+  },
+  {
+    "result": "bandages",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
+    "skill_used": "firstaid",
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
     "components": [
       [
         [
@@ -336,19 +386,23 @@
           10
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bandages_makeshift",
-    "result": "bandages_makeshift",
-    "skill_used": "firstaid",
+    ],
     "book_learn": [
       [
         "compendium_firstaid",
-        0
+        1
       ]
-    ],
+    ]
+  },
+  {
+    "result": "bandages_makeshift",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
+    "skill_used": "firstaid",
+    "time": "9 s",
+    "autolearn": true,
+    "charges": 1,
     "components": [
       [
         [
@@ -356,18 +410,29 @@
           1
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "disincotton_ball",
     "result": "disincotton_ball",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
-      [
-        "compendium_firstaid",
-        1
-      ]
+    "difficulty": 1,
+    "time": "1 m",
+    "autolearn": true,
+    "charges": 8,
+    "flags": [
+      "BLIND_NO_EFFECT"
     ],
     "components": [
       [
@@ -386,18 +451,26 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "disinrag",
-    "result": "disinrag",
-    "skill_used": "firstaid",
+    ],
     "book_learn": [
       [
         "compendium_firstaid",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "disinrag",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
+    "skill_used": "firstaid",
+    "difficulty": 1,
+    "time": "1 m",
+    "autolearn": true,
+    "charges": 4,
+    "flags": [
+      "BLIND_NO_EFFECT"
     ],
     "components": [
       [
@@ -416,19 +489,23 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "eyedrops",
     "result": "eyedrops",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
-      [
-        "compendium_firstaid",
-        0
-      ]
-    ],
+    "time": "9 s",
+    "autolearn": true,
+    "charges": 2,
     "components": [
       [
         [
@@ -436,19 +513,30 @@
           1
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "leg_splint",
     "result": "leg_splint",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
-      [
-        "compendium_firstaid",
-        1
-      ]
+    "skills_required": [
+      "survival",
+      1
     ],
+    "difficulty": 1,
+    "time": "1 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -494,19 +582,27 @@
           2
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "leg_xlsplint",
-    "result": "leg_xlsplint",
-    "skill_used": "firstaid",
+    ],
     "book_learn": [
       [
         "compendium_firstaid",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "leg_xlsplint",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
+    "skill_used": "firstaid",
+    "skills_required": [
+      "survival",
+      1
     ],
+    "difficulty": 1,
+    "time": "2 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -552,13 +648,32 @@
           4
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "pouch_autoclave",
     "result": "pouch_autoclave",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
+    "skills_required": [
+      [
+        "fabrication",
+        5
+      ]
+    ],
+    "difficulty": 5,
+    "time": "30 m",
+    "batch_time_factors": [
+      20,
+      5
+    ],
     "book_learn": [
       [
         "textbook_fabrication",
@@ -585,6 +700,18 @@
         5
       ]
     ],
+    "tools": [
+      [
+        [
+          "vac_sealer",
+          15
+        ],
+        [
+          "makeshift_sealer",
+          30
+        ]
+      ]
+    ],
     "components": [
       [
         [
@@ -606,25 +733,24 @@
           2
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "vac_sealer",
-          15
-        ],
-        [
-          "makeshift_sealer",
-          30
-        ]
-      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "saline",
     "result": "saline",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
+    "difficulty": 2,
+    "skills_required": [
+      "cooking",
+      2
+    ],
+    "time": "30 m",
+    "batch_time_factors": [
+      80,
+      5
+    ],
     "book_learn": [
       [
         "textbook_firstaid",
@@ -663,6 +789,21 @@
         2
       ]
     ],
+    "qualities": [
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
     "components": [
       [
         [
@@ -676,28 +817,21 @@
           10
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          3,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "BOIL",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "stimpack_ammo",
     "result": "stimpack_ammo",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "firstaid",
+    "difficulty": 8,
+    "skills_required": [
+      "cooking",
+      6
+    ],
+    "time": "15 m",
+    "charges": 1,
     "book_learn": [
       [
         "recipe_caseless",
@@ -711,6 +845,18 @@
         "compendium_firstaid",
         8
       ]
+    ],
+    "using": [
+      [
+        "surface_heat",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -752,23 +898,33 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CHEM",
-        "level": 2
-      }
+    "flags": [
+      "SECRET"
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "vacutainer",
     "result": "vacutainer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "firstaid",
-    "book_learn": [
-      [
-        "compendium_firstaid",
-        4
-      ]
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 4,
+    "time": "3 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -788,15 +944,11 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_firstaid",
+        4
+      ]
     ]
   }
 ]

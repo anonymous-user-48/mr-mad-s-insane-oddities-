@@ -1,9 +1,18 @@
 [
   {
-    "type": "recipe",
-    "copy-from": "1cyl_combustion",
     "result": "1cyl_combustion",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "40 m",
+    "autolearn": true,
+    "reversible": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -25,6 +34,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -99,27 +122,21 @@
           900
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "1cyl_combustion_large",
     "result": "1cyl_combustion_large",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "60 m",
+    "reversible": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -141,6 +158,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -215,32 +246,27 @@
           1450
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "2_shot_special",
     "result": "2_shot_special",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "difficulty": 1,
+    "time": "12 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -262,22 +288,33 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "3d_printer_advancedrig",
     "result": "3d_printer_advancedrig",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "electronics",
+        4
+      ],
+      [
+        "computer",
+        5
+      ]
+    ],
+    "difficulty": 5,
+    "time": "50 m",
+    "reversible": true,
+    "decomp_learn": 5,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -299,6 +336,26 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -319,27 +376,28 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "3d_printer_basicrig",
     "result": "3d_printer_basicrig",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "electronics",
+        4
+      ],
+      [
+        "computer",
+        2
+      ]
+    ],
+    "difficulty": 4,
+    "time": "50 m",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -362,6 +420,26 @@
         4
       ]
     ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -381,27 +459,26 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "android_arms",
     "result": "android_arms",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ],
+      [
+        "electronics",
+        2
+      ]
+    ],
+    "time": "1 h",
     "book_learn": [
       [
         "textbook_robots",
@@ -411,6 +488,34 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -455,31 +560,28 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "android_chassis",
     "result": "android_chassis",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "time": "1 h",
+    "using": [
+      [
+        "welding_standard",
+        50
+      ]
+    ],
     "book_learn": [
       [
         "textbook_robots",
@@ -489,6 +591,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -509,27 +625,13 @@
           20
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "android_legs",
     "result": "android_legs",
-    "skill_used": "mechanics",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "book_learn": [
       [
         "textbook_robots",
@@ -543,6 +645,47 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ],
+      [
+        "electronics",
+        2
+      ]
+    ],
+    "time": "1 h 40 m",
+    "using": [
+      [
+        "welding_standard",
+        50
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -587,31 +730,26 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "arredondo_chute",
     "result": "arredondo_chute",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ],
+      [
+        "gun",
+        2
+      ]
+    ],
+    "time": "30 m",
     "book_learn": [
       [
         "mag_guns",
@@ -634,18 +772,10 @@
         4
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "scrap",
-          4
-        ]
-      ],
-      [
-        [
-          "sheet_metal_small",
-          4
-        ]
+        "soldering_standard",
+        15
       ]
     ],
     "qualities": [
@@ -661,13 +791,35 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          4
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "ashot",
     "result": "ashot",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
+    "skills_required": [
+      "gun",
+      2
+    ],
+    "difficulty": 3,
+    "time": "3 h",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -676,6 +828,26 @@
       [
         "compendium_mechanics",
         3
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
       ]
     ],
     "components": [
@@ -701,27 +873,28 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "auger",
     "result": "auger",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "electronics",
+        1
+      ],
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "difficulty": 5,
+    "time": "35 m",
+    "reversible": true,
+    "decomp_learn": 5,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -746,6 +919,38 @@
       [
         "compendium_mechanics",
         5
+      ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        15
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "mold_plastic",
+          -1
+        ]
       ]
     ],
     "components": [
@@ -789,39 +994,23 @@
           4
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "mold_plastic",
-          -1
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "aux_flamer",
     "result": "aux_flamer",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      6
+    ],
+    "difficulty": 8,
+    "time": "2 h",
+    "reversible": true,
+    "decomp_learn": 5,
+    "autolearn": true,
     "book_learn": [
       [
         "book_icef",
@@ -834,6 +1023,26 @@
       [
         "compendium_mechanics",
         8
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
+      [
+        "welding_standard",
+        15
       ]
     ],
     "components": [
@@ -861,27 +1070,22 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "barrel_ported",
     "result": "barrel_ported",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "gun",
+        3
+      ]
+    ],
+    "difficulty": 6,
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -908,13 +1112,11 @@
         6
       ]
     ],
-    "components": [
-      [
-        [
-          "pipe",
-          1
-        ]
-      ]
+    "qualities": [
+      {
+        "id": "SWAGING",
+        "level": 1
+      }
     ],
     "tools": [
       [
@@ -924,23 +1126,55 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SWAGING",
-        "level": 1
-      }
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "bigun",
     "result": "bigun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "gun",
+      2
+    ],
+    "difficulty": 7,
+    "time": "3 h",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
-        7
+        "soldering_standard",
+        10
+      ],
+      [
+        "welding_standard",
+        25
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1004,35 +1238,59 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "bomber_controls",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ],
+      [
+        "electronics",
+        2
+      ]
+    ],
+    "difficulty": 5,
+    "time": "2 h",
+    "autolearn": true,
+    "using": [
+      [
+        "steel_standard",
+        1
+      ],
+      [
+        "soldering_standard",
+        10
+      ]
+    ],
     "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
       {
         "id": "SAW_M",
         "level": 1
       },
       {
-        "id": "SAW_M_FINE",
+        "id": "WRENCH",
         "level": 1
       },
       {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
+        "id": "SCREW",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bomber_controls",
-    "result": "bomber_controls",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        5
-      ]
     ],
     "components": [
       [
@@ -1072,30 +1330,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "broadfire_off",
     "result": "broadfire_off",
+    "category": "CC_WEAPON",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "2 h",
+    "reversible": true,
+    "autolearn": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "book_icef",
@@ -1109,6 +1364,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1148,27 +1417,20 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "cantilever_medium",
     "result": "cantilever_medium",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "difficulty": 5,
+    "time": "3 h",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -1187,18 +1449,14 @@
         5
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "pipe",
-          32
-        ]
+        "welding_standard",
+        10
       ],
       [
-        [
-          "chain",
-          1
-        ]
+        "steel_standard",
+        2
       ]
     ],
     "qualities": [
@@ -1214,13 +1472,34 @@
         "id": "WRENCH_FINE",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          32
+        ]
+      ],
+      [
+        [
+          "chain",
+          1
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "cantilever_small",
     "result": "cantilever_small",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 2,
+    "time": "60 m",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -1243,18 +1522,14 @@
         2
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "pipe",
-          8
-        ]
+        "welding_standard",
+        5
       ],
       [
-        [
-          "wire",
-          8
-        ]
+        "steel_tiny",
+        2
       ]
     ],
     "qualities": [
@@ -1270,13 +1545,36 @@
         "id": "WRENCH",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "pipe",
+          8
+        ]
+      ],
+      [
+        [
+          "wire",
+          8
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "car_headlight",
     "result": "car_headlight",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_LIGHTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 2,
+    "time": "12 m",
+    "reversible": true,
+    "decomp_learn": 1,
     "book_learn": [
       [
         "manual_electronics",
@@ -1328,9 +1626,17 @@
   },
   {
     "type": "recipe",
-    "copy-from": "car_wide_headlight",
     "result": "car_wide_headlight",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_LIGHTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 2,
+    "reversible": true,
+    "decomp_learn": 1,
     "book_learn": [
       [
         "manual_electronics",
@@ -1345,6 +1651,7 @@
         2
       ]
     ],
+    "time": "14 m",
     "components": [
       [
         [
@@ -1381,15 +1688,27 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "cargo_lock",
     "result": "cargo_lock",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "difficulty": 1,
+    "time": "4 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1414,26 +1733,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "chainsaw_off",
     "result": "chainsaw_off",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "time": "20 m",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "book_icef",
@@ -1451,6 +1767,26 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1477,31 +1813,40 @@
           3
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "chemical_thrower",
     "result": "chemical_thrower",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "launcher",
+      2
+    ],
+    "difficulty": 6,
+    "time": "30 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 2
+      }
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        40
       ]
     ],
     "components": [
@@ -1536,26 +1881,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 2
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "clockworks",
     "result": "clockworks",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 7,
+    "skills_required": [
+      "fabrication",
+      6
+    ],
+    "time": "3 h",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1576,15 +1921,6 @@
       [
         "compendium_mechanics",
         7
-      ]
-    ],
-    "components": [
-      [
-        [
-          "steel_tiny",
-          3,
-          "LIST"
-        ]
       ]
     ],
     "qualities": [
@@ -1608,13 +1944,30 @@
         "id": "SCREW_FINE",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "steel_tiny",
+          3,
+          "LIST"
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "combatsaw_off",
     "result": "combatsaw_off",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "melee",
+      2
+    ],
+    "difficulty": 6,
+    "time": "30 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1628,6 +1981,30 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1652,31 +2029,21 @@
           9
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "condensor_coil",
     "result": "condensor_coil",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_COMPONENTS",
     "skill_used": "mechanics",
+    "using": [
+      [
+        "soldering_standard",
+        10
+      ]
+    ],
+    "difficulty": 4,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1686,6 +2053,18 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "time": "1 h",
+    "reversible": true,
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -1713,23 +2092,27 @@
           "LIST"
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 2
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "copbot_chassis",
     "result": "copbot_chassis",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ]
+    ],
     "book_learn": [
       [
         "textbook_robots",
@@ -1739,6 +2122,20 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1759,32 +2156,26 @@
           20
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "crafted_suppressor",
     "result": "crafted_suppressor",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "difficulty": 1,
+    "time": "39 s",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1814,23 +2205,55 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "crossbow_draw_assist",
     "result": "crossbow_draw_assist",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "difficulty": 3,
+    "skills_required": [
       [
-        "compendium_mechanics",
+        "fabrication",
         3
+      ],
+      [
+        "electronics",
+        4
       ]
+    ],
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
+      [
+        "blacksmithing_advanced",
+        10
+      ],
+      [
+        "soldering_standard",
+        5
+      ],
+      [
+        "steel_standard",
+        2
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1881,27 +2304,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "crude_picklock",
     "result": "crude_picklock",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        0
-      ]
+    "time": "10 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1911,18 +2334,29 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        0
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "delay_fuze",
     "result": "delay_fuze",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_COMPONENTS",
     "skill_used": "mechanics",
+    "difficulty": 8,
+    "autolearn": [
+      [
+        "fabrication",
+        6
+      ]
+    ],
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 9,
     "book_learn": [
       [
         "manual_traps_mil",
@@ -1944,6 +2378,20 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      },
+      {
+        "id": "CASING_FORMING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2006,27 +2454,22 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 2
-      },
-      {
-        "id": "CASING_FORMING",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "directed_floodlight",
     "result": "directed_floodlight",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_LIGHTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 2,
+    "time": "15 m",
+    "reversible": true,
+    "decomp_learn": 1,
     "book_learn": [
       [
         "manual_electronics",
@@ -2078,14 +2521,30 @@
   },
   {
     "type": "recipe",
-    "copy-from": "doublespeargun",
     "result": "doublespeargun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        4
-      ]
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 4,
+    "time": "90 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2111,26 +2570,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "drive_by_wire_controls",
     "result": "drive_by_wire_controls",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_TOOLS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      4
+    ],
+    "difficulty": 8,
+    "time": "2 h",
+    "reversible": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2144,6 +2603,34 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "using": [
+      [
+        "soldering_standard",
+        30
+      ],
+      [
+        "welding_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2182,31 +2669,22 @@
           3
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "drivebelt_makeshift",
     "result": "drivebelt_makeshift",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 2,
+    "time": "2 m",
+    "autolearn": [
+      [
+        "mechanics",
+        3
+      ]
+    ],
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2220,6 +2698,12 @@
         "compendium_mechanics",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2243,19 +2727,21 @@
           20
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "e_combatsaw_off",
     "result": "e_combatsaw_off",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "melee",
+      2
+    ],
+    "difficulty": 6,
+    "time": "30 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2270,22 +2756,10 @@
         6
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "elec_chainsaw_off",
-          1
-        ]
-      ],
-      [
-        [
-          "steel_chunk",
-          3
-        ],
-        [
-          "scrap",
-          9
-        ]
+        "welding_standard",
+        10
       ]
     ],
     "qualities": [
@@ -2305,13 +2779,39 @@
         "id": "WRENCH",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "elec_chainsaw_off",
+          1
+        ]
+      ],
+      [
+        [
+          "steel_chunk",
+          3
+        ],
+        [
+          "scrap",
+          9
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "evaporator_coil",
     "result": "evaporator_coil",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_COMPONENTS",
     "skill_used": "mechanics",
+    "using": [
+      [
+        "soldering_standard",
+        50
+      ]
+    ],
+    "difficulty": 4,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2321,6 +2821,18 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "time": "1 h",
+    "reversible": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "ANVIL",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -2335,23 +2847,22 @@
           6
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "ANVIL",
-        "level": 2
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "filter_air_makeshift",
     "result": "filter_air_makeshift",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 2,
+    "time": "2 m",
+    "autolearn": [
+      [
+        "mechanics",
+        4
+      ]
+    ],
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2365,6 +2876,12 @@
         "compendium_mechanics",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2385,19 +2902,22 @@
           20
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "filter_liquid_makeshift",
     "result": "filter_liquid_makeshift",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 2,
+    "time": "2 m",
+    "autolearn": [
+      [
+        "mechanics",
+        4
+      ]
+    ],
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2411,6 +2931,12 @@
         "compendium_mechanics",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2439,19 +2965,22 @@
           20
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "firekatana_off",
     "result": "firekatana_off",
+    "category": "CC_WEAPON",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "2 h",
+    "reversible": true,
+    "autolearn": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "book_icef",
@@ -2465,6 +2994,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2504,32 +3047,33 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "flamethrower_crude",
     "result": "flamethrower_crude",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
       [
-        "compendium_mechanics",
+        "fabrication",
         2
       ]
+    ],
+    "difficulty": 2,
+    "time": "30 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2572,6 +3116,29 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        2
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "flamethrower_simple",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
+    ],
+    "difficulty": 4,
+    "time": "1 h",
+    "reversible": true,
+    "autolearn": true,
     "qualities": [
       {
         "id": "SAW_M_FINE",
@@ -2581,13 +3148,7 @@
         "id": "SCREW_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "flamethrower_simple",
-    "result": "flamethrower_simple",
-    "skill_used": "mechanics",
+    ],
     "book_learn": [
       [
         "book_icef",
@@ -2600,6 +3161,12 @@
       [
         "compendium_mechanics",
         4
+      ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        3
       ]
     ],
     "components": [
@@ -2633,23 +3200,22 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "floodlight",
     "result": "floodlight",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_LIGHTING",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 2,
+    "time": "15 m",
+    "reversible": true,
+    "decomp_learn": 1,
     "book_learn": [
       [
         "manual_electronics",
@@ -2701,9 +3267,14 @@
   },
   {
     "type": "recipe",
-    "copy-from": "folding_bicycle",
     "result": "folding_bicycle",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "2 h",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -2721,6 +3292,18 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        30
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2753,24 +3336,28 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "folding_skateboard",
     "result": "folding_skateboard",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "difficulty": 1,
+    "time": "30 m",
+    "reversible": true,
+    "decomp_learn": 0,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2792,27 +3379,32 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "foot_crank",
-    "result": "foot_crank",
-    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "foot_crank",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_PARTS",
+    "skill_used": "mechanics",
+    "difficulty": 1,
+    "time": "10 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2838,22 +3430,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "fridgetank",
     "result": "fridgetank",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "difficulty": 5,
+    "time": "180 m",
+    "reversible": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2871,6 +3467,34 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2915,35 +3539,21 @@
           8
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "goggles_welding",
     "result": "goggles_welding",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HEAD",
     "skill_used": "mechanics",
+    "difficulty": 2,
+    "skills_required": [
+      "fabrication",
+      1
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -2996,11 +3606,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "goggles_welding_alt_creation",
     "result": "goggles_welding",
-    "skill_used": "mechanics",
+    "type": "recipe",
     "id_suffix": "alt_creation",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HEAD",
+    "skill_used": "mechanics",
+    "difficulty": 2,
+    "skills_required": [
+      "fabrication",
+      1
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -3013,6 +3631,18 @@
       [
         "compendium_mechanics",
         2
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "spray_can",
+          1
+        ],
+        [
+          "char_smoker",
+          25
+        ]
       ]
     ],
     "components": [
@@ -3040,30 +3670,39 @@
           40
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "spray_can",
-          1
-        ],
-        [
-          "char_smoker",
-          25
-        ]
-      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "handmade_carbine",
     "result": "handmade_carbine",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        7
-      ]
+    "skills_required": [
+      "gun",
+      3
+    ],
+    "difficulty": 7,
+    "time": "1 h",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3097,30 +3736,28 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "handmade_revolver",
     "result": "handmade_revolver",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "gun",
+        3
+      ]
+    ],
+    "difficulty": 5,
+    "time": "1 h 45 m",
+    "autolearn": true,
     "book_learn": [
       [
         "manual_pistol",
@@ -3129,6 +3766,18 @@
       [
         "compendium_mechanics",
         5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
+      [
+        "welding_standard",
+        3
       ]
     ],
     "components": [
@@ -3156,24 +3805,40 @@
           3
         ]
       ]
+    ]
+  },
+  {
+    "result": "helsing",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "time": "3 h",
+    "autolearn": true,
+    "using": [
+      [
+        "welding_standard",
+        30
+      ]
     ],
     "qualities": [
       {
         "id": "SAW_M_FINE",
         "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "helsing",
-    "result": "helsing",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        6
-      ]
     ],
     "components": [
       [
@@ -3222,30 +3887,18 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "hover_repulsor",
     "result": "hover_repulsor",
-    "skill_used": "mechanics",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3255,6 +3908,83 @@
         "compendium_mechanics",
         10
       ]
+    ],
+    "skills_required": [
+      [
+        "fabrication",
+        10
+      ],
+      [
+        "electronics",
+        10
+      ],
+      [
+        "computer",
+        10
+      ]
+    ],
+    "skill_used": "mechanics",
+    "difficulty": 10,
+    "time": "18 h",
+    "using": [
+      [
+        "welding_standard",
+        20
+      ],
+      [
+        "adhesive",
+        5
+      ],
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ],
+      [
+        "math_software_standard",
+        -1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      },
+      {
+        "id": "VOLT_MEASURE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3319,51 +4049,31 @@
           16
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 2
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "HAMMER_FINE",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 3
-      },
-      {
-        "id": "HV_INSULATION",
-        "level": 1
-      },
-      {
-        "id": "VOLT_MEASURE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "hovercraft_section",
     "result": "hovercraft_section",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      2
+    ],
+    "difficulty": 5,
+    "time": "1 h",
+    "autolearn": [
+      [
+        "mechanics",
+        6
+      ],
+      [
+        "electronics",
+        3
+      ]
+    ],
+    "reversible": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -3381,6 +4091,42 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        3
+      ],
+      [
+        "steel_standard",
+        4
+      ],
+      [
+        "soldering_standard",
+        10
+      ],
+      [
+        "sewing_standard",
+        20
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3428,31 +4174,28 @@
           10
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "hydrogen_cell",
     "result": "hydrogen_cell",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "fabrication",
+        6
+      ],
+      [
+        "electronics",
+        4
+      ]
+    ],
+    "difficulty": 8,
+    "time": "180 m",
+    "reversible": true,
+    "decomp_learn": 7,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -3470,6 +4213,42 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ],
+      [
+        "soldering_standard",
+        25
+      ],
+      [
+        "steel_tiny",
+        1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3543,35 +4322,21 @@
           4
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "i4_combustion",
     "result": "i4_combustion",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "60 m",
+    "reversible": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -3593,6 +4358,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3673,27 +4452,18 @@
           4700
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "i6_diesel",
     "result": "i6_diesel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "time": "4 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -3707,6 +4477,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3788,26 +4572,29 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "impact_fuze",
     "result": "impact_fuze",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_COMPONENTS",
     "skill_used": "mechanics",
+    "difficulty": 7,
+    "autolearn": [
+      [
+        "fabrication",
+        5
+      ]
+    ],
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 8,
     "book_learn": [
       [
         "manual_traps_mil",
@@ -3830,6 +4617,21 @@
         7
       ]
     ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      },
+      {
+        "id": "CASING_FORMING",
+        "level": 1
+      }
+    ],
+    "//": "Components called for explicitly instead of volatile_explosive in order to use smaller amounts, and to place HTMD first",
     "components": [
       [
         [
@@ -3885,27 +4687,18 @@
           8
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 2
-      },
-      {
-        "id": "CASING_FORMING",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "jackhammer",
     "result": "jackhammer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "25 m",
+    "reversible": true,
+    "decomp_learn": 5,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -3927,6 +4720,26 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3957,27 +4770,13 @@
           3
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "jet_thruster",
     "result": "jet_thruster",
-    "skill_used": "mechanics",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "book_learn": [
       [
         "book_icef",
@@ -3991,6 +4790,68 @@
         "compendium_mechanics",
         10
       ]
+    ],
+    "skills_required": [
+      [
+        "fabrication",
+        10
+      ],
+      [
+        "electronics",
+        8
+      ]
+    ],
+    "skill_used": "mechanics",
+    "difficulty": 10,
+    "time": "12 h",
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        20
+      ],
+      [
+        "adhesive",
+        5
+      ],
+      [
+        "soldering_standard",
+        50
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4053,52 +4914,42 @@
           8
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 2
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "HAMMER_FINE",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 3
-      },
-      {
-        "id": "HV_INSULATION",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "kitchen_unit",
     "result": "kitchen_unit",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 4,
+    "time": "1 h",
+    "reversible": true,
+    "decomp_learn": 3,
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
-        4
+        "welding_standard",
+        10
       ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4154,26 +5005,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "large_repairkit",
     "result": "large_repairkit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 1,
+    "time": "2 m",
+    "reversible": true,
     "book_learn": [
       [
         "manual_gun",
@@ -4194,6 +5041,12 @@
       [
         "compendium_mechanics",
         1
+      ]
+    ],
+    "using": [
+      [
+        "soldering_standard",
+        5
       ]
     ],
     "components": [
@@ -4225,30 +5078,17 @@
   },
   {
     "type": "recipe",
-    "copy-from": "m1919browning_stinger",
     "result": "m1919browning_stinger",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        7
-      ]
+    "skills_required": [
+      "gun",
+      4
     ],
-    "components": [
-      [
-        [
-          "m1919browning",
-          1
-        ]
-      ],
-      [
-        [
-          "wood_structural_small",
-          1,
-          "LIST"
-        ]
-      ]
-    ],
+    "difficulty": 7,
+    "time": "3 h",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -4266,17 +5106,70 @@
         "id": "SANDING",
         "level": 1
       }
+    ],
+    "using": [
+      [
+        "welding_standard",
+        4
+      ],
+      [
+        "steel_tiny",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "m1919browning",
+          1
+        ]
+      ],
+      [
+        [
+          "wood_structural_small",
+          1,
+          "LIST"
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "m2browning_sawn",
     "result": "m2browning_sawn",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "gun",
+      4
+    ],
+    "difficulty": 6,
+    "time": "3 h",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        3
       ]
     ],
     "components": [
@@ -4294,26 +5187,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "minifreezer",
     "result": "minifreezer",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      5
+    ],
+    "difficulty": 5,
+    "time": "180 m",
+    "reversible": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4331,6 +5224,34 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4375,6 +5296,44 @@
           10
         ]
       ]
+    ]
+  },
+  {
+    "result": "minifridge",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "difficulty": 5,
+    "time": "180 m",
+    "reversible": true,
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        5
+      ],
+      [
+        "manual_mechanics",
+        5
+      ],
+      [
+        "textbook_fabrication",
+        5
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ]
     ],
     "qualities": [
       {
@@ -4397,30 +5356,6 @@
         "id": "WRENCH",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "minifridge",
-    "result": "minifridge",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "textbook_mechanics",
-        5
-      ],
-      [
-        "manual_mechanics",
-        5
-      ],
-      [
-        "textbook_fabrication",
-        5
-      ],
-      [
-        "compendium_mechanics",
-        5
-      ]
     ],
     "components": [
       [
@@ -4465,35 +5400,20 @@
           8
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mininuke_launcher",
     "result": "mininuke_launcher",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
+    "skills_required": [
+      "gun",
+      4
+    ],
+    "difficulty": 8,
+    "time": "4 h",
     "book_learn": [
       [
         "recipe_mininuke_launch",
@@ -4503,6 +5423,30 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        20
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4547,36 +5491,34 @@
           9
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "minispeargun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      2
     ],
+    "difficulty": 4,
+    "time": "45 m",
+    "autolearn": true,
     "qualities": [
       {
-        "id": "SAW_M_FINE",
+        "id": "SAW_M",
         "level": 1
       },
       {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
+        "id": "SCREW",
         "level": 1
       },
       {
         "id": "SANDING",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "minispeargun",
-    "result": "minispeargun",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        4
-      ]
     ],
     "components": [
       [
@@ -4602,26 +5544,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mod_flamethrower_nozzle",
     "result": "mod_flamethrower_nozzle",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
+    ],
+    "time": "45 m",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -4644,6 +5587,30 @@
         5
       ]
     ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_tiny",
+        1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -4663,27 +5630,16 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "mountable_cooler",
     "result": "mountable_cooler",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4701,6 +5657,22 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4721,28 +5693,23 @@
           4
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "mounted_spare_tire",
     "result": "mounted_spare_tire",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "difficulty": 1,
+    "time": "3 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -4774,23 +5741,38 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "WRENCH",
-        "level": 2
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "muffler",
-    "result": "muffler",
-    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "muffler",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "difficulty": 1,
+    "time": "10 m",
+    "reversible": true,
+    "autolearn": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4806,22 +5788,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "muzzle_brake",
     "result": "muzzle_brake",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "gun",
+        4
+      ]
+    ],
+    "difficulty": 8,
+    "time": "1 h",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4840,13 +5827,11 @@
         8
       ]
     ],
-    "components": [
-      [
-        [
-          "pipe",
-          1
-        ]
-      ]
+    "qualities": [
+      {
+        "id": "SWAGING",
+        "level": 1
+      }
     ],
     "tools": [
       [
@@ -4856,18 +5841,29 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SWAGING",
-        "level": 1
-      }
+    "components": [
+      [
+        [
+          "pipe",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "omni_wheel",
     "result": "omni_wheel",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "electronics",
+        1
+      ]
+    ],
+    "time": "1h 20 m",
     "book_learn": [
       [
         "textbook_robots",
@@ -4881,6 +5877,26 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        50
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4913,41 +5929,29 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "pallet_lifter",
     "result": "pallet_lifter",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        2
-      ]
+    "skills_required": [
+      "fabrication",
+      2
     ],
-    "components": [
+    "difficulty": 2,
+    "time": "60 m",
+    "autolearn": true,
+    "using": [
       [
-        [
-          "jack",
-          1
-        ]
+        "welding_standard",
+        5
       ],
       [
-        [
-          "pipe",
-          4
-        ]
+        "steel_tiny",
+        2
       ]
     ],
     "qualities": [
@@ -4963,17 +5967,45 @@
         "id": "WRENCH",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "jack",
+          1
+        ]
+      ],
+      [
+        [
+          "pipe",
+          4
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "picklocks",
     "result": "picklocks",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "difficulty": 5,
+    "time": "3 h",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
-        5
+        "blacksmithing_advanced",
+        2
+      ],
+      [
+        "steel_tiny",
+        2
       ]
     ],
     "qualities": [
@@ -4981,18 +6013,28 @@
         "id": "SAW_M",
         "level": 2
       }
+    ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "pipe_cleaner",
     "result": "pipe_cleaner",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        1
-      ]
+    "difficulty": 1,
+    "time": "10 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -5013,23 +6055,32 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "pipe_pistol",
-    "result": "pipe_pistol",
-    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "pipe_pistol",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "mechanics",
+    "difficulty": 1,
+    "time": "10 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -5051,22 +6102,28 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "plumber_toolkit",
     "result": "plumber_toolkit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 2,
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": [
+      [
+        "mechanics",
+        3
+      ]
+    ],
     "book_learn": [
       [
         "textbook_mechanics",
@@ -5134,14 +6191,40 @@
   },
   {
     "type": "recipe",
-    "copy-from": "pneumatic_shotgun",
     "result": "pneumatic_shotgun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "mechanics",
+      6
+    ],
+    "difficulty": 7,
+    "time": "3 h",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
-        7
+        "welding_standard",
+        30
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -5190,30 +6273,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "pocketwatch_crude",
     "result": "pocketwatch_crude",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 7,
+    "skills_required": [
+      "fabrication",
+      6
+    ],
+    "time": "2 h",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -5234,21 +6313,6 @@
       [
         "compendium_mechanics",
         7
-      ]
-    ],
-    "components": [
-      [
-        [
-          "steel_tiny",
-          1,
-          "LIST"
-        ]
-      ],
-      [
-        [
-          "clockworks",
-          1
-        ]
       ]
     ],
     "qualities": [
@@ -5272,17 +6336,58 @@
         "id": "SCREW_FINE",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "steel_tiny",
+          1,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "clockworks",
+          1
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "power_armor_2lcanteen",
     "result": "power_armor_2lcanteen",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5293,6 +6398,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_XL_holster",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 8,
+    "skills_required": [
+      "fabrication",
+      5
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5306,17 +6431,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_XL_holster",
-    "result": "power_armor_XL_holster",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        8
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5327,6 +6450,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_ammo_pouch",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5340,17 +6483,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_ammo_pouch",
-    "result": "power_armor_ammo_pouch",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        5
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5361,6 +6502,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_ammo_satchel",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5374,17 +6535,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_ammo_satchel",
-    "result": "power_armor_ammo_satchel",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5395,6 +6554,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_ammo_satchel_leg",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5408,17 +6587,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_ammo_satchel_leg",
-    "result": "power_armor_ammo_satchel_leg",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        5
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5429,6 +6606,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_axe_ring",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 7,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5442,17 +6639,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_axe_ring",
-    "result": "power_armor_axe_ring",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        7
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5463,6 +6658,27 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        7
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_back_holster",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "//": "General trend is mechanics skill 3 levels higher than the base item's primary skill, fabrication equal to base item's primary skill",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5476,17 +6692,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_back_holster",
-    "result": "power_armor_back_holster",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5497,6 +6711,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_baldric",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 8,
+    "skills_required": [
+      "fabrication",
+      5
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5510,17 +6744,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_baldric",
-    "result": "power_armor_baldric",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        8
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5531,6 +6763,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_bscabbard",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 8,
+    "skills_required": [
+      "fabrication",
+      5
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5544,17 +6796,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_bscabbard",
-    "result": "power_armor_bscabbard",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        8
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5565,6 +6815,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_canteen",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5578,17 +6848,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_canteen",
-    "result": "power_armor_canteen",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5599,6 +6867,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_grenade_pouch",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5612,17 +6900,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_grenade_pouch",
-    "result": "power_armor_grenade_pouch",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5633,6 +6919,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_grenadebandolier",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5646,17 +6952,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_grenadebandolier",
-    "result": "power_armor_grenadebandolier",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5667,6 +6971,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_holster",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5680,17 +7004,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_holster",
-    "result": "power_armor_holster",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5701,6 +7023,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_legpouch_large",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5714,17 +7056,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_legpouch_large",
-    "result": "power_armor_legpouch_large",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5735,6 +7075,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_mag_satchel_leg",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5748,17 +7108,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_mag_satchel_leg",
-    "result": "power_armor_mag_satchel_leg",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        5
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5769,6 +7127,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_scabbard",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 8,
+    "skills_required": [
+      "fabrication",
+      5
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5782,17 +7160,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_scabbard",
-    "result": "power_armor_scabbard",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        8
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5803,6 +7179,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        8
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_sheath",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5816,17 +7212,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_sheath",
-    "result": "power_armor_sheath",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5837,6 +7231,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_sholster",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5850,17 +7264,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_sholster",
-    "result": "power_armor_sholster",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5871,6 +7283,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_shoulder_holster",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5884,17 +7316,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_shoulder_holster",
-    "result": "power_armor_shoulder_holster",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5905,6 +7335,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
+    ]
+  },
+  {
+    "result": "power_armor_shoulder_pouch",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "HAMMER_FINE",
@@ -5918,17 +7368,15 @@
         "id": "SAW_M_FINE",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "power_armor_shoulder_pouch",
-    "result": "power_armor_shoulder_pouch",
-    "skill_used": "mechanics",
-    "book_learn": [
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        6
+        "welding_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
       ]
     ],
     "components": [
@@ -5939,26 +7387,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        6
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "pump_complex",
     "result": "pump_complex",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "6 h",
+    "decomp_learn": 2,
     "book_learn": [
       [
         "book_icef",
@@ -5968,6 +7412,30 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        20
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6001,30 +7469,31 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "reverse_jointed_legs",
     "result": "reverse_jointed_legs",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "electronics",
+        1
+      ],
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "time": "2 h",
     "book_learn": [
       [
         "textbook_robots",
@@ -6038,6 +7507,26 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        20
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6064,23 +7553,23 @@
           6
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "revolver_shotgun",
     "result": "revolver_shotgun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "gun",
+        3
+      ]
+    ],
+    "difficulty": 3,
+    "time": "1 h",
+    "autolearn": true,
     "book_learn": [
       [
         "manual_shotgun",
@@ -6092,6 +7581,18 @@
       ],
       [
         "compendium_mechanics",
+        3
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
+      [
+        "welding_standard",
         3
       ]
     ],
@@ -6128,19 +7629,22 @@
           9
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shishkebab_off",
     "result": "shishkebab_off",
+    "category": "CC_WEAPON",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "2 h",
+    "reversible": true,
+    "autolearn": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "book_icef",
@@ -6154,6 +7658,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6197,31 +7715,31 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shot_crafted_suppressor",
     "result": "shot_crafted_suppressor",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "gun",
+      2
+    ],
+    "difficulty": 4,
+    "time": "20 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
+    ],
+    "using": [
       [
-        "compendium_mechanics",
-        4
+        "soldering_standard",
+        5
       ]
     ],
     "components": [
@@ -6238,18 +7756,26 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shot_suppressor",
     "result": "shot_suppressor",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "gun",
+      2
+    ],
+    "difficulty": 9,
+    "time": "90 m",
+    "autolearn": true,
     "book_learn": [
       [
         "manual_shotgun",
@@ -6258,6 +7784,20 @@
       [
         "compendium_mechanics",
         9
+      ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "tools": [
+      [
+        [
+          "large_repairkit",
+          300
+        ]
       ]
     ],
     "components": [
@@ -6286,21 +7826,17 @@
           1
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "large_repairkit",
-          300
-        ]
-      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "small_repairkit",
     "result": "small_repairkit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "mechanics",
+    "difficulty": 1,
+    "time": "2 m",
+    "reversible": true,
     "book_learn": [
       [
         "manual_shotgun",
@@ -6386,9 +7922,17 @@
   },
   {
     "type": "recipe",
-    "copy-from": "smg_luty",
     "result": "smg_luty",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
+    "skills_required": [
+      "gun",
+      4
+    ],
+    "difficulty": 6,
+    "time": "60 m",
+    "autolearn": true,
     "book_learn": [
       [
         "manual_luty",
@@ -6398,6 +7942,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6430,32 +7988,34 @@
           1
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "speargun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "mechanics",
+    "skills_required": [
+      "fabrication",
+      2
     ],
+    "difficulty": 3,
+    "time": "60 m",
+    "autolearn": true,
     "qualities": [
       {
-        "id": "SAW_M_FINE",
+        "id": "SAW_M",
         "level": 1
       },
       {
-        "id": "SCREW_FINE",
+        "id": "SCREW",
         "level": 1
       },
       {
         "id": "SANDING",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "speargun",
-    "result": "speargun",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        3
-      ]
     ],
     "components": [
       [
@@ -6481,26 +8041,31 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "spidery_legs_small",
     "result": "spidery_legs_small",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ],
+      [
+        "electronics",
+        2
+      ]
+    ],
+    "time": "2 h",
     "book_learn": [
       [
         "textbook_robots",
@@ -6514,6 +8079,30 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        20
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M",
+        "level": 2
+      }
     ],
     "components": [
       [
@@ -6540,27 +8129,22 @@
           14
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M",
-        "level": 2
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "steam_watts_small",
     "result": "steam_watts_small",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 4,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "3 h",
+    "reversible": true,
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -6578,6 +8162,22 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6662,27 +8262,27 @@
           150
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "suppressor",
     "result": "suppressor",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
+      "gun",
+      1
+    ],
+    "difficulty": 8,
+    "time": "1 h",
+    "autolearn": true,
+    "tools": [
       [
-        "compendium_mechanics",
-        8
+        [
+          "large_repairkit",
+          250
+        ]
       ]
     ],
     "components": [
@@ -6699,20 +8299,31 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "large_repairkit",
-          250
-        ]
+        "compendium_mechanics",
+        8
       ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tank_tread",
     "result": "tank_tread",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        5
+      ],
+      [
+        "electronics",
+        2
+      ]
+    ],
+    "time": "2 h 20 m",
     "book_learn": [
       [
         "textbook_robots",
@@ -6722,6 +8333,30 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        80
+      ],
+      [
+        "soldering_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 3
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6754,32 +8389,40 @@
           6
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 3
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "tihar",
     "result": "tihar",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "mechanics",
-    "book_learn": [
+    "difficulty": 5,
+    "time": "2 h 40 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
-        5
+        "welding_standard",
+        15
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6828,35 +8471,63 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "turret_autoloader",
     "result": "turret_autoloader",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
-    "book_learn": [
+    "skills_required": [
       [
-        "compendium_mechanics",
-        4
+        "fabrication",
+        3
+      ],
+      [
+        "electronics",
+        1
       ]
+    ],
+    "difficulty": 4,
+    "time": "2 h",
+    "autolearn": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ],
+      [
+        "steel_standard",
+        4
+      ],
+      [
+        "soldering_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -6890,6 +8561,40 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        4
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "turret_mount",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 3,
+    "time": "1 h",
+    "autolearn": true,
+    "using": [
+      [
+        "welding_standard",
+        3
+      ],
+      [
+        "steel_standard",
+        2
+      ],
+      [
+        "soldering_standard",
+        10
+      ]
+    ],
     "qualities": [
       {
         "id": "HAMMER",
@@ -6907,18 +8612,6 @@
         "id": "SCREW",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "turret_mount",
-    "result": "turret_mount",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "compendium_mechanics",
-        3
-      ]
     ],
     "components": [
       [
@@ -6946,30 +8639,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "u_shotgun",
     "result": "u_shotgun",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "shotgun",
+      3
+    ],
+    "difficulty": 6,
+    "time": "20 m",
     "book_learn": [
       [
         "manual_shotgun",
@@ -6983,6 +8671,12 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7003,19 +8697,18 @@
           2
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v12_combustion",
     "result": "v12_combustion",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 10,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7029,6 +8722,20 @@
         "compendium_mechanics",
         10
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7104,26 +8811,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        6
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v12_diesel",
     "result": "v12_diesel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 10,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7137,6 +8841,20 @@
         "compendium_mechanics",
         10
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7224,26 +8942,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        6
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "v2_combustion",
     "result": "v2_combustion",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "40 m",
+    "reversible": true,
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_fabrication",
@@ -7265,6 +8984,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7351,27 +9084,18 @@
           2200
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v6_combustion",
     "result": "v6_combustion",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7385,6 +9109,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7460,26 +9198,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v6_diesel",
     "result": "v6_diesel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 6,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7493,6 +9228,20 @@
         "compendium_mechanics",
         6
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7580,26 +9329,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v8_combustion",
     "result": "v8_combustion",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 8,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7613,6 +9359,20 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7688,26 +9448,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v8_diesel",
     "result": "v8_diesel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 8,
+    "time": "6 h",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7721,6 +9478,20 @@
         "compendium_mechanics",
         8
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7808,26 +9579,21 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "skills_required": [
+      [
+        "fabrication",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "v_planter_item",
     "result": "v_planter_item",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7837,6 +9603,23 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -7869,6 +9652,32 @@
           1
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "v_plow_item",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "10 m",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
     ],
     "qualities": [
       {
@@ -7879,22 +9688,6 @@
         "id": "SAW_M",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "v_plow_item",
-    "result": "v_plow_item",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "textbook_mechanics",
-        4
-      ],
-      [
-        "compendium_mechanics",
-        5
-      ]
     ],
     "components": [
       [
@@ -7927,6 +9720,32 @@
           1
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "v_reaper_item",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "10 m",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
     ],
     "qualities": [
       {
@@ -7937,22 +9756,6 @@
         "id": "SAW_M",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "v_reaper_item",
-    "result": "v_reaper_item",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "textbook_mechanics",
-        4
-      ],
-      [
-        "compendium_mechanics",
-        5
-      ]
     ],
     "components": [
       [
@@ -7979,6 +9782,32 @@
           1
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "v_scoop_item",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "difficulty": 5,
+    "time": "10 m",
+    "book_learn": [
+      [
+        "textbook_mechanics",
+        4
+      ],
+      [
+        "compendium_mechanics",
+        5
+      ]
+    ],
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
     ],
     "qualities": [
       {
@@ -7989,22 +9818,6 @@
         "id": "SAW_M",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "v_scoop_item",
-    "result": "v_scoop_item",
-    "skill_used": "mechanics",
-    "book_learn": [
-      [
-        "textbook_mechanics",
-        4
-      ],
-      [
-        "compendium_mechanics",
-        5
-      ]
     ],
     "components": [
       [
@@ -8031,23 +9844,16 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "vehicle_controls",
     "result": "vehicle_controls",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
+    "difficulty": 3,
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -8065,6 +9871,26 @@
         "compendium_mechanics",
         3
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8095,27 +9921,13 @@
           10
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "vtol_thruster",
     "result": "vtol_thruster",
-    "skill_used": "mechanics",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "book_learn": [
       [
         "book_icef",
@@ -8129,6 +9941,68 @@
         "compendium_mechanics",
         10
       ]
+    ],
+    "skills_required": [
+      [
+        "fabrication",
+        10
+      ],
+      [
+        "electronics",
+        8
+      ]
+    ],
+    "skill_used": "mechanics",
+    "difficulty": 10,
+    "time": "12 h",
+    "reversible": true,
+    "using": [
+      [
+        "welding_standard",
+        20
+      ],
+      [
+        "adhesive",
+        5
+      ],
+      [
+        "soldering_standard",
+        50
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH_FINE",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 2
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "SAW_M_FINE",
+        "level": 1
+      },
+      {
+        "id": "HAMMER_FINE",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 3
+      },
+      {
+        "id": "HV_INSULATION",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8191,47 +10065,22 @@
           8
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH_FINE",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 2
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "SAW_M_FINE",
-        "level": 1
-      },
-      {
-        "id": "HAMMER_FINE",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 3
-      },
-      {
-        "id": "HV_INSULATION",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "water_purifier",
     "result": "water_purifier",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_TOOLS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      1
+    ],
+    "difficulty": 3,
+    "time": "25 m",
+    "reversible": true,
+    "decomp_learn": 2,
     "book_learn": [
       [
         "advanced_electronics",
@@ -8245,6 +10094,12 @@
         "compendium_mechanics",
         3
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8289,19 +10144,23 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "waterproof_gunmod",
     "result": "waterproof_gunmod",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "mechanics",
+    "skills_required": [
+      [
+        "gun",
+        3
+      ]
+    ],
+    "difficulty": 6,
+    "time": "20 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8328,12 +10187,10 @@
         6
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "plastic_chunk",
-          3
-        ]
+        "soldering_standard",
+        15
       ]
     ],
     "qualities": [
@@ -8341,13 +10198,30 @@
         "id": "CUT",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "welding_components",
     "result": "welding_components",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      4
+    ],
+    "difficulty": 4,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8368,20 +10242,6 @@
       [
         "compendium_mechanics",
         4
-      ]
-    ],
-    "components": [
-      [
-        [
-          "soldering_iron",
-          1
-        ]
-      ],
-      [
-        [
-          "welder",
-          1
-        ]
       ]
     ],
     "qualities": [
@@ -8397,13 +10257,36 @@
         "id": "WRENCH",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "soldering_iron",
+          1
+        ]
+      ],
+      [
+        [
+          "welder",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "weldrig",
     "result": "weldrig",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_PARTS",
     "skill_used": "mechanics",
+    "skills_required": [
+      "electronics",
+      4
+    ],
+    "difficulty": 4,
+    "time": "50 m",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8425,6 +10308,26 @@
         "compendium_mechanics",
         4
       ]
+    ],
+    "using": [
+      [
+        "welding_standard",
+        10
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8445,30 +10348,24 @@
           5
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "wheel_mount_light",
     "result": "wheel_mount_light",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "mechanics",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_mechanics",
+        "welding_standard",
+        1
+      ],
+      [
+        "steel_tiny",
         1
       ]
     ],
@@ -8477,18 +10374,40 @@
         "id": "DRILL",
         "level": 3
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "wheel_mount_light_wood",
-    "result": "wheel_mount_light_wood",
-    "skill_used": "mechanics",
+    ],
     "book_learn": [
       [
         "compendium_mechanics",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "wheel_mount_light_wood",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "mechanics",
+    "difficulty": 1,
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "time": "20 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_W",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8506,26 +10425,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_W",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_mechanics",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "zweifire_off",
     "result": "zweifire_off",
+    "category": "CC_WEAPON",
     "skill_used": "mechanics",
+    "difficulty": 5,
+    "skills_required": [
+      "fabrication",
+      4
+    ],
+    "time": "2 h",
+    "reversible": true,
+    "autolearn": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "book_icef",
@@ -8539,6 +10459,20 @@
         "compendium_mechanics",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -8578,20 +10512,6 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   }
 ]

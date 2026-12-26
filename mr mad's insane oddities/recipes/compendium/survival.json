@@ -1,13 +1,41 @@
 [
   {
     "type": "recipe",
-    "copy-from": "30gal_firebarrel",
     "result": "30gal_firebarrel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "2 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ],
+    "tools": [
       [
-        "compendium_survival",
-        1
+        [
+          "nail",
+          -1
+        ],
+        [
+          "spike",
+          -1
+        ],
+        [
+          "sharp_rock",
+          -1
+        ],
+        [
+          "rebar",
+          -1
+        ],
+        [
+          "spear_rebar",
+          -1
+        ]
       ]
     ],
     "components": [
@@ -18,6 +46,28 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "55gal_firebarrel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "2 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ],
     "tools": [
       [
         [
@@ -40,24 +90,6 @@
           "spear_rebar",
           -1
         ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "55gal_firebarrel",
-    "result": "55gal_firebarrel",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
       ]
     ],
     "components": [
@@ -68,46 +100,28 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "nail",
-          -1
-        ],
-        [
-          "spike",
-          -1
-        ],
-        [
-          "sharp_rock",
-          -1
-        ],
-        [
-          "rebar",
-          -1
-        ],
-        [
-          "spear_rebar",
-          -1
-        ]
+        "compendium_survival",
+        1
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "ash",
     "result": "ash",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "survival",
-    "book_learn": [
+    "time": "15 m",
+    "autolearn": true,
+    "tools": [
       [
-        "compendium_survival",
-        0
+        [
+          "surface_heat",
+          5,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -126,27 +140,22 @@
         ]
       ]
     ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          5,
-          "LIST"
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bindle",
-    "result": "bindle",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "bindle",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "48 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -190,18 +199,36 @@
           1
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_HARD"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "bolas",
     "result": "bolas",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 2,
+    "time": "15 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -218,23 +245,31 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ]
+  },
+  {
+    "result": "bone_flute",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 3,
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "time": "1 h",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bone_flute",
-    "result": "bone_flute",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        3
-      ]
     ],
     "components": [
       [
@@ -245,18 +280,35 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bone_glue",
     "result": "bone_glue",
+    "type": "recipe",
+    "category": "CC_CHEM",
+    "subcategory": "CSC_CHEM_OTHER",
     "skill_used": "survival",
+    "difficulty": 2,
+    "skills_required": [
+      "cooking",
+      2
+    ],
+    "time": "30 m",
+    "batch_time_factors": [
+      83,
+      5
+    ],
+    "autolearn": true,
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "charges": 10,
+    "//": "Veterinary handbook teaching this recipe is more of an easter egg but is intentional",
     "book_learn": [
       [
         "recipe_arrows",
@@ -277,6 +329,21 @@
       [
         "compendium_survival",
         2
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 2
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -316,33 +383,21 @@
           5
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          3,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "COOK",
-        "level": 2
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "bone_knife",
     "result": "bone_knife",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_PIERCING",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
+    "time": "2 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -357,18 +412,21 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "cattail_jelly",
     "result": "cattail_jelly",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MEDICAL",
     "skill_used": "survival",
+    "difficulty": 1,
+    "time": "5 m",
     "book_learn": [
       [
         "emergency_book",
@@ -399,6 +457,12 @@
         1
       ]
     ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -406,24 +470,22 @@
           4
         ]
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "char_purifier",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "30 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "char_purifier",
-    "result": "char_purifier",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
     ],
     "components": [
       [
@@ -445,18 +507,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "charcoal",
     "result": "charcoal",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "book_learn": [
       [
         "mag_survival",
@@ -479,38 +545,7 @@
         2
       ]
     ],
-    "components": [
-      [
-        [
-          "splinter",
-          2
-        ],
-        [
-          "bone",
-          2
-        ],
-        [
-          "bone_human",
-          2
-        ],
-        [
-          "bone_tainted",
-          2
-        ],
-        [
-          "bone_heavy",
-          1
-        ],
-        [
-          "pine_bough",
-          1
-        ],
-        [
-          "birchbark",
-          2
-        ]
-      ]
-    ],
+    "charges": 10,
     "tools": [
       [
         [
@@ -561,13 +596,49 @@
           -1
         ]
       ]
+    ],
+    "components": [
+      [
+        [
+          "splinter",
+          2
+        ],
+        [
+          "bone",
+          2
+        ],
+        [
+          "bone_human",
+          2
+        ],
+        [
+          "bone_tainted",
+          2
+        ],
+        [
+          "bone_heavy",
+          1
+        ],
+        [
+          "pine_bough",
+          1
+        ],
+        [
+          "birchbark",
+          2
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "clay_fish_trap",
     "result": "clay_fish_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
+    "difficulty": 3,
+    "autolearn": true,
+    "time": "20 m",
     "book_learn": [
       [
         "mag_survival",
@@ -590,6 +661,7 @@
         3
       ]
     ],
+    "reversible": true,
     "components": [
       [
         [
@@ -616,14 +688,17 @@
   },
   {
     "type": "recipe",
-    "copy-from": "cordage_36_leather",
     "result": "cordage_36_leather",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
+    "time": "40 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -645,25 +720,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cordage_36_leather_weaving",
-    "result": "cordage_36_leather",
-    "skill_used": "survival",
-    "id_suffix": "weaving",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cordage_36_leather",
+    "id_suffix": "weaving",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -671,18 +744,28 @@
           6
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cordage_6_leather",
-    "result": "cordage_6_leather",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cordage_6_leather",
+    "result_mult": 3,
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "20 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -704,23 +787,27 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cured_hide",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "5 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cured_hide",
-    "result": "cured_hide",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
     ],
     "components": [
       [
@@ -752,24 +839,28 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cured_hide_scraped",
-    "result": "cured_hide",
-    "skill_used": "survival",
-    "id_suffix": "scraped",
     "book_learn": [
       [
         "compendium_survival",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cured_hide",
+    "id_suffix": "scraped",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -779,23 +870,43 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cured_hide",
+    "id_suffix": "smoked",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "skills_required": [
+      "cooking",
+      2
+    ],
+    "difficulty": 1,
+    "time": "20 m",
+    "batch_time_factors": [
+      80,
+      1
+    ],
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cured_hide_smoked",
-    "result": "cured_hide",
-    "skill_used": "survival",
-    "id_suffix": "smoked",
-    "book_learn": [
+    ],
+    "tools": [
       [
-        "compendium_survival",
-        1
+        [
+          "char_smoker",
+          5
+        ]
       ]
     ],
     "components": [
@@ -814,31 +925,27 @@
         ]
       ]
     ],
-    "tools": [
-      [
-        [
-          "char_smoker",
-          5
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cured_pelt",
-    "result": "cured_pelt",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cured_pelt",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -870,23 +977,43 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "cured_pelt",
+    "id_suffix": "smoked",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "skills_required": [
+      "cooking",
+      2
+    ],
+    "difficulty": 1,
+    "time": "20 m",
+    "batch_time_factors": [
+      80,
+      1
+    ],
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "cured_pelt_smoked",
-    "result": "cured_pelt",
-    "skill_used": "survival",
-    "id_suffix": "smoked",
-    "book_learn": [
+    ],
+    "tools": [
       [
-        "compendium_survival",
-        1
+        [
+          "char_smoker",
+          5
+        ]
       ]
     ],
     "components": [
@@ -905,31 +1032,27 @@
         ]
       ]
     ],
-    "tools": [
-      [
-        [
-          "char_smoker",
-          5
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "digging_stick",
-    "result": "digging_stick",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "digging_stick",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "20 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -943,23 +1066,33 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "fire_drill",
-    "result": "fire_drill",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "fire_drill",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "5 m",
+    "autolearn": true,
+    "using": [
+      [
+        "cordage_short",
+        1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -979,23 +1112,33 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "fire_drill_large",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "cordage",
+        2
+      ]
+    ],
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "fire_drill_large",
-    "result": "fire_drill_large",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
     ],
     "components": [
       [
@@ -1019,18 +1162,20 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "fish_bait",
     "result": "fish_bait",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "survival",
+    "time": "1 m",
     "book_learn": [
       [
         "mag_survival",
@@ -1052,6 +1197,12 @@
         "compendium_survival",
         0
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1111,19 +1262,16 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "fish_trap",
     "result": "fish_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
+    "difficulty": 2,
+    "time": "10 m",
     "book_learn": [
       [
         "mag_survival",
@@ -1145,6 +1293,12 @@
         "compendium_survival",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1176,25 +1330,24 @@
           25
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "fishing_rod_basic",
     "result": "fishing_rod_basic",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
+    "time": "10 m",
+    "reversible": true,
+    "autolearn": true,
+    "using": [
       [
-        "compendium_survival",
-        0
+        "cordage",
+        6
       ]
     ],
+    "tools": [],
     "components": [
       [
         [
@@ -1213,13 +1366,26 @@
         ]
       ]
     ],
-    "tools": []
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
+    ]
   },
   {
     "type": "recipe",
-    "copy-from": "flint_steel",
     "result": "flint_steel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
+    "skills_required": [
+      "fabrication",
+      3
+    ],
+    "difficulty": 4,
+    "time": "1 h",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_survival",
@@ -1234,12 +1400,14 @@
         4
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "sharp_rock",
-          1
-        ]
+        "forging_standard",
+        1
+      ],
+      [
+        "steel_tiny",
+        1
       ]
     ],
     "qualities": [
@@ -1247,17 +1415,54 @@
         "id": "HAMMER",
         "level": 3
       }
+    ],
+    "components": [
+      [
+        [
+          "sharp_rock",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "fur",
     "result": "fur",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "survival",
-    "book_learn": [
+    "difficulty": 3,
+    "time": "12 m",
+    "batch_time_factors": [
+      20,
+      10
+    ],
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 2
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ],
+    "tools": [
       [
-        "compendium_survival",
-        3
+        [
+          "surface_heat",
+          4,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1325,40 +1530,27 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "surface_heat",
-          4,
-          "LIST"
-        ]
+        "compendium_survival",
+        3
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      },
-      {
-        "id": "COOK",
-        "level": 2
-      },
-      {
-        "id": "BOIL",
-        "level": 1
-      },
-      {
-        "id": "CONTAIN",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "fur_modern",
     "result": "fur",
-    "skill_used": "survival",
     "id_suffix": "modern",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 3,
+    "time": "5 m",
+    "batch_time_factors": [
+      50,
+      5
+    ],
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_survival",
@@ -1371,6 +1563,33 @@
       [
         "compendium_survival",
         3
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 2
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          1,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1404,45 +1623,28 @@
           1
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          1,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "CHEM",
-        "level": 1
-      },
-      {
-        "id": "COOK",
-        "level": 3
-      },
-      {
-        "id": "BOIL",
-        "level": 2
-      },
-      {
-        "id": "CONTAIN",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "fur_rollmat",
     "result": "fur_rollmat",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
+    "skills_required": [
+      "tailor",
+      1
+    ],
+    "difficulty": 1,
+    "time": "20 m",
+    "reversible": true,
+    "decomp_learn": 0,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1459,24 +1661,21 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "gloves_bag",
-    "result": "gloves_bag",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
-        0
+        1
       ]
-    ],
+    ]
+  },
+  {
+    "result": "gloves_bag",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HANDS",
+    "skill_used": "survival",
+    "time": "1 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -1484,19 +1683,23 @@
           2
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "hide_bag",
-    "result": "hide_bag",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "hide_bag",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "36 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -1516,19 +1719,26 @@
           6
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "hide_tainted_bag",
-    "result": "hide_tainted_bag",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "hide_tainted_bag",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "36 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -1540,13 +1750,30 @@
           6
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "hobo_stove",
     "result": "hobo_stove",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
+    "skills_required": [
+      "fabrication",
+      1
+    ],
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "book_learn": [
       [
         "mag_survival",
@@ -1565,19 +1792,11 @@
         2
       ]
     ],
-    "components": [
-      [
-        [
-          "can_medium_unsealed",
-          1
-        ]
-      ],
-      [
-        [
-          "scrap",
-          3
-        ]
-      ]
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "tools": [
       [
@@ -1603,22 +1822,53 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "components": [
+      [
+        [
+          "can_medium_unsealed",
+          1
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "large_stomach_sealed",
     "result": "large_stomach_sealed",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "skill_used": "survival",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "45 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_survival",
-        1
+        "waterproofing",
+        2
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "water_boiling_heat",
+          4,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1655,35 +1905,51 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "water_boiling_heat",
-          4,
-          "LIST"
-        ]
+        "compendium_survival",
+        1
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "leather",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 3,
+    "time": "12 m",
+    "batch_time_factors": [
+      20,
+      10
     ],
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       },
       {
+        "id": "COOK",
+        "level": 2
+      },
+      {
         "id": "BOIL",
         "level": 1
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "leather",
-    "result": "leather",
-    "skill_used": "survival",
-    "book_learn": [
+    ],
+    "tools": [
       [
-        "compendium_survival",
-        3
+        [
+          "surface_heat",
+          4,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1751,40 +2017,27 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "surface_heat",
-          4,
-          "LIST"
-        ]
+        "compendium_survival",
+        3
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      },
-      {
-        "id": "COOK",
-        "level": 2
-      },
-      {
-        "id": "BOIL",
-        "level": 1
-      },
-      {
-        "id": "CONTAIN",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "leather_modern",
     "result": "leather",
-    "skill_used": "survival",
     "id_suffix": "modern",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 3,
+    "time": "5 m",
+    "batch_time_factors": [
+      50,
+      5
+    ],
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_survival",
@@ -1797,6 +2050,33 @@
       [
         "compendium_survival",
         3
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      },
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 2
+      },
+      {
+        "id": "CONTAIN",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          2,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1830,46 +2110,23 @@
           1
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          2,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "CHEM",
-        "level": 1
-      },
-      {
-        "id": "COOK",
-        "level": 3
-      },
-      {
-        "id": "BOIL",
-        "level": 2
-      },
-      {
-        "id": "CONTAIN",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "leather_shaving",
     "result": "leather",
-    "skill_used": "survival",
     "id_suffix": "shaving",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "6 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1879,24 +2136,21 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "legguard_paper",
-    "result": "legguard_paper",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
-        0
+        1
       ]
-    ],
+    ]
+  },
+  {
+    "result": "legguard_paper",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_LEGS",
+    "skill_used": "survival",
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -1910,17 +2164,44 @@
           10
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "lye",
-    "result": "lye",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        2
+        0
+      ]
+    ]
+  },
+  {
+    "result": "lye",
+    "type": "recipe",
+    "category": "CC_CHEM",
+    "subcategory": "CSC_CHEM_OTHER",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "skills_required": [
+      "cooking",
+      1
+    ],
+    "time": "1 h",
+    "batch_time_factors": [
+      80,
+      5
+    ],
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CHEM",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          5,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -1941,32 +2222,27 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "surface_heat",
-          5,
-          "LIST"
-        ]
+        "compendium_survival",
+        2
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CHEM",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "makeshift_hammer",
     "result": "makeshift_hammer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2002,24 +2278,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "makeshift_headwrap",
-    "result": "makeshift_headwrap",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "makeshift_headwrap",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HEAD",
+    "skill_used": "survival",
+    "time": "48 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -2035,17 +2309,30 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "makeshift_knapsack",
-    "result": "makeshift_knapsack",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
+      ]
+    ]
+  },
+  {
+    "result": "makeshift_knapsack",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "48 s",
+    "reversible": true,
+    "autolearn": true,
+    "using": [
+      [
+        "cordage",
+        1
       ]
     ],
     "components": [
@@ -2079,17 +2366,32 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "makeshift_sap",
-    "result": "makeshift_sap",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "makeshift_sap",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_BASHING",
+    "skill_used": "survival",
+    "time": "10 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
+    ],
+    "using": [
+      [
+        "sewing_standard",
+        10
       ]
     ],
     "components": [
@@ -2112,24 +2414,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "makeshift_sling",
-    "result": "makeshift_sling",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "makeshift_sling",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "48 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -2165,13 +2465,30 @@
           1
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mushroom_culture",
     "result": "mushroom_culture",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
     "skill_used": "survival",
+    "skills_required": [
+      "cooking",
+      4
+    ],
+    "difficulty": 4,
+    "time": "15 m",
+    "autolearn": true,
     "book_learn": [
       [
         "pocket_survival",
@@ -2192,6 +2509,33 @@
       [
         "compendium_survival",
         4
+      ]
+    ],
+    "batch_time_factors": [
+      50,
+      3
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          10,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -2257,36 +2601,21 @@
           3
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          10,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "COOK",
-        "level": 3
-      },
-      {
-        "id": "BOIL",
-        "level": 1
-      },
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mushroom_morel_culture",
     "result": "mushroom_morel_culture",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
     "skill_used": "survival",
+    "skills_required": [
+      "cooking",
+      5
+    ],
+    "difficulty": 6,
+    "time": "15 m",
+    "autolearn": true,
     "book_learn": [
       [
         "pocket_survival",
@@ -2307,6 +2636,33 @@
       [
         "compendium_survival",
         6
+      ]
+    ],
+    "batch_time_factors": [
+      50,
+      3
+    ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 3
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          100,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -2372,41 +2728,28 @@
           3
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          100,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "COOK",
-        "level": 3
-      },
-      {
-        "id": "BOIL",
-        "level": 1
-      },
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mutagen_jabberblood",
     "result": "mutagen_jabberblood",
-    "skill_used": "survival",
-    "book_learn": [
+    "//": "jabberwocks have a few of these pumping in them, and they can be crushed down for a lot of mutagen",
+    "byproducts": [
       [
-        "compendium_survival",
-        2
+        "jabberwock_heart_desiccated"
       ]
+    ],
+    "category": "CC_CHEM",
+    "subcategory": "CSC_CHEM_MUTAGEN",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2416,23 +2759,27 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "needle_bone",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "difficulty": 1,
+    "time": "20 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "needle_bone",
-    "result": "needle_bone",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
     ],
     "components": [
       [
@@ -2447,23 +2794,38 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "net",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
+    "skill_used": "survival",
+    "skills_required": [
+      "tailor",
+      2
+    ],
+    "difficulty": 2,
+    "time": "1 h",
+    "reversible": true,
+    "autolearn": true,
+    "using": [
+      [
+        "sewing_standard",
+        40
+      ]
+    ],
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "net",
-    "result": "net",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
     ],
     "components": [
       [
@@ -2480,18 +2842,34 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "pitch_wood",
     "result": "pitch_wood",
+    "type": "recipe",
+    "category": "CC_CHEM",
+    "subcategory": "CSC_CHEM_OTHER",
     "skill_used": "survival",
+    "difficulty": 2,
+    "skills_required": [
+      "cooking",
+      2
+    ],
+    "time": "15 m",
+    "batch_time_factors": [
+      83,
+      5
+    ],
+    "autolearn": true,
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "charges": 10,
     "book_learn": [
       [
         "recipe_arrows",
@@ -2510,6 +2888,21 @@
         2
       ]
     ],
+    "qualities": [
+      {
+        "id": "COOK",
+        "level": 2
+      }
+    ],
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
+      ]
+    ],
     "components": [
       [
         [
@@ -2521,34 +2914,18 @@
           5
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          3,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "COOK",
-        "level": 2
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "plant_fibre",
     "result": "plant_fibre",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
-    ],
+    "difficulty": 1,
+    "time": "6 m",
+    "charges": 50,
+    "autolearn": true,
     "components": [
       [
         [
@@ -2564,18 +2941,32 @@
           2
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "press_dowel",
     "result": "press_dowel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        3
-      ]
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 3,
+    "time": "30 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2623,23 +3014,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "primitive_hammer",
     "result": "primitive_hammer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2671,23 +3066,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "primitive_knife",
-    "result": "primitive_knife",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "primitive_knife",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "time": "1 h",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2736,23 +3135,36 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "primitive_shovel",
     "result": "primitive_shovel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 2,
+    "time": "1 h",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      },
+      {
+        "id": "SANDING",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2787,27 +3199,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      },
-      {
-        "id": "SANDING",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "propick_alpha",
     "result": "propick_alpha",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2839,22 +3251,28 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "rag",
-    "result": "rag",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "rag",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "3 m",
+    "autolearn": true,
+    "tools": [
+      [
+        [
+          "surface_heat",
+          3,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -2875,27 +3293,22 @@
         ]
       ]
     ],
-    "tools": [
-      [
-        [
-          "surface_heat",
-          3,
-          "LIST"
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "resin_knife",
-    "result": "resin_knife",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "resin_knife",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_PIERCING",
+    "skill_used": "survival",
+    "time": "5 m",
+    "autolearn": true,
+    "reversible": true,
     "components": [
       [
         [
@@ -2929,19 +3342,23 @@
           10
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "rope_makeshift_30",
-    "result": "rope_makeshift_30",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "rope_makeshift_30",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "7 m 30 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -2961,19 +3378,23 @@
           180
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "rope_makeshift_6",
-    "result": "rope_makeshift_6",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "rope_makeshift_6",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "7 m 30 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -2989,19 +3410,21 @@
           36
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_barley",
-    "result": "seed_barley",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_barley",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3009,19 +3432,26 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_beans",
-    "result": "seed_beans",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        2
+        0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_beans",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3029,18 +3459,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_bee_balm",
-    "result": "seed_bee_balm",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_bee_balm",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3050,23 +3493,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_blackberries",
-    "result": "seed_blackberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_blackberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3076,23 +3526,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_blueberries",
-    "result": "seed_blueberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_blueberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3102,23 +3559,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_broccoli",
-    "result": "seed_broccoli",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_broccoli",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3128,23 +3592,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_buckwheat",
-    "result": "seed_buckwheat",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_buckwheat",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3154,24 +3625,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cabbage",
-    "result": "seed_cabbage",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_cabbage",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3179,18 +3651,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cactus",
-    "result": "seed_cactus",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_cactus",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3200,23 +3685,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_carrot",
-    "result": "seed_carrot",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_carrot",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3226,23 +3718,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cattail",
-    "result": "seed_cattail",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_cattail",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3252,23 +3751,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_celery",
-    "result": "seed_celery",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_celery",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3278,24 +3784,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_chamomile",
-    "result": "seed_chamomile",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_chamomile",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3303,19 +3810,26 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_chicory",
-    "result": "seed_chicory",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_chicory",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3323,18 +3837,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_chili_pepper",
-    "result": "seed_chili_pepper",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_chili_pepper",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3344,23 +3871,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_corn",
-    "result": "seed_corn",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_corn",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3370,23 +3904,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cotton_boll",
-    "result": "seed_cotton_boll",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_cotton_boll",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3396,23 +3937,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cranberries",
-    "result": "seed_cranberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_cranberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3422,23 +3970,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_cucumber",
-    "result": "seed_cucumber",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_cucumber",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3448,23 +4003,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_dahlia",
-    "result": "seed_dahlia",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_dahlia",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3474,23 +4036,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_dogbane",
-    "result": "seed_dogbane",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_dogbane",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3500,23 +4069,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_elderberries",
-    "result": "seed_elderberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_elderberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3526,23 +4102,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_garlic",
-    "result": "seed_garlic",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_garlic",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3552,23 +4135,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_grapes",
-    "result": "seed_grapes",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_grapes",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3578,23 +4168,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_hops",
-    "result": "seed_hops",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_hops",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3604,23 +4201,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_horseradish",
-    "result": "seed_horseradish",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_horseradish",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3630,23 +4234,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_huckleberries",
-    "result": "seed_huckleberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_huckleberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3656,24 +4267,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_lentils",
-    "result": "seed_lentils",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_lentils",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3681,18 +4293,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_lettuce",
-    "result": "seed_lettuce",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_lettuce",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3702,23 +4327,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_mugwort",
-    "result": "seed_mugwort",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_mugwort",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3728,23 +4360,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_mulberries",
-    "result": "seed_mulberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_mulberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3754,23 +4393,31 @@
         ]
       ]
     ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
+    ]
+  },
+  {
+    "result": "seed_mycus_fruit",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 4,
+    "time": "5 m",
+    "//": "Todo: Lock recipe behind obtaining Mycus threshold",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_mycus_fruit",
-    "result": "seed_mycus_fruit",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        4
-      ]
     ],
     "components": [
       [
@@ -3780,24 +4427,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_oats",
-    "result": "seed_oats",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        0
+        4
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_oats",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3805,18 +4451,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_onion",
-    "result": "seed_onion",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        2
+        0
       ]
+    ]
+  },
+  {
+    "result": "seed_onion",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3826,23 +4485,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_potato_raw",
-    "result": "seed_potato_raw",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_potato_raw",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3852,23 +4518,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_pumpkin",
-    "result": "seed_pumpkin",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_pumpkin",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3878,23 +4551,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_raspberries",
-    "result": "seed_raspberries",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_raspberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3904,24 +4584,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_raw_burdock",
-    "result": "seed_raw_burdock",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_raw_burdock",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3929,19 +4610,26 @@
           4
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_raw_dandelion",
-    "result": "seed_raw_dandelion",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_raw_dandelion",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -3949,18 +4637,31 @@
           4
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_rhubarb",
-    "result": "seed_rhubarb",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_rhubarb",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3970,23 +4671,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_rose",
-    "result": "seed_rose",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_rose",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -3996,24 +4704,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_salsify_raw",
-    "result": "seed_salsify_raw",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_salsify_raw",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4021,18 +4730,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_strawberries",
-    "result": "seed_strawberries",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_strawberries",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4042,23 +4764,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_sugar_beet",
-    "result": "seed_sugar_beet",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_sugar_beet",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4068,24 +4797,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_sunflower",
-    "result": "seed_sunflower",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_sunflower",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "10 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4093,18 +4823,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_thyme",
-    "result": "seed_thyme",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_thyme",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4114,23 +4857,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_tobacco",
-    "result": "seed_tobacco",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_tobacco",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4140,23 +4890,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_tomato",
-    "result": "seed_tomato",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_tomato",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4166,23 +4923,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_veggy_wild",
-    "result": "seed_veggy_wild",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_veggy_wild",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4192,23 +4956,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_weed",
-    "result": "seed_weed",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_weed",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4218,24 +4989,23 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_wheat",
-    "result": "seed_wheat",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        0
+        2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_wheat",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4243,18 +5013,31 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_wild_herbs",
-    "result": "seed_wild_herbs",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        2
+        0
       ]
+    ]
+  },
+  {
+    "result": "seed_wild_herbs",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4264,24 +5047,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_wildcarrot",
-    "result": "seed_wildcarrot",
-    "skill_used": "survival",
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "result": "seed_wildcarrot",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4289,18 +5073,31 @@
           3
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "seed_zucchini",
-    "result": "seed_zucchini",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         2
       ]
+    ]
+  },
+  {
+    "result": "seed_zucchini",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4310,23 +5107,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "sharp_rock",
     "result": "sharp_rock",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        3
-      ]
+    "difficulty": 3,
+    "time": "1 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4336,22 +5140,30 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shelter_kit",
     "result": "shelter_kit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "survival",
-    "book_learn": [
+    "skills_required": [
+      "fabrication",
+      1
+    ],
+    "difficulty": 2,
+    "time": "50 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_survival",
-        2
+        "sewing_standard",
+        40
       ]
     ],
     "components": [
@@ -4371,18 +5183,31 @@
           20
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shelter_kit_repair",
     "result": "shelter_kit",
-    "skill_used": "survival",
     "id_suffix": "repair",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
+    "skill_used": "survival",
+    "skills_required": [
+      "tailor",
+      1
+    ],
+    "time": "20 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_survival",
-        0
+        "sewing_standard",
+        50
       ]
     ],
     "components": [
@@ -4408,19 +5233,22 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "sockmitts",
-    "result": "sockmitts",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "sockmitts",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HANDS",
+    "skill_used": "survival",
+    "time": "1 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4428,19 +5256,26 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "socks_bag",
-    "result": "socks_bag",
-    "skill_used": "survival",
+    ],
+    "flags": [
+      "BLIND_EASY",
+      "NO_RESIZE"
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "result": "socks_bag",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_FEET",
+    "skill_used": "survival",
+    "time": "1 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4448,18 +5283,28 @@
           2
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "soybean_seed",
-    "result": "soybean_seed",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
-        2
+        0
       ]
+    ]
+  },
+  {
+    "result": "soybean_seed",
+    "type": "recipe",
+    "category": "CC_FOOD",
+    "subcategory": "CSC_FOOD_SEEDS",
+    "skill_used": "survival",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4469,22 +5314,48 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "flags": [
+      "ALLOW_ROTTEN"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "stomach_sealed",
     "result": "stomach_sealed",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "skill_used": "survival",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_survival",
+        "waterproofing",
         1
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "BOIL",
+        "level": 1
+      }
+    ],
+    "tools": [
+      [
+        [
+          "water_boiling_heat",
+          3,
+          "LIST"
+        ]
       ]
     ],
     "components": [
@@ -4521,37 +5392,22 @@
         ]
       ]
     ],
-    "tools": [
-      [
-        [
-          "water_boiling_heat",
-          3,
-          "LIST"
-        ]
-      ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      },
-      {
-        "id": "BOIL",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "swag_bag",
-    "result": "swag_bag",
-    "skill_used": "survival",
     "book_learn": [
       [
         "compendium_survival",
-        0
+        1
       ]
-    ],
+    ]
+  },
+  {
+    "result": "swag_bag",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_STORAGE",
+    "skill_used": "survival",
+    "time": "36 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -4559,18 +5415,32 @@
           1
         ]
       ]
+    ],
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tarp_raincatcher",
     "result": "tarp_raincatcher",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        2
-      ]
+    "difficulty": 2,
+    "time": "45m",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4597,23 +5467,31 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_survival",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "throwing_stick",
     "result": "throwing_stick",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        1
-      ]
+    "skills_required": [
+      "fabrication",
+      1
+    ],
+    "difficulty": 1,
+    "time": "1 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4627,23 +5505,26 @@
         ]
       ]
     ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "tinder",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "survival",
+    "time": "1 m",
+    "autolearn": true,
     "qualities": [
       {
         "id": "CUT",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "tinder",
-    "result": "tinder",
-    "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
     ],
     "components": [
       [
@@ -4701,18 +5582,29 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "flags": [
+      "BLIND_EASY"
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tinderbox",
     "result": "tinderbox",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
     "skill_used": "survival",
+    "skills_required": [
+      "fabrication",
+      2
+    ],
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "book_learn": [
       [
         "mag_survival",
@@ -4726,6 +5618,12 @@
         "compendium_survival",
         2
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -4742,25 +5640,16 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "towel",
     "result": "towel",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_ARMOR_OTHER",
     "skill_used": "survival",
-    "book_learn": [
-      [
-        "compendium_survival",
-        0
-      ]
-    ],
+    "time": "4 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4778,19 +5667,23 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "wash_kit",
-    "result": "wash_kit",
-    "skill_used": "survival",
+    ],
     "book_learn": [
       [
         "compendium_survival",
         0
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "wash_kit",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "survival",
+    "reversible": true,
+    "time": "1 s",
+    "autolearn": true,
     "components": [
       [
         [
@@ -4811,6 +5704,12 @@
           "brush",
           1
         ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_survival",
+        0
       ]
     ]
   }

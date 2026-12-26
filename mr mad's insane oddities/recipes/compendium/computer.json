@@ -1,9 +1,19 @@
 [
   {
-    "type": "recipe",
-    "copy-from": "armor_carbonplate",
     "result": "armor_carbonplate",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_SUIT",
     "skill_used": "computer",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "2 h 33 m",
     "book_learn": [
       [
         "textbook_robots",
@@ -22,6 +32,12 @@
         5
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        153
+      ]
+    ],
     "components": [
       [
         [
@@ -32,10 +48,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "arrow_cf",
     "result": "arrow_cf",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_ARROWS",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since in this case you still have to forge arrowheads",
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -52,6 +78,16 @@
       [
         "compendium_computer",
         2
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ],
+      [
+        "blacksmithing_standard",
+        1
       ]
     ],
     "components": [
@@ -75,10 +111,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "aug_nato_conversion",
     "result": "aug_nato_conversion",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        4
+      ]
+    ],
+    "time": "1 h",
     "book_learn": [
       [
         "manual_rifle",
@@ -91,20 +136,6 @@
       [
         "compendium_computer",
         4
-      ]
-    ],
-    "components": [
-      [
-        [
-          "plastic_chunk",
-          8
-        ]
-      ],
-      [
-        [
-          "sheet_metal_small",
-          1
-        ]
       ]
     ],
     "tools": [
@@ -128,38 +159,85 @@
           -1
         ]
       ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          8
+        ]
+      ],
+      [
+        [
+          "sheet_metal_small",
+          1
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bag_plastic_printed",
     "result": "bag_plastic",
-    "skill_used": "computer",
+    "type": "recipe",
+    "result_mult": 10,
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "1 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          1
+        ]
+      ]
+    ],
     "book_learn": [
       [
         "compendium_computer",
         0
       ]
-    ],
-    "components": [
-      [
-        [
-          "plastic_chunk",
-          1
-        ]
-      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bag_zipper_printed",
     "result": "bag_zipper",
-    "skill_used": "computer",
+    "type": "recipe",
+    "result_mult": 10,
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
-    "book_learn": [
+    "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
       [
-        "compendium_computer",
+        "fabrication",
+        3
+      ]
+    ],
+    "autolearn": true,
+    "time": "1 m",
+    "using": [
+      [
+        "3d_printing_standard",
         1
       ]
     ],
@@ -170,17 +248,34 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bag_zipper_small_printed",
     "result": "bag_zipper_small",
-    "skill_used": "computer",
+    "type": "recipe",
+    "result_mult": 40,
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
-    "book_learn": [
+    "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
       [
-        "compendium_computer",
+        "fabrication",
+        3
+      ]
+    ],
+    "autolearn": true,
+    "time": "1 m",
+    "using": [
+      [
+        "3d_printing_standard",
         1
       ]
     ],
@@ -191,17 +286,37 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "blank_card",
     "result": "blank_card",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
     "skill_used": "computer",
-    "book_learn": [
+    "skills_required": [
       [
-        "compendium_computer",
-        8
+        "electronics",
+        5
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "utility_software_standard",
+        -1
       ]
     ],
     "components": [
@@ -235,13 +350,29 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bolt_cf",
     "result": "bolt_cf",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_ARROWS",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since in this case you still have to forge arrowheads",
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -258,6 +389,16 @@
       [
         "compendium_computer",
         2
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ],
+      [
+        "blacksmithing_standard",
+        1
       ]
     ],
     "components": [
@@ -281,15 +422,24 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "bottle_plastic_printed",
     "result": "bottle_plastic",
-    "skill_used": "computer",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
-    "book_learn": [
+    "skill_used": "computer",
+    "skills_required": [
       [
-        "compendium_computer",
-        0
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "2 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        2
       ]
     ],
     "components": [
@@ -299,18 +449,33 @@
           2
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "bottle_plastic_small_printed",
-    "result": "bottle_plastic_small",
-    "skill_used": "computer",
-    "id_suffix": "printed",
+    ],
     "book_learn": [
       [
         "compendium_computer",
         0
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "bottle_plastic_small",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
+    "id_suffix": "printed",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "1 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        1
       ]
     ],
     "components": [
@@ -320,18 +485,34 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "bottle_twoliter_printed",
     "result": "bottle_twoliter",
-    "skill_used": "computer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
-    "book_learn": [
+    "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
       [
-        "compendium_computer",
-        1
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "8 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        8
       ]
     ],
     "components": [
@@ -341,13 +522,29 @@
           8
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "broadsword_carbon",
     "result": "broadsword_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "computer",
+    "difficulty": 6,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "60 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -364,6 +561,20 @@
       [
         "compendium_computer",
         6
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        2
+      ],
+      [
+        "blacksmithing_standard",
+        8
       ]
     ],
     "components": [
@@ -376,11 +587,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "broadsword_carbon_blade",
     "result": "broadsword_carbon",
-    "skill_used": "computer",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "id_suffix": "blade",
+    "skill_used": "computer",
+    "difficulty": 6,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -397,6 +617,12 @@
       [
         "compendium_computer",
         6
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [
@@ -415,10 +641,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "c_fishspear",
     "result": "c_fishspear",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_OTHER",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since in this case you still have to forge spearheads",
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -434,6 +670,20 @@
       ],
       [
         "compendium_computer",
+        2
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        1
+      ],
+      [
+        "blacksmithing_standard",
+        2
+      ],
+      [
+        "steel_tiny",
         2
       ]
     ],
@@ -447,10 +697,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_armguard",
     "result": "carbon_armguard",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_ARMS",
     "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "33 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -467,6 +726,12 @@
       [
         "compendium_computer",
         1
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        33
       ]
     ],
     "components": [
@@ -479,10 +744,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_boots",
     "result": "carbon_boots",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_FEET",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "17 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -501,6 +775,12 @@
         2
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        17
+      ]
+    ],
     "components": [
       [
         [
@@ -511,10 +791,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_buckler",
     "result": "carbon_buckler",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_SHIELD",
     "skill_used": "computer",
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "17 m",
     "book_learn": [
       [
         "textbook_robots",
@@ -533,6 +822,12 @@
         0
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        17
+      ]
+    ],
     "components": [
       [
         [
@@ -543,10 +838,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_chestguard",
     "result": "carbon_chestguard",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_TORSO",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "1 h 11 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -565,6 +869,12 @@
         4
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        71
+      ]
+    ],
     "components": [
       [
         [
@@ -576,9 +886,28 @@
   },
   {
     "type": "recipe",
-    "copy-from": "carbon_fiber_filament",
     "result": "carbon_fiber_filament",
+    "//": "Requires advanced printer specifically, makes half its mass in product",
+    "result_mult": 5,
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ],
+      [
+        "cooking",
+        5
+      ]
+    ],
+    "time": "5 m",
+    "batch_time_factors": [
+      80,
+      4
+    ],
     "book_learn": [
       [
         "textbook_computer",
@@ -601,6 +930,14 @@
         4
       ]
     ],
+    "tools": [
+      [
+        [
+          "3d_printer_advanced",
+          5
+        ]
+      ]
+    ],
     "components": [
       [
         [
@@ -612,21 +949,22 @@
           2
         ]
       ]
-    ],
-    "tools": [
-      [
-        [
-          "3d_printer_advanced",
-          5
-        ]
-      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_gloves",
     "result": "carbon_gloves",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HANDS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "12 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -645,6 +983,12 @@
         4
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        12
+      ]
+    ],
     "components": [
       [
         [
@@ -656,9 +1000,18 @@
   },
   {
     "type": "recipe",
-    "copy-from": "carbon_grip",
     "result": "carbon_grip",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        1
+      ]
+    ],
+    "time": "45 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -681,12 +1034,10 @@
         4
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "carbon_fiber_filament",
-          30
-        ]
+        "3d_printing_standard",
+        10
       ]
     ],
     "qualities": [
@@ -694,13 +1045,31 @@
         "id": "SCREW",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          30
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_helmet",
     "result": "carbon_helmet",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HEAD",
     "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "18 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_computer",
@@ -717,6 +1086,12 @@
       [
         "compendium_computer",
         1
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        18
       ]
     ],
     "components": [
@@ -729,10 +1104,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_legguard",
     "result": "carbon_legguard",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_LEGS",
     "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "49 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -751,6 +1135,12 @@
         3
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        49
+      ]
+    ],
     "components": [
       [
         [
@@ -761,10 +1151,24 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_pistol",
     "result": "carbon_pistol",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "computer",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ],
+      [
+        "mechanics",
+        2
+      ]
+    ],
+    "//": "Increased time just to make and headspace the barrel",
+    "time": "60 m",
     "book_learn": [
       [
         "textbook_robots",
@@ -787,6 +1191,22 @@
         5
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -800,23 +1220,22 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_plate",
     "result": "carbon_plate",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -835,6 +1254,12 @@
         2
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        40
+      ]
+    ],
     "components": [
       [
         [
@@ -846,9 +1271,22 @@
   },
   {
     "type": "recipe",
-    "copy-from": "carbon_receiver",
     "result": "carbon_receiver",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "computer",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ],
+      [
+        "mechanics",
+        2
+      ]
+    ],
+    "time": "1 h",
     "book_learn": [
       [
         "textbook_computer",
@@ -871,12 +1309,10 @@
         5
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "carbon_fiber_filament",
-          50
-        ]
+        "3d_printing_standard",
+        15
       ]
     ],
     "qualities": [
@@ -888,13 +1324,35 @@
         "id": "SCREW",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_rifle",
     "result": "carbon_rifle",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "computer",
+    "difficulty": 6,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ],
+      [
+        "mechanics",
+        2
+      ]
+    ],
+    "//": "Increased time just to make and headspace the barrel",
+    "time": "1 h 30 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -916,6 +1374,22 @@
         "compendium_computer",
         6
       ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        20
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -930,23 +1404,23 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbon_shield",
     "result": "carbon_shield",
+    "type": "recipe",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_SHIELD",
     "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -965,6 +1439,12 @@
         1
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        30
+      ]
+    ],
     "components": [
       [
         [
@@ -976,9 +1456,18 @@
   },
   {
     "type": "recipe",
-    "copy-from": "carbon_stock",
     "result": "carbon_stock",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        1
+      ]
+    ],
+    "time": "45 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1001,12 +1490,10 @@
         4
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "carbon_fiber_filament",
-          25
-        ]
+        "3d_printing_standard",
+        10
       ]
     ],
     "qualities": [
@@ -1014,13 +1501,30 @@
         "id": "SCREW",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          25
+        ]
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbonfiber_boat_hull",
     "result": "carbonfiber_boat_hull",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1039,6 +1543,12 @@
         2
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
+      ]
+    ],
     "components": [
       [
         [
@@ -1049,10 +1559,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "carbonmag_223",
     "result": "carbonmag_223",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
     "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "3 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1075,6 +1594,12 @@
         3
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ]
+    ],
     "components": [
       [
         [
@@ -1085,14 +1610,24 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "cargo_aisle_carbon",
     "result": "cargo_aisle_carbon",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 4,
+    "autolearn": true,
+    "skills_required": [
       [
-        "compendium_computer",
-        4
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [
@@ -1108,17 +1643,39 @@
           50
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "cargo_rack_carbon",
     "result": "cargo_rack_carbon",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 3,
+    "skills_required": [
+      "mechanics",
+      1
+    ],
+    "autolearn": true,
+    "time": "20 m",
+    "batch_time_factors": [
+      60,
+      1
+    ],
+    "using": [
       [
-        "compendium_computer",
-        3
+        "3d_printing_standard",
+        20
+      ],
+      [
+        "rope_natural",
+        4
       ]
     ],
     "components": [
@@ -1132,17 +1689,41 @@
           6
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "cash_card",
     "result": "cash_card",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
     "skill_used": "computer",
-    "book_learn": [
+    "skills_required": [
       [
-        "compendium_computer",
-        8
+        "electronics",
+        7
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "math_software_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
       ]
     ],
     "components": [
@@ -1152,13 +1733,28 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "crossbow_carbon",
     "result": "crossbow_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "computer",
+    "difficulty": 5,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "50 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1179,6 +1775,12 @@
       [
         "compendium_computer",
         5
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        50
       ]
     ],
     "components": [
@@ -1198,14 +1800,22 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "frame_carbon",
     "result": "frame_carbon",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 2,
+    "autolearn": true,
+    "time": "20 m",
+    "batch_time_factors": [
+      60,
+      1
+    ],
+    "using": [
       [
-        "compendium_computer",
-        2
+        "3d_printing_standard",
+        30
       ]
     ],
     "components": [
@@ -1215,18 +1825,32 @@
           300
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "frame_plastic_printed",
-    "result": "frame_plastic",
-    "skill_used": "computer",
-    "id_suffix": "printed",
+    ],
     "book_learn": [
       [
         "compendium_computer",
-        1
+        2
+      ]
+    ]
+  },
+  {
+    "result": "frame_plastic",
+    "type": "recipe",
+    "id_suffix": "printed",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "autolearn": true,
+    "time": "30 m",
+    "batch_time_factors": [
+      60,
+      1
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        30
       ]
     ],
     "components": [
@@ -1236,18 +1860,34 @@
           30
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "funnel_printed",
-    "result": "funnel",
-    "skill_used": "computer",
-    "id_suffix": "printed",
+    ],
     "book_learn": [
       [
         "compendium_computer",
         1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "funnel",
+    "id_suffix": "printed",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TOOLS",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "3 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        3
       ]
     ],
     "components": [
@@ -1257,13 +1897,28 @@
           3
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "g36_stanag_adapter",
     "result": "g36_stanag_adapter",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MODS",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "time": "1 h",
     "book_learn": [
       [
         "manual_rifle",
@@ -1276,14 +1931,6 @@
       [
         "compendium_computer",
         4
-      ]
-    ],
-    "components": [
-      [
-        [
-          "plastic_chunk",
-          4
-        ]
       ]
     ],
     "tools": [
@@ -1307,52 +1954,10 @@
           -1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "gasdiscount_platinum",
-    "result": "gasdiscount_platinum",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "compendium_computer",
-        8
-      ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "blank_card",
-          1
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "glock40bigmag",
-    "result": "glock40bigmag",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "textbook_computer",
-        3
-      ],
-      [
-        "advanced_electronics",
-        3
-      ],
-      [
-        "textbook_anarch",
-        3
-      ],
-      [
-        "reference_fabrication1",
-        3
-      ],
-      [
-        "compendium_computer",
+        "3d_printing_standard",
         3
       ]
     ],
@@ -1367,9 +1972,62 @@
   },
   {
     "type": "recipe",
-    "copy-from": "glock40mag",
-    "result": "glock40mag",
+    "result": "gasdiscount_platinum",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
     "skill_used": "computer",
+    "skills_required": [
+      [
+        "electronics",
+        7
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "math_software_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ]
+  },
+  {
+    "result": "glock40bigmag",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "5 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1392,20 +2050,35 @@
         3
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ]
+    ],
     "components": [
       [
         [
           "plastic_chunk",
-          3
+          4
         ]
       ]
     ]
   },
   {
+    "result": "glock40mag",
     "type": "recipe",
-    "copy-from": "glockbigmag",
-    "result": "glockbigmag",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
     "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "3 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1426,6 +2099,63 @@
       [
         "compendium_computer",
         3
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ]
+    ],
+    "components": [
+      [
+        [
+          "plastic_chunk",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "glockbigmag",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "5 m",
+    "book_learn": [
+      [
+        "textbook_computer",
+        3
+      ],
+      [
+        "advanced_electronics",
+        3
+      ],
+      [
+        "textbook_anarch",
+        3
+      ],
+      [
+        "reference_fabrication1",
+        3
+      ],
+      [
+        "compendium_computer",
+        3
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        5
       ]
     ],
     "components": [
@@ -1438,10 +2168,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "glockmag",
     "result": "glockmag",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
     "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "3 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1464,6 +2203,12 @@
         3
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        3
+      ]
+    ],
     "components": [
       [
         [
@@ -1474,10 +2219,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "greatsword_carbon",
     "result": "greatsword_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "computer",
+    "difficulty": 8,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "90 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1496,6 +2251,20 @@
         8
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        20
+      ],
+      [
+        "steel_standard",
+        3
+      ],
+      [
+        "blacksmithing_standard",
+        12
+      ]
+    ],
     "components": [
       [
         [
@@ -1506,11 +2275,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "greatsword_carbon_blade",
     "result": "greatsword_carbon",
-    "skill_used": "computer",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "id_suffix": "blade",
+    "skill_used": "computer",
+    "difficulty": 8,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "20 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1527,6 +2305,12 @@
       [
         "compendium_computer",
         8
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        20
       ]
     ],
     "components": [
@@ -1545,15 +2329,25 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "hat_hard_printed",
     "result": "hat_hard",
-    "skill_used": "computer",
+    "type": "recipe",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_HEAD",
+    "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
       [
-        "compendium_computer",
+        "fabrication",
         2
+      ]
+    ],
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [
@@ -1563,126 +2357,253 @@
           10
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "id_industrial",
-    "result": "id_industrial",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "compendium_computer",
-        8
-      ]
     ],
-    "components": [
-      [
-        [
-          "blank_card",
-          1
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "id_military",
-    "result": "id_military",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "sa_cryptology_key",
-        10
-      ],
-      [
-        "compendium_computer",
-        8
-      ]
-    ],
-    "components": [
-      [
-        [
-          "blank_card",
-          1
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "id_science",
-    "result": "id_science",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "sa_cryptology_key",
-        10
-      ],
-      [
-        "compendium_computer",
-        8
-      ]
-    ],
-    "components": [
-      [
-        [
-          "blank_card",
-          1
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "jamadhar_carbon",
-    "result": "jamadhar_carbon",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "compendium_computer",
-        3
-      ]
-    ],
-    "components": [
-      [
-        [
-          "carbon_fiber_filament",
-          50
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "jerrycan_carbon",
-    "result": "jerrycan_carbon",
-    "skill_used": "computer",
-    "book_learn": [
-      [
-        "compendium_computer",
-        3
-      ]
-    ],
-    "components": [
-      [
-        [
-          "carbon_fiber_filament",
-          50
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "jerrycan_printed",
-    "result": "jerrycan",
-    "skill_used": "computer",
-    "id_suffix": "printed",
     "book_learn": [
       [
         "compendium_computer",
         2
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "id_industrial",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "electronics",
+        7
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "autolearn": true,
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "math_software_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        8
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "id_military",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "electronics",
+        9
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "math_software_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "id_science",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "electronics",
+        9
+      ]
+    ],
+    "difficulty": 8,
+    "time": "10 m",
+    "book_learn": [
+      [
+        "sa_cryptology_key",
+        10
+      ],
+      [
+        "compendium_computer",
+        8
+      ]
+    ],
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "math_software_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ]
+    ],
+    "components": [
+      [
+        [
+          "blank_card",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "jamadhar_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_PIERCING",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "//": "Increased time since some forging for the spearhead",
+    "time": "15 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ],
+      [
+        "steel_standard",
+        2
+      ],
+      [
+        "blacksmithing_standard",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ]
+  },
+  {
+    "result": "jerrycan_carbon",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "5 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ]
+  },
+  {
+    "result": "jerrycan",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
+    "id_suffix": "printed",
+    "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "40 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        40
       ]
     ],
     "components": [
@@ -1692,18 +2613,34 @@
           40
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "jug_plastic_printed",
-    "result": "jug_plastic",
-    "skill_used": "computer",
-    "id_suffix": "printed",
+    ],
     "book_learn": [
       [
         "compendium_computer",
-        1
+        2
+      ]
+    ]
+  },
+  {
+    "result": "jug_plastic",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
+    "id_suffix": "printed",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "15 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        15
       ]
     ],
     "components": [
@@ -1713,13 +2650,29 @@
           15
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "katar_carbon",
     "result": "katar_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "computer",
+    "difficulty": 8,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "45 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1738,24 +2691,18 @@
         8
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "carbon_fiber_filament",
-          50
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "knife_carbon",
-    "result": "knife_carbon",
-    "skill_used": "computer",
-    "book_learn": [
+        "3d_printing_standard",
+        5
+      ],
       [
-        "compendium_computer",
-        3
+        "steel_tiny",
+        6
+      ],
+      [
+        "blacksmithing_standard",
+        6
       ]
     ],
     "components": [
@@ -1768,10 +2715,58 @@
     ]
   },
   {
+    "result": "knife_carbon",
     "type": "recipe",
-    "copy-from": "mil_gps_device",
-    "result": "mil_gps_device",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_PIERCING",
     "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ],
+      [
+        "steel_tiny",
+        2
+      ],
+      [
+        "blacksmithing_standard",
+        2
+      ]
+    ],
+    "components": [
+      [
+        [
+          "carbon_fiber_filament",
+          50
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "mil_gps_device",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_TOOLS",
+    "skill_used": "computer",
+    "difficulty": 5,
+    "time": "30 m",
     "book_learn": [
       [
         "textbook_anarch",
@@ -1786,12 +2781,22 @@
         5
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "gps_device",
-          1
-        ]
+        "soldering_standard",
+        14
+      ],
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "hacking_standard",
+        -1
+      ],
+      [
+        "utility_software_standard",
+        -1
       ]
     ],
     "qualities": [
@@ -1799,17 +2804,37 @@
         "id": "SCREW",
         "level": 1
       }
+    ],
+    "components": [
+      [
+        [
+          "gps_device",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mil_scouter",
     "result": "mil_scouter",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_TOOLS",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "30 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
+    ],
+    "tools": [
       [
-        "compendium_computer",
-        1
+        [
+          "mil_gps_device",
+          -1
+        ]
       ]
     ],
     "components": [
@@ -1820,26 +2845,28 @@
         ]
       ]
     ],
-    "tools": [
+    "book_learn": [
       [
-        [
-          "mil_gps_device",
-          -1
-        ]
+        "compendium_computer",
+        1
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "nodachi_carbon",
     "result": "nodachi_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "computer",
+    "difficulty": 8,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "90 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1856,6 +2883,20 @@
       [
         "compendium_computer",
         8
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        20
+      ],
+      [
+        "steel_standard",
+        3
+      ],
+      [
+        "blacksmithing_standard",
+        12
       ]
     ],
     "components": [
@@ -1868,11 +2909,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "nodachi_carbon_blade",
     "result": "nodachi_carbon",
-    "skill_used": "computer",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "id_suffix": "blade",
+    "skill_used": "computer",
+    "difficulty": 8,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "20 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -1889,6 +2939,12 @@
       [
         "compendium_computer",
         8
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        20
       ]
     ],
     "components": [
@@ -1908,14 +2964,24 @@
   },
   {
     "type": "recipe",
-    "copy-from": "plastic_boat_hull_printed",
     "result": "plastic_boat_hull",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
       [
-        "compendium_computer",
-        3
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "30 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        30
       ]
     ],
     "components": [
@@ -1925,18 +2991,34 @@
           30
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "plastic_sheet_printed",
     "result": "plastic_sheet",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
       [
-        "compendium_computer",
+        "fabrication",
         2
+      ]
+    ],
+    "time": "20 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        20
       ]
     ],
     "components": [
@@ -1946,13 +3028,26 @@
           20
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "programmable_autopilot",
     "result": "programmable_autopilot",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
+    "skills_required": [
+      "electronics",
+      4
+    ],
+    "difficulty": 5,
+    "time": "5 h",
     "book_learn": [
       [
         "manual_electronics",
@@ -1978,6 +3073,34 @@
         "compendium_computer",
         5
       ]
+    ],
+    "using": [
+      [
+        "soldering_standard",
+        20
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 2
+      },
+      {
+        "id": "SAW_M",
+        "level": 1
+      },
+      {
+        "id": "DRILL",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -2064,40 +3187,28 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 2
-      },
-      {
-        "id": "SAW_M",
-        "level": 1
-      },
-      {
-        "id": "DRILL",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "rigid_plastic_sheet_printed",
     "result": "rigid_plastic_sheet",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
       [
-        "compendium_computer",
-        3
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "2 h 5 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        125
       ]
     ],
     "components": [
@@ -2107,18 +3218,28 @@
           125
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "rope_30_plastic_printed",
     "result": "rope_30_plastic",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_computer",
-        1
+        "3d_printing_standard",
+        30
       ]
     ],
     "components": [
@@ -2128,18 +3249,28 @@
           30
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "rope_6_plastic_printed",
-    "result": "rope_6_plastic",
-    "skill_used": "computer",
-    "id_suffix": "printed",
+    ],
     "book_learn": [
       [
         "compendium_computer",
         1
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "rope_6_plastic",
+    "id_suffix": "printed",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        6
       ]
     ],
     "components": [
@@ -2149,13 +3280,28 @@
           6
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "saiga10mag",
     "result": "saiga10mag",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "time": "5 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2178,6 +3324,12 @@
         4
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ]
+    ],
     "components": [
       [
         [
@@ -2188,10 +3340,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "saiga410mag_10rd",
     "result": "saiga410mag_10rd",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_MAGAZINES",
     "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        3
+      ]
+    ],
+    "time": "5 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2214,6 +3375,12 @@
         4
       ]
     ],
+    "using": [
+      [
+        "3d_printing_standard",
+        5
+      ]
+    ],
     "components": [
       [
         [
@@ -2224,10 +3391,13 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "sarcophagus_access_code",
     "result": "sarcophagus_access_code",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
+    "difficulty": 10,
+    "time": "1 h 20 m",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -2238,12 +3408,14 @@
         10
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "paper",
-          1
-        ]
+        "coding_standard",
+        120
+      ],
+      [
+        "hacking_standard",
+        -1
       ]
     ],
     "tools": [
@@ -2259,17 +3431,33 @@
           -1
         ]
       ]
+    ],
+    "components": [
+      [
+        [
+          "paper",
+          1
+        ]
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "satellitemap",
     "result": "satellitemap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 10,
+    "container": "usb_drive",
+    "time": "4 h",
+    "using": [
       [
-        "compendium_computer",
-        10
+        "coding_standard",
+        120
+      ],
+      [
+        "hacking_standard",
+        -1
       ]
     ],
     "components": [
@@ -2279,17 +3467,31 @@
           1
         ]
       ]
+    ],
+    "contained": true,
+    "book_learn": [
+      [
+        "compendium_computer",
+        10
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "sd_memory_card",
     "result": "sd_memory_card",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 2,
+    "time": "20 m",
+    "using": [
       [
-        "compendium_computer",
-        2
+        "coding_standard",
+        120
+      ],
+      [
+        "utility_software_standard",
+        -1
       ]
     ],
     "components": [
@@ -2299,13 +3501,28 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "sheet_carbon",
     "result": "sheet_carbon",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2322,6 +3539,12 @@
       [
         "compendium_computer",
         2
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        15
       ]
     ],
     "components": [
@@ -2335,10 +3558,20 @@
   },
   {
     "type": "recipe",
-    "copy-from": "shield_riot_printed",
     "result": "shield_riot",
-    "skill_used": "computer",
     "id_suffix": "printed",
+    "category": "CC_ARMOR",
+    "subcategory": "CSC_ARMOR_SHIELD",
+    "skill_used": "computer",
+    "difficulty": 3,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "45 m",
+    "autolearn": true,
     "book_learn": [
       [
         "textbook_computer",
@@ -2355,6 +3588,20 @@
       [
         "compendium_computer",
         3
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        45
+      ],
+      [
+        "welding_standard",
+        5
+      ],
+      [
+        "steel_tiny",
+        1
       ]
     ],
     "components": [
@@ -2367,10 +3614,19 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "software_hacking",
     "result": "software_hacking",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
+    "skills_required": [
+      "electronics",
+      6
+    ],
+    "reversible": true,
+    "difficulty": 10,
+    "contained": true,
+    "time": "6 h",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -2381,6 +3637,20 @@
         10
       ]
     ],
+    "using": [
+      [
+        "coding_standard",
+        120
+      ],
+      [
+        "utility_software_standard",
+        -1
+      ],
+      [
+        "math_software_standard",
+        -1
+      ]
+    ],
     "components": [
       [
         [
@@ -2395,10 +3665,21 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "software_math",
     "result": "software_math",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
+    "reversible": true,
+    "contained": true,
+    "difficulty": 8,
+    "autolearn": true,
+    "//": "weird to use cooking here, but it represents science skill",
+    "skills_required": [
+      "cooking",
+      8
+    ],
+    "time": "6 h",
     "book_learn": [
       [
         "reference_cooking",
@@ -2409,6 +3690,12 @@
         8
       ]
     ],
+    "using": [
+      [
+        "coding_standard",
+        120
+      ]
+    ],
     "components": [
       [
         [
@@ -2423,10 +3710,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "software_medical",
     "result": "software_medical",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
+    "skills_required": [
+      "firstaid",
+      8
+    ],
+    "reversible": true,
+    "contained": true,
+    "difficulty": 6,
+    "autolearn": true,
+    "time": "6 h",
     "book_learn": [
       [
         "reference_firstaid1",
@@ -2437,28 +3734,14 @@
         6
       ]
     ],
-    "components": [
+    "using": [
       [
-        [
-          "usb_drive",
-          1
-        ],
-        [
-          "sd_memory_card",
-          1
-        ]
-      ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "software_useless",
-    "result": "software_useless",
-    "skill_used": "computer",
-    "book_learn": [
+        "coding_standard",
+        120
+      ],
       [
-        "compendium_computer",
-        3
+        "math_software_standard",
+        -1
       ]
     ],
     "components": [
@@ -2475,34 +3758,107 @@
     ]
   },
   {
+    "result": "software_useless",
+    "//": "intended as an XP/practice recipe",
     "type": "recipe",
-    "copy-from": "software_utility",
-    "result": "software_utility",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_OTHER",
     "skill_used": "computer",
+    "reversible": true,
+    "contained": true,
+    "difficulty": 3,
+    "autolearn": true,
+    "time": "1 h",
+    "using": [
+      [
+        "coding_standard",
+        120
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ],
+        [
+          "sd_memory_card",
+          1
+        ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        3
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "software_utility",
+    "category": "CC_ELECTRONIC",
+    "subcategory": "CSC_ELECTRONIC_OTHER",
+    "skill_used": "computer",
+    "skills_required": [
+      [
+        "electronics",
+        3
+      ]
+    ],
+    "difficulty": 5,
+    "time": "6 h",
+    "autolearn": true,
+    "contained": true,
+    "using": [
+      [
+        "coding_standard",
+        120
+      ]
+    ],
+    "components": [
+      [
+        [
+          "usb_drive",
+          1
+        ]
+      ]
+    ],
     "book_learn": [
       [
         "compendium_computer",
         5
       ]
-    ],
-    "components": [
-      [
-        [
-          "usb_drive",
-          1
-        ]
-      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "spear_carbon",
     "result": "spear_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_PIERCING",
     "skill_used": "computer",
-    "book_learn": [
+    "difficulty": 6,
+    "skills_required": [
       [
-        "compendium_computer",
-        6
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "45 m",
+    "using": [
+      [
+        "3d_printing_standard",
+        10
+      ],
+      [
+        "steel_tiny",
+        2
+      ],
+      [
+        "blacksmithing_standard",
+        2
       ]
     ],
     "components": [
@@ -2512,17 +3868,27 @@
           100
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        6
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "string_36_plastic_printed",
     "result": "string_36_plastic",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_computer",
+        "3d_printing_standard",
         1
       ]
     ],
@@ -2533,17 +3899,28 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "string_6_plastic_printed",
     "result": "string_6_plastic",
-    "skill_used": "computer",
     "id_suffix": "printed",
-    "book_learn": [
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_MATERIALS",
+    "skill_used": "computer",
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
+    "charges": 2,
+    "using": [
       [
-        "compendium_computer",
+        "3d_printing_standard",
         1
       ]
     ],
@@ -2554,13 +3931,29 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        1
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "sword_carbon",
     "result": "sword_carbon",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "skill_used": "computer",
+    "difficulty": 6,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "//": "Increased time since some forging incorporated into material for the edge",
+    "time": "60 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2577,6 +3970,20 @@
       [
         "compendium_computer",
         6
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
+      ],
+      [
+        "steel_standard",
+        1
+      ],
+      [
+        "blacksmithing_standard",
+        4
       ]
     ],
     "components": [
@@ -2589,11 +3996,20 @@
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "sword_carbon_blade",
     "result": "sword_carbon",
-    "skill_used": "computer",
+    "type": "recipe",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_CUTTING",
     "id_suffix": "blade",
+    "skill_used": "computer",
+    "difficulty": 6,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2610,6 +4026,12 @@
       [
         "compendium_computer",
         6
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [
@@ -2629,10 +4051,20 @@
   },
   {
     "type": "recipe",
-    "copy-from": "tonfa_printed",
     "result": "tonfa",
-    "skill_used": "computer",
     "id_suffix": "printed",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_BASHING",
+    "skill_used": "computer",
+    "difficulty": 4,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "autolearn": true,
+    "time": "10 m",
     "book_learn": [
       [
         "recipe_melee",
@@ -2641,6 +4073,12 @@
       [
         "compendium_computer",
         4
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [
@@ -2654,14 +4092,24 @@
   },
   {
     "type": "recipe",
-    "copy-from": "trash_can_empty_printed",
     "result": "trash_can_empty",
-    "skill_used": "computer",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_CONTAINERS",
     "id_suffix": "printed",
-    "book_learn": [
+    "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
       [
-        "compendium_computer",
+        "fabrication",
         2
+      ]
+    ],
+    "time": "20 m",
+    "autolearn": true,
+    "using": [
+      [
+        "3d_printing_standard",
+        20
       ]
     ],
     "components": [
@@ -2671,13 +4119,28 @@
           20
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_computer",
+        2
+      ]
     ]
   },
   {
-    "type": "recipe",
-    "copy-from": "wing_carbon_item",
     "result": "wing_carbon_item",
+    "type": "recipe",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_VEHICLE",
     "skill_used": "computer",
+    "difficulty": 2,
+    "skills_required": [
+      [
+        "fabrication",
+        2
+      ]
+    ],
+    "time": "10 m",
     "book_learn": [
       [
         "textbook_computer",
@@ -2694,6 +4157,12 @@
       [
         "compendium_computer",
         2
+      ]
+    ],
+    "using": [
+      [
+        "3d_printing_standard",
+        10
       ]
     ],
     "components": [

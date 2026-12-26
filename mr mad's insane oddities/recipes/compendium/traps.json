@@ -1,9 +1,29 @@
 [
   {
     "type": "recipe",
-    "copy-from": "beartrap",
     "result": "beartrap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      3
+    ],
+    "difficulty": 3,
+    "time": "2 h",
+    "reversible": true,
+    "decomp_learn": 2,
+    "autolearn": true,
+    "using": [
+      [
+        "blacksmithing_standard",
+        3
+      ],
+      [
+        "steel_standard",
+        11
+      ]
+    ],
     "book_learn": [
       [
         "mag_traps",
@@ -26,6 +46,12 @@
         3
       ]
     ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -33,19 +59,22 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "blade_trap",
     "result": "blade_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      3
+    ],
+    "difficulty": 4,
+    "time": "8 m",
+    "reversible": true,
+    "decomp_learn": 3,
     "book_learn": [
       [
         "manual_mechanics",
@@ -68,6 +97,12 @@
         4
       ]
     ],
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
+    ],
     "components": [
       [
         [
@@ -87,24 +122,22 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "board_trap",
     "result": "board_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        0
-      ]
+    "time": "2 m 30 s",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -131,24 +164,28 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "board_trap_use_nailboards",
-    "result": "board_trap",
-    "skill_used": "traps",
-    "id_suffix": "use_nailboards",
     "book_learn": [
       [
         "compendium_traps",
         0
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "board_trap",
+    "id_suffix": "use_nailboards",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "time": "15 s",
+    "reversible": true,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -165,19 +202,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "boobytrap_closed_cans_such_as_drinks",
     "result": "boobytrap",
-    "skill_used": "traps",
     "id_suffix": "closed_cans_such_as_drinks",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "difficulty": 3,
+    "time": "5 m",
     "book_learn": [
       [
         "manual_traps_mil",
@@ -187,6 +227,12 @@
         "compendium_traps",
         3
       ]
+    ],
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -219,25 +265,21 @@
           1
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "can_alarm_trap",
     "result": "can_alarm_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        2
-      ]
+    "skills_required": [
+      "survival",
+      2
     ],
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -277,19 +319,29 @@
           4
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "crossbow_trap",
     "result": "crossbow_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        3
-      ]
+    "skills_required": [
+      "mechanics",
+      1
     ],
+    "difficulty": 3,
+    "time": "4 m 30 s",
+    "reversible": true,
+    "decomp_learn": 2,
+    "autolearn": true,
     "components": [
       [
         [
@@ -313,18 +365,34 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "emp_trap",
     "result": "emp_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        5
-      ]
+    "skills_required": [
+      "electronics",
+      3
+    ],
+    "difficulty": 5,
+    "time": "30 m",
+    "reversible": true,
+    "decomp_learn": 5,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -402,24 +470,22 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        5
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "glass_shard_trap",
     "result": "glass_shard_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        0
-      ]
-    ],
+    "time": "1 s",
+    "reversible": true,
+    "autolearn": true,
     "components": [
       [
         [
@@ -427,13 +493,27 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        0
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "landmine",
     "result": "landmine",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      3
+    ],
+    "difficulty": 5,
+    "time": "10 m",
+    "reversible": true,
     "book_learn": [
       [
         "manual_traps_mil",
@@ -443,6 +523,12 @@
         "compendium_traps",
         5
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -544,25 +630,29 @@
           1
         ]
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "manhack_hatch",
+    "id_suffix": "from_manhack",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "skills_required": [
+      "electronics",
+      2
     ],
+    "difficulty": 3,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 3,
+    "autolearn": true,
     "qualities": [
       {
         "id": "SCREW",
         "level": 1
       }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "manhack_hatch_from_manhack",
-    "result": "manhack_hatch",
-    "skill_used": "traps",
-    "id_suffix": "from_manhack",
-    "book_learn": [
-      [
-        "compendium_traps",
-        3
-      ]
     ],
     "components": [
       [
@@ -584,18 +674,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "mine_incendiary",
     "result": "mine_incendiary",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      3
+    ],
+    "difficulty": 4,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 4,
     "book_learn": [
       [
         "manual_traps_mil",
@@ -605,6 +704,12 @@
         "compendium_traps",
         4
       ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -634,25 +739,23 @@
           "LIST"
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shotgun_trap",
     "result": "shotgun_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        4
-      ]
+    "skills_required": [
+      "mechanics",
+      1
     ],
+    "difficulty": 4,
+    "time": "5 m",
+    "reversible": true,
+    "decomp_learn": 3,
+    "autolearn": true,
     "components": [
       [
         [
@@ -680,19 +783,29 @@
           2
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "shotgun_trap_single",
     "result": "shotgun_trap_single",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        3
-      ]
+    "skills_required": [
+      "mechanics",
+      1
     ],
+    "difficulty": 3,
+    "time": "5 m",
+    "reversible": true,
+    "decomp_learn": 2,
+    "autolearn": true,
     "components": [
       [
         [
@@ -720,18 +833,38 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "snare_spear",
-    "result": "snare_spear",
-    "skill_used": "traps",
+    ],
     "book_learn": [
       [
         "compendium_traps",
         3
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "snare_spear",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      2
+    ],
+    "difficulty": 3,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 3,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "HAMMER",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -765,27 +898,37 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      },
-      {
-        "id": "HAMMER",
-        "level": 1
-      }
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "sprinkler_trap",
-    "result": "sprinkler_trap",
-    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
         3
       ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "sprinkler_trap",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "skills_required": [
+      "mechanics",
+      2
+    ],
+    "difficulty": 3,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 3,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "WRENCH",
+        "level": 1
+      },
+      {
+        "id": "CUT",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -811,22 +954,27 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "WRENCH",
-        "level": 1
-      },
-      {
-        "id": "CUT",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "telepad",
     "result": "telepad",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
+    "skills_required": [
+      "electronics",
+      8
+    ],
+    "difficulty": 5,
+    "time": "4 m 30 s",
+    "reversible": true,
+    "decomp_learn": 5,
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -836,6 +984,22 @@
         "compendium_traps",
         5
       ]
+    ],
+    "using": [
+      [
+        "soldering_standard",
+        16
+      ]
+    ],
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      },
+      {
+        "id": "WRENCH",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -862,28 +1026,32 @@
           3
         ]
       ]
-    ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      },
-      {
-        "id": "WRENCH",
-        "level": 1
-      }
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tesla_wire",
     "result": "tesla_wire",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        4
-      ]
+    "skills_required": [
+      "electronics",
+      3
+    ],
+    "difficulty": 4,
+    "time": "10 m",
+    "reversible": true,
+    "decomp_learn": 4,
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "CUT",
+        "level": 1
+      },
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -919,25 +1087,25 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "CUT",
-        "level": 1
-      },
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        4
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tripwire",
     "result": "tripwire",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
+    "difficulty": 1,
+    "time": "30 s",
+    "autolearn": true,
+    "using": [
       [
-        "compendium_traps",
+        "cordage",
         1
       ]
     ],
@@ -949,19 +1117,23 @@
           "LIST"
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        1
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tripwire_acid",
     "result": "tripwire_acid",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        2
-      ]
-    ],
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -989,19 +1161,23 @@
           1
         ]
       ]
-    ]
-  },
-  {
-    "type": "recipe",
-    "copy-from": "tripwire_incendiary",
-    "result": "tripwire_incendiary",
-    "skill_used": "traps",
+    ],
     "book_learn": [
       [
         "compendium_traps",
         2
       ]
-    ],
+    ]
+  },
+  {
+    "type": "recipe",
+    "result": "tripwire_incendiary",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
+    "skill_used": "traps",
+    "difficulty": 2,
+    "time": "5 m",
+    "autolearn": true,
     "components": [
       [
         [
@@ -1023,18 +1199,28 @@
           1
         ]
       ]
+    ],
+    "book_learn": [
+      [
+        "compendium_traps",
+        2
+      ]
     ]
   },
   {
     "type": "recipe",
-    "copy-from": "tripwire_shock",
     "result": "tripwire_shock",
+    "category": "CC_OTHER",
+    "subcategory": "CSC_OTHER_TRAPS",
     "skill_used": "traps",
-    "book_learn": [
-      [
-        "compendium_traps",
-        3
-      ]
+    "difficulty": 3,
+    "time": "10 m",
+    "autolearn": true,
+    "qualities": [
+      {
+        "id": "SCREW",
+        "level": 1
+      }
     ],
     "components": [
       [
@@ -1060,11 +1246,11 @@
         ]
       ]
     ],
-    "qualities": [
-      {
-        "id": "SCREW",
-        "level": 1
-      }
+    "book_learn": [
+      [
+        "compendium_traps",
+        3
+      ]
     ]
   }
 ]

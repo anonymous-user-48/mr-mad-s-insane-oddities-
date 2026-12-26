@@ -1,15 +1,14 @@
 [
   {
     "type": "recipe",
-    "copy-from": "m320",
     "result": "m320",
+    "category": "CC_WEAPON",
+    "subcategory": "CSC_WEAPON_RANGED",
     "skill_used": "launcher",
-    "book_learn": [
-      [
-        "compendium_launcher",
-        0
-      ]
-    ],
+    "time": "5 m",
+    "reversible": true,
+    "autolearn": true,
+    "decomp_learn": 0,
     "components": [
       [
         [
@@ -26,6 +25,12 @@
           "ugl_buttstock",
           1
         ]
+      ]
+    ],
+    "book_learn": [
+      [
+        "compendium_launcher",
+        0
       ]
     ]
   }
