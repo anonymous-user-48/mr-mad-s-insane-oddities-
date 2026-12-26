@@ -1966,7 +1966,7 @@
     "name": {
       "str": "Freezeban / Brimstone Coating"
     },
-    "description": "A temperature-regulating coating under your skin widens your comfort range by 10 degrees against both cold and heat.  Passive and always on; it does not make you immune to fire.",
+    "description": "A temperature-regulating coating under your skin widens your comfort range against both cold and heat.  Passive and always on; it does not make you immune to fire.",
     "occupied_bodyparts": [
       [
         "torso",
@@ -1998,11 +1998,11 @@
         "values": [
           {
             "value": "BODYTEMP_MIN",
-            "add": -10
+            "add": -375
           },
           {
             "value": "BODYTEMP_MAX",
-            "add": 10
+            "add": 375
           }
         ]
       }
@@ -2016,7 +2016,7 @@
       "str": "Freezeban / Brimstone Coating CBM"
     },
     "looks_like": "bio_int_enhancer",
-    "description": "A temperature-regulating coating under your skin widens your comfort range by 10 degrees against both cold and heat.  Passive and always on; it does not make you immune to fire.",
+    "description": "A temperature-regulating coating under your skin widens your comfort range against both cold and heat.  Passive and always on; it does not make you immune to fire.",
     "price": "3500 USD",
     "weight": "400 g",
     "difficulty": 5
