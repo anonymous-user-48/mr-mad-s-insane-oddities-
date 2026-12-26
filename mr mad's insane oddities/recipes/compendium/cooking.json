@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "NBC_seal",
     "result": "NBC_seal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -74,6 +75,7 @@
     "type": "recipe",
     "copy-from": "V8",
     "result": "V8",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -127,6 +129,7 @@
     "type": "recipe",
     "copy-from": "V8_jarred",
     "result": "V8",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -216,6 +219,7 @@
     "type": "recipe",
     "copy-from": "acetylene",
     "result": "acetylene",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -269,6 +273,7 @@
     "type": "recipe",
     "copy-from": "acid",
     "result": "acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -307,6 +312,7 @@
     "type": "recipe",
     "copy-from": "acorn_roasted",
     "result": "acorn_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -341,6 +347,7 @@
     "type": "recipe",
     "copy-from": "acorns_cooked",
     "result": "acorns_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -399,6 +406,7 @@
     "type": "recipe",
     "copy-from": "acorns_cooked_food_processor",
     "result": "acorns_cooked",
+    "skill_used": "cooking",
     "id_suffix": "food_processor",
     "book_learn": [
       [
@@ -454,6 +462,7 @@
     "type": "recipe",
     "copy-from": "acorns_cooked_mortar",
     "result": "acorns_cooked",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -509,6 +518,7 @@
     "type": "recipe",
     "copy-from": "adrenaline_injector",
     "result": "adrenaline_injector",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -611,6 +621,7 @@
     "type": "recipe",
     "copy-from": "almond_milk",
     "result": "almond_milk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -656,6 +667,7 @@
     "type": "recipe",
     "copy-from": "almond_milk_mortar",
     "result": "almond_milk",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -702,6 +714,7 @@
     "type": "recipe",
     "copy-from": "almond_roasted",
     "result": "almond_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -736,6 +749,7 @@
     "type": "recipe",
     "copy-from": "ammonia",
     "result": "ammonia",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -810,6 +824,7 @@
     "type": "recipe",
     "copy-from": "animal_blood_concentrate",
     "result": "animal_blood_concentrate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -854,6 +869,7 @@
     "type": "recipe",
     "copy-from": "antifungal",
     "result": "antifungal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -944,6 +960,7 @@
     "type": "recipe",
     "copy-from": "antiparasitic",
     "result": "antiparasitic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -1048,6 +1065,7 @@
     "type": "recipe",
     "copy-from": "apple_canned",
     "result": "apple_canned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -1131,6 +1149,7 @@
     "type": "recipe",
     "copy-from": "apple_canned_jarred",
     "result": "apple_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -1201,6 +1220,7 @@
     "type": "recipe",
     "copy-from": "apple_canned_jarred_3l",
     "result": "apple_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -1267,6 +1287,7 @@
     "type": "recipe",
     "copy-from": "apple_cider",
     "result": "apple_cider",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1308,6 +1329,7 @@
     "type": "recipe",
     "copy-from": "apple_cider_canned",
     "result": "apple_cider",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -1383,6 +1405,7 @@
     "type": "recipe",
     "copy-from": "apple_cider_jarred",
     "result": "apple_cider",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -1462,6 +1485,7 @@
     "type": "recipe",
     "copy-from": "apple_cider_jarred_3l",
     "result": "apple_cider",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -1541,6 +1565,7 @@
     "type": "recipe",
     "copy-from": "apple_sugar_vacuum_packed",
     "result": "apple_sugar",
+    "skill_used": "cooking",
     "id_suffix": "vacuum_packed",
     "book_learn": [
       [
@@ -1607,6 +1632,7 @@
     "type": "recipe",
     "copy-from": "armor_blarmor",
     "result": "armor_blarmor",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1660,6 +1686,7 @@
     "type": "recipe",
     "copy-from": "aspirin",
     "result": "aspirin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -1734,6 +1761,7 @@
     "type": "recipe",
     "copy-from": "assorted_bugs_fried",
     "result": "assorted_bugs_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1775,6 +1803,7 @@
     "type": "recipe",
     "copy-from": "atomic_coffee",
     "result": "atomic_coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1812,6 +1841,7 @@
     "type": "recipe",
     "copy-from": "atomic_coffee_sweetened",
     "result": "atomic_coffee_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1856,6 +1886,7 @@
     "type": "recipe",
     "copy-from": "atomic_coffee_sweetened_syrupy",
     "result": "atomic_coffee_sweetened",
+    "skill_used": "cooking",
     "id_suffix": "syrupy",
     "book_learn": [
       [
@@ -1894,6 +1925,7 @@
     "type": "recipe",
     "copy-from": "bandages_makeshift_bleached",
     "result": "bandages_makeshift_bleached",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1929,6 +1961,7 @@
     "type": "recipe",
     "copy-from": "bandages_makeshift_boiled",
     "result": "bandages_makeshift_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -1973,6 +2006,7 @@
     "type": "recipe",
     "copy-from": "beans_cooked",
     "result": "beans_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -2025,6 +2059,7 @@
     "type": "recipe",
     "copy-from": "beansnrice",
     "result": "beansnrice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -2087,6 +2122,7 @@
     "type": "recipe",
     "copy-from": "bee_balm_tea",
     "result": "bee_balm_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -2131,6 +2167,7 @@
     "type": "recipe",
     "copy-from": "beet_syrup",
     "result": "beet_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -2179,6 +2216,7 @@
     "type": "recipe",
     "copy-from": "bfipowder",
     "result": "bfipowder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_firstaid",
@@ -2259,6 +2297,7 @@
     "type": "recipe",
     "copy-from": "bibimbap",
     "result": "bibimbap",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -2393,6 +2432,7 @@
     "type": "recipe",
     "copy-from": "bibimbap_simple",
     "result": "bibimbap_simple",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -2467,6 +2507,7 @@
     "type": "recipe",
     "copy-from": "biodiesel",
     "result": "biodiesel",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -2589,6 +2630,7 @@
     "type": "recipe",
     "copy-from": "biodiesel_gallon",
     "result": "biodiesel",
+    "skill_used": "cooking",
     "id_suffix": "gallon",
     "book_learn": [
       [
@@ -2713,6 +2755,7 @@
     "type": "recipe",
     "copy-from": "biomaterial",
     "result": "biomaterial",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -2783,6 +2826,7 @@
     "type": "recipe",
     "copy-from": "birdfood",
     "result": "birdfood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3078,6 +3122,7 @@
     "type": "recipe",
     "copy-from": "birria",
     "result": "birria",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -3187,6 +3232,7 @@
     "type": "recipe",
     "copy-from": "biscuit",
     "result": "biscuit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3245,6 +3291,7 @@
     "type": "recipe",
     "copy-from": "bleach",
     "result": "bleach",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -3298,6 +3345,7 @@
     "type": "recipe",
     "copy-from": "blood_concentrate",
     "result": "blood_concentrate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3342,6 +3390,7 @@
     "type": "recipe",
     "copy-from": "blood_tainted_concentrate",
     "result": "blood_tainted_concentrate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3386,6 +3435,7 @@
     "type": "recipe",
     "copy-from": "boiled_egg",
     "result": "boiled_egg",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3431,6 +3481,7 @@
     "type": "recipe",
     "copy-from": "boiled_egg_condiment",
     "result": "boiled_egg_condiment",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3461,6 +3512,7 @@
     "type": "recipe",
     "copy-from": "bologna",
     "result": "bologna",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3521,6 +3573,7 @@
     "type": "recipe",
     "copy-from": "bonemeal_tablet",
     "result": "bonemeal_tablet",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -3579,6 +3632,7 @@
     "type": "recipe",
     "copy-from": "bossam",
     "result": "bossam",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3636,6 +3690,7 @@
     "type": "recipe",
     "copy-from": "brain_cooked",
     "result": "brain_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -3670,6 +3725,7 @@
     "type": "recipe",
     "copy-from": "brandy",
     "result": "brandy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -3722,6 +3778,7 @@
     "type": "recipe",
     "copy-from": "bratwurst_sausage",
     "result": "bratwurst_sausage",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -3829,6 +3886,7 @@
     "type": "recipe",
     "copy-from": "bread",
     "result": "bread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -3899,6 +3957,7 @@
     "type": "recipe",
     "copy-from": "bread_garlic",
     "result": "bread_garlic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -4000,6 +4059,7 @@
     "type": "recipe",
     "copy-from": "brew_burdock_wine",
     "result": "brew_burdock_wine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4087,6 +4147,7 @@
     "type": "recipe",
     "copy-from": "brew_dandelion_wine",
     "result": "brew_dandelion_wine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4174,6 +4235,7 @@
     "type": "recipe",
     "copy-from": "brew_fruit_wine",
     "result": "brew_fruit_wine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4241,6 +4303,7 @@
     "type": "recipe",
     "copy-from": "brew_gin",
     "result": "brew_gin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -4307,6 +4370,7 @@
     "type": "recipe",
     "copy-from": "brew_hb_beer",
     "result": "brew_hb_beer",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4375,6 +4439,7 @@
     "type": "recipe",
     "copy-from": "brew_mead",
     "result": "brew_mead",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4426,6 +4491,7 @@
     "type": "recipe",
     "copy-from": "brew_moonshine",
     "result": "brew_moonshine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -4498,6 +4564,7 @@
     "type": "recipe",
     "copy-from": "brew_mycus_wine",
     "result": "brew_mycus_wine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -4548,6 +4615,7 @@
     "type": "recipe",
     "copy-from": "brew_pine_wine",
     "result": "brew_pine_wine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4635,6 +4703,7 @@
     "type": "recipe",
     "copy-from": "brew_rum",
     "result": "brew_rum",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -4697,6 +4766,7 @@
     "type": "recipe",
     "copy-from": "brew_sake",
     "result": "brew_sake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -4776,6 +4846,7 @@
     "type": "recipe",
     "copy-from": "brew_vinegar",
     "result": "brew_vinegar",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -4840,6 +4911,7 @@
     "type": "recipe",
     "copy-from": "brew_vodka",
     "result": "brew_vodka",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -4930,6 +5002,7 @@
     "type": "recipe",
     "copy-from": "brew_whiskey",
     "result": "brew_whiskey",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -5014,6 +5087,7 @@
     "type": "recipe",
     "copy-from": "brioche",
     "result": "brioche",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -5103,6 +5177,7 @@
     "type": "recipe",
     "copy-from": "broth",
     "result": "broth",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -5141,6 +5216,7 @@
     "type": "recipe",
     "copy-from": "broth_bone",
     "result": "broth_bone",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -5186,6 +5262,7 @@
     "type": "recipe",
     "copy-from": "broth_bone_canned",
     "result": "broth_bone",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -5265,6 +5342,7 @@
     "type": "recipe",
     "copy-from": "broth_bone_jarred",
     "result": "broth_bone",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -5330,6 +5408,7 @@
     "type": "recipe",
     "copy-from": "broth_bone_jarred_3l",
     "result": "broth_bone",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -5395,6 +5474,7 @@
     "type": "recipe",
     "copy-from": "broth_canned",
     "result": "broth",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -5468,6 +5548,7 @@
     "type": "recipe",
     "copy-from": "broth_jarred",
     "result": "broth",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -5527,6 +5608,7 @@
     "type": "recipe",
     "copy-from": "broth_jarred_3l",
     "result": "broth",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -5586,6 +5668,7 @@
     "type": "recipe",
     "copy-from": "broth_peptone",
     "result": "broth",
+    "skill_used": "cooking",
     "id_suffix": "peptone",
     "book_learn": [
       [
@@ -5631,6 +5714,7 @@
     "type": "recipe",
     "copy-from": "brownie",
     "result": "brownie",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -5722,6 +5806,7 @@
     "type": "recipe",
     "copy-from": "brownie_weed",
     "result": "brownie_weed",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -5819,6 +5904,7 @@
     "type": "recipe",
     "copy-from": "buchimgae_veggy",
     "result": "buchimgae_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -5902,6 +5988,7 @@
     "type": "recipe",
     "copy-from": "buckwheat_cooked",
     "result": "buckwheat_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -5946,6 +6033,7 @@
     "type": "recipe",
     "copy-from": "budget_insuls",
     "result": "budget_insuls",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -5977,6 +6065,7 @@
     "type": "recipe",
     "copy-from": "burdock_cooked",
     "result": "burdock_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -6054,6 +6143,7 @@
     "type": "recipe",
     "copy-from": "burdock_fried",
     "result": "burdock_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -6135,6 +6225,7 @@
     "type": "recipe",
     "copy-from": "butter",
     "result": "butter",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -6178,6 +6269,7 @@
     "type": "recipe",
     "copy-from": "butter_jar_method",
     "result": "butter",
+    "skill_used": "cooking",
     "id_suffix": "jar_method",
     "book_learn": [
       [
@@ -6225,6 +6317,7 @@
     "type": "recipe",
     "copy-from": "c_hydrogen_gas",
     "result": "c_hydrogen_gas",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -6294,6 +6387,7 @@
     "type": "recipe",
     "copy-from": "c_hydrogen_gas_from_bugs",
     "result": "c_hydrogen_gas",
+    "skill_used": "cooking",
     "id_suffix": "from_bugs",
     "book_learn": [
       [
@@ -6344,6 +6438,7 @@
     "type": "recipe",
     "copy-from": "cacao_nibs",
     "result": "cacao_nibs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -6372,6 +6467,7 @@
     "type": "recipe",
     "copy-from": "cake2",
     "result": "cake2",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -6461,6 +6557,7 @@
     "type": "recipe",
     "copy-from": "can_beans",
     "result": "can_beans",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -6547,6 +6644,7 @@
     "type": "recipe",
     "copy-from": "can_beans_jarred",
     "result": "can_beans",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -6624,6 +6722,7 @@
     "type": "recipe",
     "copy-from": "can_beans_jarred_3l",
     "result": "can_beans",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -6701,6 +6800,7 @@
     "type": "recipe",
     "copy-from": "can_chowder",
     "result": "can_chowder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -6796,6 +6896,7 @@
     "type": "recipe",
     "copy-from": "can_coconut",
     "result": "can_coconut",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -6843,6 +6944,7 @@
     "type": "recipe",
     "copy-from": "can_tomato",
     "result": "can_tomato",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -6929,6 +7031,7 @@
     "type": "recipe",
     "copy-from": "can_tomato_jarred",
     "result": "can_tomato",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -7002,6 +7105,7 @@
     "type": "recipe",
     "copy-from": "can_tomato_jarred_3l",
     "result": "can_tomato",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -7075,6 +7179,7 @@
     "type": "recipe",
     "copy-from": "canned_liver",
     "result": "canned_liver",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -7161,6 +7266,7 @@
     "type": "recipe",
     "copy-from": "canned_liver_jarred",
     "result": "canned_liver",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -7230,6 +7336,7 @@
     "type": "recipe",
     "copy-from": "catfood",
     "result": "catfood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -7293,6 +7400,7 @@
     "type": "recipe",
     "copy-from": "catfood_canned",
     "result": "catfood",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -7391,6 +7499,7 @@
     "type": "recipe",
     "copy-from": "catfood_jarred",
     "result": "catfood",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -7471,6 +7580,7 @@
     "type": "recipe",
     "copy-from": "catfood_jarred_3l",
     "result": "catfood",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -7551,6 +7661,7 @@
     "type": "recipe",
     "copy-from": "cattlefodder",
     "result": "cattlefodder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -7610,6 +7721,7 @@
     "type": "recipe",
     "copy-from": "chai_tea",
     "result": "chai_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -7699,6 +7811,7 @@
     "type": "recipe",
     "copy-from": "chamomile_tea",
     "result": "chamomile_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -7767,6 +7880,7 @@
     "type": "recipe",
     "copy-from": "chaw",
     "result": "chaw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -7840,6 +7954,7 @@
     "type": "recipe",
     "copy-from": "cheese_fresh",
     "result": "cheese_fresh",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -7961,6 +8076,7 @@
     "type": "recipe",
     "copy-from": "cheese_fries",
     "result": "cheese_fries",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -8006,6 +8122,7 @@
     "type": "recipe",
     "copy-from": "cheese_hard",
     "result": "cheese_hard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -8051,6 +8168,7 @@
     "type": "recipe",
     "copy-from": "cheeseburger",
     "result": "cheeseburger",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -8176,6 +8294,7 @@
     "type": "recipe",
     "copy-from": "chem_acetic_acid",
     "result": "chem_acetic_acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -8210,6 +8329,7 @@
     "type": "recipe",
     "copy-from": "chem_aluminium_sulphate",
     "result": "chem_aluminium_sulphate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -8260,6 +8380,7 @@
     "type": "recipe",
     "copy-from": "chem_ammonium_nitrate_neutralization",
     "result": "chem_ammonium_nitrate",
+    "skill_used": "cooking",
     "id_suffix": "neutralization",
     "book_learn": [
       [
@@ -8305,6 +8426,7 @@
     "type": "recipe",
     "copy-from": "chem_ammonium_nitrate_pellets_from_powder",
     "result": "chem_ammonium_nitrate_pellets",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -8350,6 +8472,7 @@
     "type": "recipe",
     "copy-from": "chem_anfo",
     "result": "chem_anfo",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -8395,6 +8518,7 @@
     "type": "recipe",
     "copy-from": "chem_black_powder",
     "result": "chem_black_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -8468,6 +8592,7 @@
     "type": "recipe",
     "copy-from": "chem_ethanol",
     "result": "chem_ethanol",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -8539,6 +8664,7 @@
     "type": "recipe",
     "copy-from": "chem_formaldehyde",
     "result": "chem_formaldehyde",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -8589,6 +8715,7 @@
     "type": "recipe",
     "copy-from": "chem_hexamine",
     "result": "chem_hexamine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -8632,6 +8759,7 @@
     "type": "recipe",
     "copy-from": "chem_hmtd",
     "result": "chem_hmtd",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -8673,6 +8801,7 @@
     "type": "recipe",
     "copy-from": "chem_hydrogen_peroxide",
     "result": "chem_hydrogen_peroxide",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -8737,6 +8866,7 @@
     "type": "recipe",
     "copy-from": "chem_hydrogen_peroxide_conc",
     "result": "chem_hydrogen_peroxide_conc",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -8783,6 +8913,7 @@
     "type": "recipe",
     "copy-from": "chem_hydrogen_peroxide_from oxidation",
     "result": "chem_hydrogen_peroxide",
+    "skill_used": "cooking",
     "id_suffix": "from oxidation",
     "book_learn": [
       [
@@ -8837,6 +8968,7 @@
     "type": "recipe",
     "copy-from": "chem_methanol",
     "result": "chem_methanol",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -8875,6 +9007,7 @@
     "type": "recipe",
     "copy-from": "chem_methanol_from wood",
     "result": "chem_methanol",
+    "skill_used": "cooking",
     "id_suffix": "from wood",
     "book_learn": [
       [
@@ -8929,6 +9062,7 @@
     "type": "recipe",
     "copy-from": "chem_muriatic_acid",
     "result": "chem_muriatic_acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -8991,6 +9125,7 @@
     "type": "recipe",
     "copy-from": "chem_muriatic_acid_by_electrolysis",
     "result": "chem_muriatic_acid",
+    "skill_used": "cooking",
     "id_suffix": "by_electrolysis",
     "book_learn": [
       [
@@ -9053,6 +9188,7 @@
     "type": "recipe",
     "copy-from": "chem_nitric_acid",
     "result": "chem_nitric_acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -9097,6 +9233,7 @@
     "type": "recipe",
     "copy-from": "chem_nitric_acid_birkeland_eyde",
     "result": "chem_nitric_acid",
+    "skill_used": "cooking",
     "id_suffix": "birkeland_eyde",
     "book_learn": [
       [
@@ -9159,6 +9296,7 @@
     "type": "recipe",
     "copy-from": "chem_nitric_acid_from ammonia",
     "result": "chem_nitric_acid",
+    "skill_used": "cooking",
     "id_suffix": "from ammonia",
     "book_learn": [
       [
@@ -9236,6 +9374,7 @@
     "type": "recipe",
     "copy-from": "chem_nitric_acid_from muriatic",
     "result": "chem_nitric_acid",
+    "skill_used": "cooking",
     "id_suffix": "from muriatic",
     "book_learn": [
       [
@@ -9281,6 +9420,7 @@
     "type": "recipe",
     "copy-from": "chem_potassium_hydroxide",
     "result": "chem_potassium_hydroxide",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -9354,6 +9494,7 @@
     "type": "recipe",
     "copy-from": "chem_rdx",
     "result": "chem_rdx",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_labchem",
@@ -9412,6 +9553,7 @@
     "type": "recipe",
     "copy-from": "chem_rocket_fuel",
     "result": "chem_rocket_fuel",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -9465,6 +9607,7 @@
     "type": "recipe",
     "copy-from": "chem_saltpetre",
     "result": "chem_saltpetre",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -9525,6 +9668,7 @@
     "type": "recipe",
     "copy-from": "chem_saltpetre_niter",
     "result": "chem_saltpetre",
+    "skill_used": "cooking",
     "id_suffix": "niter",
     "book_learn": [
       [
@@ -9574,6 +9718,7 @@
     "type": "recipe",
     "copy-from": "chem_sulphuric_acid",
     "result": "chem_sulphuric_acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -9618,6 +9763,7 @@
     "type": "recipe",
     "copy-from": "chem_sulphuric_acid_from SO3",
     "result": "chem_sulphuric_acid",
+    "skill_used": "cooking",
     "id_suffix": "from SO3",
     "book_learn": [
       [
@@ -9681,6 +9827,7 @@
     "type": "recipe",
     "copy-from": "chem_thermite",
     "result": "chem_thermite",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -9712,6 +9859,7 @@
     "type": "recipe",
     "copy-from": "chestnut_roasted",
     "result": "chestnut_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -9746,6 +9894,7 @@
     "type": "recipe",
     "copy-from": "chicory_coffee",
     "result": "chicory_coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -9818,6 +9967,7 @@
     "type": "recipe",
     "copy-from": "chili",
     "result": "chili",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -9964,6 +10114,7 @@
     "type": "recipe",
     "copy-from": "chili_pepper_roasted",
     "result": "chili_pepper_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -9998,6 +10149,7 @@
     "type": "recipe",
     "copy-from": "chilidogs",
     "result": "chilidogs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10079,6 +10231,7 @@
     "type": "recipe",
     "copy-from": "chilly-p",
     "result": "chilly-p",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -10121,6 +10274,7 @@
     "type": "recipe",
     "copy-from": "chilly-p_with_from_food_processor",
     "result": "chilly-p",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -10153,6 +10307,7 @@
     "type": "recipe",
     "copy-from": "chips2",
     "result": "chips2",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10219,6 +10374,7 @@
     "type": "recipe",
     "copy-from": "choc_pancakes",
     "result": "choc_pancakes",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10301,6 +10457,7 @@
     "type": "recipe",
     "copy-from": "choc_waffles",
     "result": "choc_waffles",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10392,6 +10549,7 @@
     "type": "recipe",
     "copy-from": "choco_coffee_beans",
     "result": "choco_coffee_beans",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10433,6 +10591,7 @@
     "type": "recipe",
     "copy-from": "chocolate",
     "result": "chocolate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_foodfashions",
@@ -10522,6 +10681,7 @@
     "type": "recipe",
     "copy-from": "chocpretzels",
     "result": "chocpretzels",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10563,6 +10723,7 @@
     "type": "recipe",
     "copy-from": "chunk_rubber_chemistry",
     "result": "chunk_rubber",
+    "skill_used": "cooking",
     "id_suffix": "chemistry",
     "book_learn": [
       [
@@ -10636,6 +10797,7 @@
     "type": "recipe",
     "copy-from": "churros",
     "result": "churros",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -10731,6 +10893,7 @@
     "type": "recipe",
     "copy-from": "clay_yeast",
     "result": "clay_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10782,6 +10945,7 @@
     "type": "recipe",
     "copy-from": "cloutie_dumpling",
     "result": "cloutie_dumpling",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -10883,6 +11047,7 @@
     "type": "recipe",
     "copy-from": "coca_tea",
     "result": "coca_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10927,6 +11092,7 @@
     "type": "recipe",
     "copy-from": "coffee",
     "result": "coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10971,6 +11137,7 @@
     "type": "recipe",
     "copy-from": "coffee_bean",
     "result": "coffee_bean",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -10997,6 +11164,7 @@
     "type": "recipe",
     "copy-from": "coffee_raw",
     "result": "coffee_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11022,6 +11190,7 @@
     "type": "recipe",
     "copy-from": "coffee_raw_kentucky",
     "result": "coffee_raw_kentucky",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -11070,6 +11239,7 @@
     "type": "recipe",
     "copy-from": "coffee_substitute",
     "result": "coffee_substitute",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11114,6 +11284,7 @@
     "type": "recipe",
     "copy-from": "coffee_substitute_sweetened",
     "result": "coffee_substitute_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11165,6 +11336,7 @@
     "type": "recipe",
     "copy-from": "coffee_sweetened",
     "result": "coffee_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11216,6 +11388,7 @@
     "type": "recipe",
     "copy-from": "coffee_sweetened_syrupy",
     "result": "coffee_sweetened",
+    "skill_used": "cooking",
     "id_suffix": "syrupy",
     "book_learn": [
       [
@@ -11261,6 +11434,7 @@
     "type": "recipe",
     "copy-from": "coffee_syrup",
     "result": "coffee_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11316,6 +11490,7 @@
     "type": "recipe",
     "copy-from": "coke",
     "result": "coke",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -11386,6 +11561,7 @@
     "type": "recipe",
     "copy-from": "cola",
     "result": "cola",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11429,6 +11605,7 @@
     "type": "recipe",
     "copy-from": "cola_meth",
     "result": "cola_meth",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11469,6 +11646,7 @@
     "type": "recipe",
     "copy-from": "cola_syrup",
     "result": "cola_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11537,6 +11715,7 @@
     "type": "recipe",
     "copy-from": "colamdew",
     "result": "colamdew",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11598,6 +11777,7 @@
     "type": "recipe",
     "copy-from": "colamdew_syrup",
     "result": "colamdew_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -11670,6 +11850,7 @@
     "type": "recipe",
     "copy-from": "con_milk",
     "result": "con_milk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -11724,6 +11905,7 @@
     "type": "recipe",
     "copy-from": "con_milk_canned",
     "result": "con_milk",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -11817,6 +11999,7 @@
     "type": "recipe",
     "copy-from": "con_milk_jarred",
     "result": "con_milk",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -11896,6 +12079,7 @@
     "type": "recipe",
     "copy-from": "con_milk_jarred_3l",
     "result": "con_milk",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -11985,6 +12169,7 @@
     "type": "recipe",
     "copy-from": "cooked_cattail_stalk",
     "result": "cooked_cattail_stalk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12023,6 +12208,7 @@
     "type": "recipe",
     "copy-from": "cooked_dinner",
     "result": "cooked_dinner",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12051,6 +12237,7 @@
     "type": "recipe",
     "copy-from": "cooked_pumpkin",
     "result": "cooked_pumpkin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12093,6 +12280,7 @@
     "type": "recipe",
     "copy-from": "cookies",
     "result": "cookies",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -12220,6 +12408,7 @@
     "type": "recipe",
     "copy-from": "cooking_oil",
     "result": "cooking_oil",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12290,6 +12479,7 @@
     "type": "recipe",
     "copy-from": "cooking_oil2",
     "result": "cooking_oil2",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12344,6 +12534,7 @@
     "type": "recipe",
     "copy-from": "copper_pan_electroplating",
     "result": "copper_pan",
+    "skill_used": "cooking",
     "id_suffix": "electroplating",
     "book_learn": [
       [
@@ -12408,6 +12599,7 @@
     "type": "recipe",
     "copy-from": "cornbread",
     "result": "cornbread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12452,6 +12644,7 @@
     "type": "recipe",
     "copy-from": "corndogs_cooked",
     "result": "corndogs_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12490,6 +12683,7 @@
     "type": "recipe",
     "copy-from": "corndogs_homemade",
     "result": "corndogs_homemade",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12562,6 +12756,7 @@
     "type": "recipe",
     "copy-from": "cornmeal",
     "result": "cornmeal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -12612,6 +12807,7 @@
     "type": "recipe",
     "copy-from": "cornmeal_mortar",
     "result": "cornmeal",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -12659,6 +12855,7 @@
     "type": "recipe",
     "copy-from": "cornmeal_with_from_food_processor",
     "result": "cornmeal",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -12695,6 +12892,7 @@
     "type": "recipe",
     "copy-from": "crack",
     "result": "crack",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -12757,6 +12955,7 @@
     "type": "recipe",
     "copy-from": "cracklins",
     "result": "cracklins",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12796,6 +12995,7 @@
     "type": "recipe",
     "copy-from": "cranberry_juice",
     "result": "cranberry_juice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12833,6 +13033,7 @@
     "type": "recipe",
     "copy-from": "cream_pie",
     "result": "cream_pie",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -12914,6 +13115,7 @@
     "type": "recipe",
     "copy-from": "creamsoda",
     "result": "creamsoda",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -12982,6 +13184,7 @@
     "type": "recipe",
     "copy-from": "creamsoda_syrup",
     "result": "creamsoda_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13046,6 +13249,7 @@
     "type": "recipe",
     "copy-from": "crispycran",
     "result": "crispycran",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13071,6 +13275,7 @@
     "type": "recipe",
     "copy-from": "curdled_blood",
     "result": "curdled_blood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13126,6 +13331,7 @@
     "type": "recipe",
     "copy-from": "curry_meat",
     "result": "curry_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_indian",
@@ -13256,6 +13462,7 @@
     "type": "recipe",
     "copy-from": "curry_veggy",
     "result": "curry_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_indian",
@@ -13386,6 +13593,7 @@
     "type": "recipe",
     "copy-from": "currywurst",
     "result": "currywurst",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13456,6 +13664,7 @@
     "type": "recipe",
     "copy-from": "dahlia_baked",
     "result": "dahlia_baked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -13510,6 +13719,7 @@
     "type": "recipe",
     "copy-from": "dandelion_cooked",
     "result": "dandelion_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13558,6 +13768,7 @@
     "type": "recipe",
     "copy-from": "dandelion_fried",
     "result": "dandelion_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13610,6 +13821,7 @@
     "type": "recipe",
     "copy-from": "dandelion_tea",
     "result": "dandelion_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -13687,6 +13899,7 @@
     "type": "recipe",
     "copy-from": "dandelionburdock_fried",
     "result": "dandelionburdock_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -13774,6 +13987,7 @@
     "type": "recipe",
     "copy-from": "dandelionburdock_tea",
     "result": "dandelionburdock_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -13857,6 +14071,7 @@
     "type": "recipe",
     "copy-from": "deluxe_beans",
     "result": "deluxe_beans",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -13963,6 +14178,7 @@
     "type": "recipe",
     "copy-from": "deluxe_beansnrice",
     "result": "deluxe_beansnrice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -14075,6 +14291,7 @@
     "type": "recipe",
     "copy-from": "deluxe_eggs",
     "result": "deluxe_eggs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14139,6 +14356,7 @@
     "type": "recipe",
     "copy-from": "deluxe_rice",
     "result": "deluxe_rice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14222,6 +14440,7 @@
     "type": "recipe",
     "copy-from": "deluxe_rice_kimchi",
     "result": "deluxe_rice_kimchi",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -14326,6 +14545,7 @@
     "type": "recipe",
     "copy-from": "deluxe_veggy_beans",
     "result": "deluxe_veggy_beans",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14405,6 +14625,7 @@
     "type": "recipe",
     "copy-from": "deluxe_veggy_beansnrice",
     "result": "deluxe_veggy_beansnrice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -14520,6 +14741,7 @@
     "type": "recipe",
     "copy-from": "deluxe_veggy_rice",
     "result": "deluxe_veggy_rice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14572,6 +14794,7 @@
     "type": "recipe",
     "copy-from": "denat_alcohol",
     "result": "denat_alcohol",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14631,6 +14854,7 @@
     "type": "recipe",
     "copy-from": "deviled_kidney",
     "result": "deviled_kidney",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -14735,6 +14959,7 @@
     "type": "recipe",
     "copy-from": "diazepam",
     "result": "diazepam",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -14813,6 +15038,7 @@
     "type": "recipe",
     "copy-from": "disinfectant",
     "result": "disinfectant",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_firstaid",
@@ -14887,6 +15113,7 @@
     "type": "recipe",
     "copy-from": "disinfectant_makeshift",
     "result": "disinfectant_makeshift",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14910,6 +15137,7 @@
     "type": "recipe",
     "copy-from": "dogfood",
     "result": "dogfood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -14976,6 +15204,7 @@
     "type": "recipe",
     "copy-from": "dogfood_canned",
     "result": "dogfood",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -15077,6 +15306,7 @@
     "type": "recipe",
     "copy-from": "dogfood_jarred",
     "result": "dogfood",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -15164,6 +15394,7 @@
     "type": "recipe",
     "copy-from": "dogfood_jarred_3l",
     "result": "dogfood",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -15251,6 +15482,7 @@
     "type": "recipe",
     "copy-from": "donut_holes",
     "result": "donut_holes",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_foodfashions",
@@ -15319,6 +15551,7 @@
     "type": "recipe",
     "copy-from": "drink_beeknees",
     "result": "drink_beeknees",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15354,6 +15587,7 @@
     "type": "recipe",
     "copy-from": "drink_boozeberry",
     "result": "drink_boozeberry",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15398,6 +15632,7 @@
     "type": "recipe",
     "copy-from": "drink_hobo",
     "result": "drink_hobo",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15447,6 +15682,7 @@
     "type": "recipe",
     "copy-from": "drink_kalimotxo",
     "result": "drink_kalimotxo",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15488,6 +15724,7 @@
     "type": "recipe",
     "copy-from": "drink_martini",
     "result": "drink_martini",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15513,6 +15750,7 @@
     "type": "recipe",
     "copy-from": "drink_rumcola",
     "result": "drink_rumcola",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15538,6 +15776,7 @@
     "type": "recipe",
     "copy-from": "drink_screwdriver",
     "result": "drink_screwdriver",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15563,6 +15802,7 @@
     "type": "recipe",
     "copy-from": "drink_sewerbrew",
     "result": "drink_sewerbrew",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "note_mutagen_conspiracy",
@@ -15608,6 +15848,7 @@
     "type": "recipe",
     "copy-from": "drink_sewersoda",
     "result": "drink_sewersoda",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15665,6 +15906,7 @@
     "type": "recipe",
     "copy-from": "drink_strawberry_surprise",
     "result": "drink_strawberry_surprise",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15709,6 +15951,7 @@
     "type": "recipe",
     "copy-from": "drink_wild_apple",
     "result": "drink_wild_apple",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15734,6 +15977,7 @@
     "type": "recipe",
     "copy-from": "drink_wsour",
     "result": "drink_wsour",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15767,6 +16011,7 @@
     "type": "recipe",
     "copy-from": "dry_beans",
     "result": "dry_beans",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15798,6 +16043,7 @@
     "type": "recipe",
     "copy-from": "dry_fish",
     "result": "dry_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15829,6 +16075,7 @@
     "type": "recipe",
     "copy-from": "dry_fruit",
     "result": "dry_fruit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15869,6 +16116,7 @@
     "type": "recipe",
     "copy-from": "dry_lentils",
     "result": "dry_lentils",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15900,6 +16148,7 @@
     "type": "recipe",
     "copy-from": "dry_meat",
     "result": "dry_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15932,6 +16181,7 @@
     "type": "recipe",
     "copy-from": "dry_meat_tainted",
     "result": "dry_meat_tainted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15963,6 +16213,7 @@
     "type": "recipe",
     "copy-from": "dry_mushroom",
     "result": "dry_mushroom",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -15998,6 +16249,7 @@
     "type": "recipe",
     "copy-from": "dry_rice",
     "result": "dry_rice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16036,6 +16288,7 @@
     "type": "recipe",
     "copy-from": "dry_rice_with_food_processor",
     "result": "dry_rice",
+    "skill_used": "cooking",
     "id_suffix": "with_food_processor",
     "book_learn": [
       [
@@ -16064,6 +16317,7 @@
     "type": "recipe",
     "copy-from": "dry_tofu",
     "result": "dry_tofu",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16095,6 +16349,7 @@
     "type": "recipe",
     "copy-from": "dry_veggy",
     "result": "dry_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16143,6 +16398,7 @@
     "type": "recipe",
     "copy-from": "dry_veggy_tainted",
     "result": "dry_veggy_tainted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16174,6 +16430,7 @@
     "type": "recipe",
     "copy-from": "drying_fish",
     "result": "drying_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16211,6 +16468,7 @@
     "type": "recipe",
     "copy-from": "drying_fruit",
     "result": "drying_fruit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16257,6 +16515,7 @@
     "type": "recipe",
     "copy-from": "drying_meat",
     "result": "drying_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16295,6 +16554,7 @@
     "type": "recipe",
     "copy-from": "drying_taint",
     "result": "drying_taint",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16332,6 +16592,7 @@
     "type": "recipe",
     "copy-from": "drying_veg",
     "result": "drying_veg",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16386,6 +16647,7 @@
     "type": "recipe",
     "copy-from": "dynamite",
     "result": "dynamite",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -16491,6 +16753,7 @@
     "type": "recipe",
     "copy-from": "edamame_roasted",
     "result": "edamame_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16525,6 +16788,7 @@
     "type": "recipe",
     "copy-from": "eggnog",
     "result": "eggnog",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -16597,6 +16861,7 @@
     "type": "recipe",
     "copy-from": "eggnog_spiked",
     "result": "eggnog_spiked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -16676,6 +16941,7 @@
     "type": "recipe",
     "copy-from": "eggs_ferment",
     "result": "eggs_ferment",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "fermenting_book",
@@ -16746,6 +17012,7 @@
     "type": "recipe",
     "copy-from": "energy_drink",
     "result": "energy_drink",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16789,6 +17056,7 @@
     "type": "recipe",
     "copy-from": "energy_drink_atomic",
     "result": "energy_drink_atomic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16828,6 +17096,7 @@
     "type": "recipe",
     "copy-from": "energy_drink_atomic_syrup",
     "result": "energy_drink_atomic_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16886,6 +17155,7 @@
     "type": "recipe",
     "copy-from": "energy_drink_syrup",
     "result": "energy_drink_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -16940,6 +17210,7 @@
     "type": "recipe",
     "copy-from": "ether",
     "result": "ether",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -16999,6 +17270,7 @@
     "type": "recipe",
     "copy-from": "fertilizer_liquid",
     "result": "fertilizer_liquid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -17088,6 +17360,7 @@
     "type": "recipe",
     "copy-from": "fiddlehead_boiled",
     "result": "fiddlehead_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17132,6 +17405,7 @@
     "type": "recipe",
     "copy-from": "fiddlehead_sauteed_from_boiled",
     "result": "fiddlehead_sauteed",
+    "skill_used": "cooking",
     "id_suffix": "from_boiled",
     "book_learn": [
       [
@@ -17174,6 +17448,7 @@
     "type": "recipe",
     "copy-from": "fiddlehead_sauteed_from_raw",
     "result": "fiddlehead_sauteed",
+    "skill_used": "cooking",
     "id_suffix": "from_raw",
     "book_learn": [
       [
@@ -17230,6 +17505,7 @@
     "type": "recipe",
     "copy-from": "fish_canned",
     "result": "fish_canned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -17312,6 +17588,7 @@
     "type": "recipe",
     "copy-from": "fish_canned_jarred",
     "result": "fish_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -17377,6 +17654,7 @@
     "type": "recipe",
     "copy-from": "fish_canned_jarred_3l",
     "result": "fish_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -17442,6 +17720,7 @@
     "type": "recipe",
     "copy-from": "fish_cooked",
     "result": "fish_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17476,6 +17755,7 @@
     "type": "recipe",
     "copy-from": "fish_cooked_seasoned",
     "result": "fish_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17517,6 +17797,7 @@
     "type": "recipe",
     "copy-from": "fish_fried",
     "result": "fish_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17569,6 +17850,7 @@
     "type": "recipe",
     "copy-from": "fish_pickled_jarred",
     "result": "fish_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -17642,6 +17924,7 @@
     "type": "recipe",
     "copy-from": "fish_pickled_jarred_3l",
     "result": "fish_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -17715,6 +17998,7 @@
     "type": "recipe",
     "copy-from": "fish_sandwich",
     "result": "fish_sandwich",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17804,6 +18088,7 @@
     "type": "recipe",
     "copy-from": "fish_smoked",
     "result": "fish_smoked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17837,6 +18122,7 @@
     "type": "recipe",
     "copy-from": "flamethrower_fuel",
     "result": "flamethrower_fuel",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -17884,6 +18170,7 @@
     "type": "recipe",
     "copy-from": "flask_yeast",
     "result": "flask_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17935,6 +18222,7 @@
     "type": "recipe",
     "copy-from": "flatbread",
     "result": "flatbread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -17979,6 +18267,7 @@
     "type": "recipe",
     "copy-from": "flavored_bonemeal_tablet",
     "result": "flavored_bonemeal_tablet",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -18047,6 +18336,7 @@
     "type": "recipe",
     "copy-from": "flour",
     "result": "flour",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18106,6 +18396,7 @@
     "type": "recipe",
     "copy-from": "flour_mortar",
     "result": "flour",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -18158,6 +18449,7 @@
     "type": "recipe",
     "copy-from": "flour_with_from_food_processor",
     "result": "flour",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -18214,6 +18506,7 @@
     "type": "recipe",
     "copy-from": "foamcrete_slurry",
     "result": "foamcrete_slurry",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18255,6 +18548,7 @@
     "type": "recipe",
     "copy-from": "foie_gras",
     "result": "foie_gras",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "mag_glam",
@@ -18325,6 +18619,7 @@
     "type": "recipe",
     "copy-from": "frenchtoast",
     "result": "frenchtoast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18403,6 +18698,7 @@
     "type": "recipe",
     "copy-from": "fresh_fries",
     "result": "fresh_fries",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18469,6 +18765,7 @@
     "type": "recipe",
     "copy-from": "fried_blinkie",
     "result": "fried_blinkie",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18546,6 +18843,7 @@
     "type": "recipe",
     "copy-from": "fried_brain",
     "result": "fried_brain",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -18619,6 +18917,7 @@
     "type": "recipe",
     "copy-from": "fried_livers",
     "result": "fried_livers",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -18711,6 +19010,7 @@
     "type": "recipe",
     "copy-from": "fried_seeds",
     "result": "fried_seeds",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18753,6 +19053,7 @@
     "type": "recipe",
     "copy-from": "fried_spam",
     "result": "fried_spam",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18791,6 +19092,7 @@
     "type": "recipe",
     "copy-from": "fried_tripe",
     "result": "fried_tripe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -18851,6 +19153,7 @@
     "type": "recipe",
     "copy-from": "fruit_cooked",
     "result": "fruit_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18890,6 +19193,7 @@
     "type": "recipe",
     "copy-from": "fruit_leather",
     "result": "fruit_leather",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -18959,6 +19263,7 @@
     "type": "recipe",
     "copy-from": "fruit_pancakes",
     "result": "fruit_pancakes",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -19045,6 +19350,7 @@
     "type": "recipe",
     "copy-from": "fruit_waffles",
     "result": "fruit_waffles",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -19137,6 +19443,7 @@
     "type": "recipe",
     "copy-from": "fungal_painkiller",
     "result": "fungal_painkiller",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -19184,6 +19491,7 @@
     "type": "recipe",
     "copy-from": "fungicidalbomb_makeshift",
     "result": "fungicidalbomb_makeshift",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19250,6 +19558,7 @@
     "type": "recipe",
     "copy-from": "fungicide",
     "result": "fungicide",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -19330,6 +19639,7 @@
     "type": "recipe",
     "copy-from": "fuse",
     "result": "fuse",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -19390,6 +19700,7 @@
     "type": "recipe",
     "copy-from": "garlic_roasted",
     "result": "garlic_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -19439,6 +19750,7 @@
     "type": "recipe",
     "copy-from": "gas_chloramine",
     "result": "gas_chloramine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19499,6 +19811,7 @@
     "type": "recipe",
     "copy-from": "gas_fungicidal",
     "result": "gas_fungicidal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19555,6 +19868,7 @@
     "type": "recipe",
     "copy-from": "gas_insecticidal",
     "result": "gas_insecticidal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19615,6 +19929,7 @@
     "type": "recipe",
     "copy-from": "gasbomb_makeshift",
     "result": "gasbomb_makeshift",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19679,6 +19994,7 @@
     "type": "recipe",
     "copy-from": "gelled_gasoline",
     "result": "gelled_gasoline",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -19722,6 +20038,7 @@
     "type": "recipe",
     "copy-from": "gelled_gasoline_animal blood",
     "result": "gelled_gasoline",
+    "skill_used": "cooking",
     "id_suffix": "animal blood",
     "book_learn": [
       [
@@ -19784,6 +20101,7 @@
     "type": "recipe",
     "copy-from": "gelled_gasoline_beeswax",
     "result": "gelled_gasoline",
+    "skill_used": "cooking",
     "id_suffix": "beeswax",
     "book_learn": [
       [
@@ -19824,6 +20142,7 @@
     "type": "recipe",
     "copy-from": "gelled_gasoline_detergent",
     "result": "gelled_gasoline",
+    "skill_used": "cooking",
     "id_suffix": "detergent",
     "book_learn": [
       [
@@ -19874,6 +20193,7 @@
     "type": "recipe",
     "copy-from": "gelled_gasoline_egg powder",
     "result": "gelled_gasoline",
+    "skill_used": "cooking",
     "id_suffix": "egg powder",
     "book_learn": [
       [
@@ -19936,6 +20256,7 @@
     "type": "recipe",
     "copy-from": "ghee",
     "result": "ghee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -19988,6 +20309,7 @@
     "type": "recipe",
     "copy-from": "gin_from_mash",
     "result": "gin",
+    "skill_used": "cooking",
     "id_suffix": "from_mash",
     "book_learn": [
       [
@@ -20035,6 +20357,7 @@
     "type": "recipe",
     "copy-from": "glazed_tenderloin",
     "result": "glazed_tenderloin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -20149,6 +20472,7 @@
     "type": "recipe",
     "copy-from": "gochujang",
     "result": "gochujang",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -20218,6 +20542,7 @@
     "type": "recipe",
     "copy-from": "gochujang_with_food_processor",
     "result": "gochujang",
+    "skill_used": "cooking",
     "id_suffix": "with_food_processor",
     "book_learn": [
       [
@@ -20284,6 +20609,7 @@
     "type": "recipe",
     "copy-from": "granola",
     "result": "granola",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -20370,6 +20696,7 @@
     "type": "recipe",
     "copy-from": "grilled_sweetbread",
     "result": "grilled_sweetbread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "scots_cookbook",
@@ -20438,6 +20765,7 @@
     "type": "recipe",
     "copy-from": "gunpowder",
     "result": "gunpowder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -20545,6 +20873,7 @@
     "type": "recipe",
     "copy-from": "haggis",
     "result": "haggis",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "scots_cookbook",
@@ -20632,6 +20961,7 @@
     "type": "recipe",
     "copy-from": "haggis_large",
     "result": "haggis",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -20727,6 +21057,7 @@
     "type": "recipe",
     "copy-from": "hamburger",
     "result": "hamburger",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -20818,6 +21149,7 @@
     "type": "recipe",
     "copy-from": "hardtack",
     "result": "hardtack",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -20880,6 +21212,7 @@
     "type": "recipe",
     "copy-from": "hazelnut_roasted",
     "result": "hazelnut_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -20914,6 +21247,7 @@
     "type": "recipe",
     "copy-from": "heatpack",
     "result": "heatpack",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -20989,6 +21323,7 @@
     "type": "recipe",
     "copy-from": "heavy_disposable_cell",
     "result": "heavy_disposable_cell",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -21044,6 +21379,7 @@
     "type": "recipe",
     "copy-from": "herbal_tea",
     "result": "herbal_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -21112,6 +21448,7 @@
     "type": "recipe",
     "copy-from": "heroin",
     "result": "heroin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -21184,6 +21521,7 @@
     "type": "recipe",
     "copy-from": "hickory_nut_ambrosia",
     "result": "hickory_nut_ambrosia",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -21290,6 +21628,7 @@
     "type": "recipe",
     "copy-from": "hickory_nut_roasted",
     "result": "hickory_nut_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -21324,6 +21663,7 @@
     "type": "recipe",
     "copy-from": "homemade_burrito",
     "result": "homemade_burrito",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -21505,6 +21845,7 @@
     "type": "recipe",
     "copy-from": "homemade_hotdogs",
     "result": "homemade_hotdogs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "offalcooking",
@@ -21591,6 +21932,7 @@
     "type": "recipe",
     "copy-from": "homemade_hotdogs_large",
     "result": "homemade_hotdogs",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -21682,6 +22024,7 @@
     "type": "recipe",
     "copy-from": "hominy",
     "result": "hominy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -21744,6 +22087,7 @@
     "type": "recipe",
     "copy-from": "honey_bottled",
     "result": "honey_bottled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -21777,6 +22121,7 @@
     "type": "recipe",
     "copy-from": "honey_bottled_from_honey_glassed",
     "result": "honey_bottled",
+    "skill_used": "cooking",
     "id_suffix": "from_honey_glassed",
     "book_learn": [
       [
@@ -21832,6 +22177,7 @@
     "type": "recipe",
     "copy-from": "honey_glassed",
     "result": "honey_glassed",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -21857,6 +22203,7 @@
     "type": "recipe",
     "copy-from": "honey_gold",
     "result": "honey_gold",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -21911,6 +22258,7 @@
     "type": "recipe",
     "copy-from": "horchata",
     "result": "horchata",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -21976,6 +22324,7 @@
     "type": "recipe",
     "copy-from": "horseradish",
     "result": "horseradish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22040,6 +22389,7 @@
     "type": "recipe",
     "copy-from": "hot_chocolate",
     "result": "hot_chocolate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22106,6 +22456,7 @@
     "type": "recipe",
     "copy-from": "hotdogs_campfire",
     "result": "hotdogs_campfire",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22148,6 +22499,7 @@
     "type": "recipe",
     "copy-from": "hotdogs_cooked",
     "result": "hotdogs_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22229,6 +22581,7 @@
     "type": "recipe",
     "copy-from": "hstomach_boiled",
     "result": "hstomach_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22273,6 +22626,7 @@
     "type": "recipe",
     "copy-from": "human_cooked",
     "result": "human_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22307,6 +22661,7 @@
     "type": "recipe",
     "copy-from": "human_cooked_seasoned",
     "result": "human_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22348,6 +22703,7 @@
     "type": "recipe",
     "copy-from": "human_lard",
     "result": "human_lard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22386,6 +22742,7 @@
     "type": "recipe",
     "copy-from": "human_tallow",
     "result": "human_tallow",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22434,6 +22791,7 @@
     "type": "recipe",
     "copy-from": "human_tallow_from_bone",
     "result": "human_tallow",
+    "skill_used": "cooking",
     "id_suffix": "from_bone",
     "book_learn": [
       [
@@ -22483,6 +22841,7 @@
     "type": "recipe",
     "copy-from": "humble_pie",
     "result": "humble_pie",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -22547,6 +22906,7 @@
     "type": "recipe",
     "copy-from": "icecream",
     "result": "icecream",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -22650,6 +23010,7 @@
     "type": "recipe",
     "copy-from": "icecream_candy",
     "result": "icecream_candy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22702,6 +23063,7 @@
     "type": "recipe",
     "copy-from": "icecream_custard",
     "result": "icecream_custard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -22812,6 +23174,7 @@
     "type": "recipe",
     "copy-from": "icecream_from_bags",
     "result": "icecream",
+    "skill_used": "cooking",
     "id_suffix": "from_bags",
     "book_learn": [
       [
@@ -22914,6 +23277,7 @@
     "type": "recipe",
     "copy-from": "icecream_fruit",
     "result": "icecream_fruit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -22948,6 +23312,7 @@
     "type": "recipe",
     "copy-from": "icecream_gelato",
     "result": "icecream_gelato",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -23051,6 +23416,7 @@
     "type": "recipe",
     "copy-from": "icecream_sorbet",
     "result": "icecream_sorbet",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -23132,6 +23498,7 @@
     "type": "recipe",
     "copy-from": "icecream_yogurt",
     "result": "icecream_yogurt",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "dairy_book",
@@ -23187,6 +23554,7 @@
     "type": "recipe",
     "copy-from": "incendiary",
     "result": "incendiary",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -23238,6 +23606,7 @@
     "type": "recipe",
     "copy-from": "insecticidalbomb_makeshift",
     "result": "insecticidalbomb_makeshift",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -23308,6 +23677,7 @@
     "type": "recipe",
     "copy-from": "insecticide",
     "result": "insecticide",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -23388,6 +23758,7 @@
     "type": "recipe",
     "copy-from": "insecticide_nicotine",
     "result": "insecticide",
+    "skill_used": "cooking",
     "id_suffix": "nicotine",
     "book_learn": [
       [
@@ -23466,6 +23837,7 @@
     "type": "recipe",
     "copy-from": "insta_salad",
     "result": "insta_salad",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -23497,6 +23869,7 @@
     "type": "recipe",
     "copy-from": "iodine",
     "result": "iodine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -23569,6 +23942,7 @@
     "type": "recipe",
     "copy-from": "irish_coffee",
     "result": "irish_coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -23653,6 +24027,7 @@
     "type": "recipe",
     "copy-from": "irish_coffee_atomic",
     "result": "irish_coffee_atomic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -23730,6 +24105,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen",
     "result": "iv_mutagen",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23757,6 +24133,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_alpha",
     "result": "iv_mutagen_alpha",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_alpha",
@@ -23780,6 +24157,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_beast",
     "result": "iv_mutagen_beast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23807,6 +24185,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_bird",
     "result": "iv_mutagen_bird",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23834,6 +24213,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_cattle",
     "result": "iv_mutagen_cattle",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23861,6 +24241,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_cephalopod",
     "result": "iv_mutagen_cephalopod",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23888,6 +24269,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_chimera",
     "result": "iv_mutagen_chimera",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_chimera",
@@ -23911,6 +24293,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_elfa",
     "result": "iv_mutagen_elfa",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_elfa",
@@ -23934,6 +24317,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_feline",
     "result": "iv_mutagen_feline",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23961,6 +24345,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_fish",
     "result": "iv_mutagen_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -23988,6 +24373,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_insect",
     "result": "iv_mutagen_insect",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24015,6 +24401,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_lizard",
     "result": "iv_mutagen_lizard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24042,6 +24429,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_lupine",
     "result": "iv_mutagen_lupine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24069,6 +24457,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_medical",
     "result": "iv_mutagen_medical",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_medicalmut",
@@ -24096,6 +24485,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_mouse",
     "result": "iv_mutagen_mouse",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24123,6 +24513,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_plant",
     "result": "iv_mutagen_plant",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24150,6 +24541,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_rabbit",
     "result": "iv_mutagen_rabbit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -24173,6 +24565,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_raptor",
     "result": "iv_mutagen_raptor",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_raptor",
@@ -24196,6 +24589,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_rat",
     "result": "iv_mutagen_rat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24223,6 +24617,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_serpent",
     "result": "iv_mutagen_serpent",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24250,6 +24645,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_slime",
     "result": "iv_mutagen_slime",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24281,6 +24677,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_spider",
     "result": "iv_mutagen_spider",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24308,6 +24705,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_troglobite",
     "result": "iv_mutagen_troglobite",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24335,6 +24733,7 @@
     "type": "recipe",
     "copy-from": "iv_mutagen_ursine",
     "result": "iv_mutagen_ursine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24362,6 +24761,7 @@
     "type": "recipe",
     "copy-from": "iv_purifier",
     "result": "iv_purifier",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_serum",
@@ -24389,6 +24789,7 @@
     "type": "recipe",
     "copy-from": "jam_fruit",
     "result": "jam_fruit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "sweets_book",
@@ -24438,6 +24839,7 @@
     "type": "recipe",
     "copy-from": "jam_fruit_jarred",
     "result": "jam_fruit",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -24506,6 +24908,7 @@
     "type": "recipe",
     "copy-from": "jam_fruit_jarred_3L",
     "result": "jam_fruit",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3L",
     "book_learn": [
       [
@@ -24574,6 +24977,7 @@
     "type": "recipe",
     "copy-from": "jar_3l_glass_yeast",
     "result": "jar_3l_glass_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24625,6 +25029,7 @@
     "type": "recipe",
     "copy-from": "jar_yeast",
     "result": "jar_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24676,6 +25081,7 @@
     "type": "recipe",
     "copy-from": "jellied_insects_petfood",
     "result": "jellied_insects_petfood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24706,6 +25112,7 @@
     "type": "recipe",
     "copy-from": "jerky",
     "result": "jerky",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24770,6 +25177,7 @@
     "type": "recipe",
     "copy-from": "johnnycake",
     "result": "johnnycake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24831,6 +25239,7 @@
     "type": "recipe",
     "copy-from": "juice",
     "result": "juice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -24875,6 +25284,7 @@
     "type": "recipe",
     "copy-from": "juice_canned",
     "result": "juice",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -24947,6 +25357,7 @@
     "type": "recipe",
     "copy-from": "juice_fresh",
     "result": "juice",
+    "skill_used": "cooking",
     "id_suffix": "fresh",
     "book_learn": [
       [
@@ -24986,6 +25397,7 @@
     "type": "recipe",
     "copy-from": "juice_jarred",
     "result": "juice",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -25062,6 +25474,7 @@
     "type": "recipe",
     "copy-from": "juice_jarred_3l",
     "result": "juice",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -25138,6 +25551,7 @@
     "type": "recipe",
     "copy-from": "kebab",
     "result": "kebab",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25206,6 +25620,7 @@
     "type": "recipe",
     "copy-from": "kebab_meat",
     "result": "kebab_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25283,6 +25698,7 @@
     "type": "recipe",
     "copy-from": "kebab_meat_metal_skewer",
     "result": "kebab_meat",
+    "skill_used": "cooking",
     "id_suffix": "metal_skewer",
     "book_learn": [
       [
@@ -25361,6 +25777,7 @@
     "type": "recipe",
     "copy-from": "kebab_metal_skewer",
     "result": "kebab",
+    "skill_used": "cooking",
     "id_suffix": "metal_skewer",
     "book_learn": [
       [
@@ -25430,6 +25847,7 @@
     "type": "recipe",
     "copy-from": "kebab_veggy",
     "result": "kebab_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25489,6 +25907,7 @@
     "type": "recipe",
     "copy-from": "kebab_veggy_metal_skewer",
     "result": "kebab_veggy",
+    "skill_used": "cooking",
     "id_suffix": "metal_skewer",
     "book_learn": [
       [
@@ -25549,6 +25968,7 @@
     "type": "recipe",
     "copy-from": "kernels",
     "result": "kernels",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25580,6 +26000,7 @@
     "type": "recipe",
     "copy-from": "ketchup",
     "result": "ketchup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25654,6 +26075,7 @@
     "type": "recipe",
     "copy-from": "kidney_cooked",
     "result": "kidney_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25688,6 +26110,7 @@
     "type": "recipe",
     "copy-from": "kimchi_hydria",
     "result": "kimchi_hydria",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -25727,6 +26150,7 @@
     "type": "recipe",
     "copy-from": "kimchi_raw",
     "result": "kimchi_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -25804,6 +26228,7 @@
     "type": "recipe",
     "copy-from": "kompot",
     "result": "kompot",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -25855,6 +26280,7 @@
     "type": "recipe",
     "copy-from": "kompot_jarred",
     "result": "kompot",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -25923,6 +26349,7 @@
     "type": "recipe",
     "copy-from": "kompot_jarred_3l",
     "result": "kompot",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -25991,6 +26418,7 @@
     "type": "recipe",
     "copy-from": "lamp_oil",
     "result": "lamp_oil",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26061,6 +26489,7 @@
     "type": "recipe",
     "copy-from": "lard",
     "result": "lard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26099,6 +26528,7 @@
     "type": "recipe",
     "copy-from": "lasagne",
     "result": "lasagne",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -26199,6 +26629,7 @@
     "type": "recipe",
     "copy-from": "lasagne_raw",
     "result": "lasagne_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26243,6 +26674,7 @@
     "type": "recipe",
     "copy-from": "leather_armor_medium_quadruped_from_scratch",
     "result": "leather_armor_medium_quadruped",
+    "skill_used": "cooking",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -26355,6 +26787,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_medium_quadruped_from_scratch",
     "result": "leatherbone_armor_medium_quadruped",
+    "skill_used": "cooking",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -26465,6 +26898,7 @@
     "type": "recipe",
     "copy-from": "lemonade",
     "result": "lemonade",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26510,6 +26944,7 @@
     "type": "recipe",
     "copy-from": "lemonade_from_mix",
     "result": "lemonade",
+    "skill_used": "cooking",
     "id_suffix": "from_mix",
     "book_learn": [
       [
@@ -26536,6 +26971,7 @@
     "type": "recipe",
     "copy-from": "lemonlime",
     "result": "lemonlime",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26577,6 +27013,7 @@
     "type": "recipe",
     "copy-from": "lemonlime_syrup",
     "result": "lemonlime_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26643,6 +27080,7 @@
     "type": "recipe",
     "copy-from": "lentils_cooked",
     "result": "lentils_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26691,6 +27129,7 @@
     "type": "recipe",
     "copy-from": "leverpostej",
     "result": "leverpostej",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -26814,6 +27253,7 @@
     "type": "recipe",
     "copy-from": "light_disposable_cell",
     "result": "light_disposable_cell",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -26869,6 +27309,7 @@
     "type": "recipe",
     "copy-from": "light_minus_disposable_cell",
     "result": "light_minus_disposable_cell",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -26924,6 +27365,7 @@
     "type": "recipe",
     "copy-from": "liver_cooked",
     "result": "liver_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -26958,6 +27400,7 @@
     "type": "recipe",
     "copy-from": "liver_onion",
     "result": "liver_onion",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "scots_cookbook",
@@ -27019,6 +27462,7 @@
     "type": "recipe",
     "copy-from": "long_island",
     "result": "long_island",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -27068,6 +27512,7 @@
     "type": "recipe",
     "copy-from": "lotus_tea",
     "result": "lotus_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -27136,6 +27581,7 @@
     "type": "recipe",
     "copy-from": "lsd",
     "result": "lsd",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -27218,6 +27664,7 @@
     "type": "recipe",
     "copy-from": "lung_cooked",
     "result": "lung_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -27252,6 +27699,7 @@
     "type": "recipe",
     "copy-from": "lung_provence",
     "result": "lung_provence",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "offalcooking",
@@ -27359,6 +27807,7 @@
     "type": "recipe",
     "copy-from": "lutefisk",
     "result": "lutefisk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -27421,6 +27870,7 @@
     "type": "recipe",
     "copy-from": "lye_by_electrolysis",
     "result": "lye",
+    "skill_used": "cooking",
     "id_suffix": "by_electrolysis",
     "book_learn": [
       [
@@ -27475,6 +27925,7 @@
     "type": "recipe",
     "copy-from": "lye_powder",
     "result": "lye_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -27535,6 +27986,7 @@
     "type": "recipe",
     "copy-from": "lye_powder_from_lye",
     "result": "lye_powder",
+    "skill_used": "cooking",
     "id_suffix": "from_lye",
     "book_learn": [
       [
@@ -27570,6 +28022,7 @@
     "type": "recipe",
     "copy-from": "macaroni_cooked",
     "result": "macaroni_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -27629,6 +28082,7 @@
     "type": "recipe",
     "copy-from": "macaroni_helper",
     "result": "macaroni_helper",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -27751,6 +28205,7 @@
     "type": "recipe",
     "copy-from": "macaroni_raw",
     "result": "macaroni_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -27795,6 +28250,7 @@
     "type": "recipe",
     "copy-from": "maple_candy",
     "result": "maple_candy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -27843,6 +28299,7 @@
     "type": "recipe",
     "copy-from": "mayonnaise",
     "result": "mayonnaise",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -27932,6 +28389,7 @@
     "type": "recipe",
     "copy-from": "meal_bone",
     "result": "meal_bone",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -27964,6 +28422,7 @@
     "type": "recipe",
     "copy-from": "meal_bone_mortar",
     "result": "meal_bone",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -27993,6 +28452,7 @@
     "type": "recipe",
     "copy-from": "meal_bone_tainted",
     "result": "meal_bone_tainted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28024,6 +28484,7 @@
     "type": "recipe",
     "copy-from": "meal_bone_tainted_mortar",
     "result": "meal_bone_tainted",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -28052,6 +28513,7 @@
     "type": "recipe",
     "copy-from": "meal_bone_tainted_with_from_food_processor",
     "result": "meal_bone_tainted",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -28080,6 +28542,7 @@
     "type": "recipe",
     "copy-from": "meal_bone_with_from_food_processor",
     "result": "meal_bone",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -28109,6 +28572,7 @@
     "type": "recipe",
     "copy-from": "meal_chitin_piece",
     "result": "meal_chitin_piece",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28148,6 +28612,7 @@
     "type": "recipe",
     "copy-from": "meal_chitin_piece_mortar",
     "result": "meal_chitin_piece",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -28184,6 +28649,7 @@
     "type": "recipe",
     "copy-from": "meal_chitin_piece_with_from_food_processor",
     "result": "meal_chitin_piece",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -28220,6 +28686,7 @@
     "type": "recipe",
     "copy-from": "meat_aspic",
     "result": "meat_aspic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28285,6 +28752,7 @@
     "type": "recipe",
     "copy-from": "meat_canned",
     "result": "meat_canned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -28368,6 +28836,7 @@
     "type": "recipe",
     "copy-from": "meat_canned_jarred",
     "result": "meat_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -28438,6 +28907,7 @@
     "type": "recipe",
     "copy-from": "meat_canned_jarred_3l",
     "result": "meat_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -28508,6 +28978,7 @@
     "type": "recipe",
     "copy-from": "meat_cooked",
     "result": "meat_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28542,6 +29013,7 @@
     "type": "recipe",
     "copy-from": "meat_cooked_seasoned",
     "result": "meat_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28583,6 +29055,7 @@
     "type": "recipe",
     "copy-from": "meat_pickled_jarred",
     "result": "meat_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -28657,6 +29130,7 @@
     "type": "recipe",
     "copy-from": "meat_pickled_jarred_3l",
     "result": "meat_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -28731,6 +29205,7 @@
     "type": "recipe",
     "copy-from": "meat_salted_vacuum_packed",
     "result": "meat_salted",
+    "skill_used": "cooking",
     "id_suffix": "vacuum_packed",
     "book_learn": [
       [
@@ -28787,6 +29262,7 @@
     "type": "recipe",
     "copy-from": "meat_scrap_cooked",
     "result": "meat_scrap_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28821,6 +29297,7 @@
     "type": "recipe",
     "copy-from": "meat_scrap_cooked_seasoned",
     "result": "meat_scrap_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28862,6 +29339,7 @@
     "type": "recipe",
     "copy-from": "meat_smoked",
     "result": "meat_smoked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -28896,6 +29374,7 @@
     "type": "recipe",
     "copy-from": "meat_tainted",
     "result": "meat_tainted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -28958,6 +29437,7 @@
     "type": "recipe",
     "copy-from": "medium_disposable_cell",
     "result": "medium_disposable_cell",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -29013,6 +29493,7 @@
     "type": "recipe",
     "copy-from": "meth",
     "result": "meth",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -29083,6 +29564,7 @@
     "type": "recipe",
     "copy-from": "mex_chocolate",
     "result": "mex_chocolate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -29171,6 +29653,7 @@
     "type": "recipe",
     "copy-from": "milk",
     "result": "milk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29205,6 +29688,7 @@
     "type": "recipe",
     "copy-from": "milk_atomic_coffee",
     "result": "milk_atomic_coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29249,6 +29733,7 @@
     "type": "recipe",
     "copy-from": "milk_atomic_coffee_sweetened",
     "result": "milk_atomic_coffee_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29300,6 +29785,7 @@
     "type": "recipe",
     "copy-from": "milk_atomic_coffee_sweetened_syrupy",
     "result": "milk_atomic_coffee_sweetened",
+    "skill_used": "cooking",
     "id_suffix": "syrupy",
     "book_learn": [
       [
@@ -29345,6 +29831,7 @@
     "type": "recipe",
     "copy-from": "milk_coffee",
     "result": "milk_coffee",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29396,6 +29883,7 @@
     "type": "recipe",
     "copy-from": "milk_coffee_sweetened",
     "result": "milk_coffee_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29454,6 +29942,7 @@
     "type": "recipe",
     "copy-from": "milk_coffee_sweetened_syrupy",
     "result": "milk_coffee_sweetened",
+    "skill_used": "cooking",
     "id_suffix": "syrupy",
     "book_learn": [
       [
@@ -29506,6 +29995,7 @@
     "type": "recipe",
     "copy-from": "milk_powder",
     "result": "milk_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29553,6 +30043,7 @@
     "type": "recipe",
     "copy-from": "milk_reconstituted_from_condensed",
     "result": "milk_reconstituted",
+    "skill_used": "cooking",
     "id_suffix": "from_condensed",
     "book_learn": [
       [
@@ -29579,6 +30070,7 @@
     "type": "recipe",
     "copy-from": "milk_reconstituted_from_powder",
     "result": "milk_reconstituted",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -29605,6 +30097,7 @@
     "type": "recipe",
     "copy-from": "milk_tea",
     "result": "milk_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29656,6 +30149,7 @@
     "type": "recipe",
     "copy-from": "milk_tea_sweetened",
     "result": "milk_tea_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29714,6 +30208,7 @@
     "type": "recipe",
     "copy-from": "milkshake",
     "result": "milkshake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29812,6 +30307,7 @@
     "type": "recipe",
     "copy-from": "milkshake_deluxe",
     "result": "milkshake_deluxe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29896,6 +30392,7 @@
     "type": "recipe",
     "copy-from": "mixed_alcohol_strong",
     "result": "mixed_alcohol_strong",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -29955,6 +30452,7 @@
     "type": "recipe",
     "copy-from": "mixed_alcohol_weak",
     "result": "mixed_alcohol_weak",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30006,6 +30504,7 @@
     "type": "recipe",
     "copy-from": "mixed_alcohol_weak_diluted",
     "result": "mixed_alcohol_weak",
+    "skill_used": "cooking",
     "id_suffix": "diluted",
     "book_learn": [
       [
@@ -30033,6 +30532,7 @@
     "type": "recipe",
     "copy-from": "moonshine",
     "result": "moonshine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -30083,6 +30583,7 @@
     "type": "recipe",
     "copy-from": "morel_cooked",
     "result": "morel_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30127,6 +30628,7 @@
     "type": "recipe",
     "copy-from": "morel_fried",
     "result": "morel_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30175,6 +30677,7 @@
     "type": "recipe",
     "copy-from": "mugwort_oil",
     "result": "mugwort_oil",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "isherwood_herbal_remedies",
@@ -30231,6 +30734,7 @@
     "type": "recipe",
     "copy-from": "mushroom_cooked",
     "result": "mushroom_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30265,6 +30769,7 @@
     "type": "recipe",
     "copy-from": "mushroom_omelette",
     "result": "mushroom_omelette",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30310,6 +30815,7 @@
     "type": "recipe",
     "copy-from": "mushroom_omelette_from_powder",
     "result": "mushroom_omelette",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -30366,6 +30872,7 @@
     "type": "recipe",
     "copy-from": "mustard",
     "result": "mustard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30419,6 +30926,7 @@
     "type": "recipe",
     "copy-from": "mustard_powder",
     "result": "mustard_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -30450,6 +30958,7 @@
     "type": "recipe",
     "copy-from": "mustard_powder_with_from_food_processor",
     "result": "mustard_powder",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -30478,6 +30987,7 @@
     "type": "recipe",
     "copy-from": "mutagen",
     "result": "mutagen",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -30565,6 +31075,7 @@
     "type": "recipe",
     "copy-from": "mutagen_alpha",
     "result": "mutagen_alpha",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_alpha",
@@ -30622,6 +31133,7 @@
     "type": "recipe",
     "copy-from": "mutagen_alpha_from_sample",
     "result": "mutagen_alpha",
+    "skill_used": "cooking",
     "id_suffix": "from_sample",
     "book_learn": [
       [
@@ -30656,6 +31168,7 @@
     "type": "recipe",
     "copy-from": "mutagen_beast",
     "result": "mutagen_beast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -30695,6 +31208,7 @@
     "type": "recipe",
     "copy-from": "mutagen_bird",
     "result": "mutagen_bird",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -30743,6 +31257,7 @@
     "type": "recipe",
     "copy-from": "mutagen_cattle",
     "result": "mutagen_cattle",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -30782,6 +31297,7 @@
     "type": "recipe",
     "copy-from": "mutagen_cephalopod",
     "result": "mutagen_cephalopod",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -30833,6 +31349,7 @@
     "type": "recipe",
     "copy-from": "mutagen_chimera",
     "result": "mutagen_chimera",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_chimera",
@@ -30874,6 +31391,7 @@
     "type": "recipe",
     "copy-from": "mutagen_elfa",
     "result": "mutagen_elfa",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_elfa",
@@ -30913,6 +31431,7 @@
     "type": "recipe",
     "copy-from": "mutagen_elfa_from_sample",
     "result": "mutagen_elfa",
+    "skill_used": "cooking",
     "id_suffix": "from_sample",
     "book_learn": [
       [
@@ -30943,6 +31462,7 @@
     "type": "recipe",
     "copy-from": "mutagen_feline",
     "result": "mutagen_feline",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -30982,6 +31502,7 @@
     "type": "recipe",
     "copy-from": "mutagen_fish",
     "result": "mutagen_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31037,6 +31558,7 @@
     "type": "recipe",
     "copy-from": "mutagen_from_serum",
     "result": "mutagen",
+    "skill_used": "cooking",
     "id_suffix": "from_serum",
     "book_learn": [
       [
@@ -31065,6 +31587,7 @@
     "type": "recipe",
     "copy-from": "mutagen_insect",
     "result": "mutagen_insect",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_maiar",
@@ -31128,6 +31651,7 @@
     "type": "recipe",
     "copy-from": "mutagen_lizard",
     "result": "mutagen_lizard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31171,6 +31695,7 @@
     "type": "recipe",
     "copy-from": "mutagen_lupine",
     "result": "mutagen_lupine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31210,6 +31735,7 @@
     "type": "recipe",
     "copy-from": "mutagen_makeshift",
     "result": "mutagen",
+    "skill_used": "cooking",
     "id_suffix": "makeshift",
     "book_learn": [
       [
@@ -31310,6 +31836,7 @@
     "type": "recipe",
     "copy-from": "mutagen_medical",
     "result": "mutagen_medical",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_medicalmut",
@@ -31411,6 +31938,7 @@
     "type": "recipe",
     "copy-from": "mutagen_medical_from_sample",
     "result": "mutagen_medical",
+    "skill_used": "cooking",
     "id_suffix": "from_sample",
     "book_learn": [
       [
@@ -31441,6 +31969,7 @@
     "type": "recipe",
     "copy-from": "mutagen_mouse",
     "result": "mutagen_mouse",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31480,6 +32009,7 @@
     "type": "recipe",
     "copy-from": "mutagen_plant",
     "result": "mutagen_plant",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -31527,6 +32057,7 @@
     "type": "recipe",
     "copy-from": "mutagen_rabbit",
     "result": "mutagen_rabbit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31570,6 +32101,7 @@
     "type": "recipe",
     "copy-from": "mutagen_raptor",
     "result": "mutagen_raptor",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_raptor",
@@ -31605,6 +32137,7 @@
     "type": "recipe",
     "copy-from": "mutagen_rat",
     "result": "mutagen_rat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -31644,6 +32177,7 @@
     "type": "recipe",
     "copy-from": "mutagen_serpent",
     "result": "mutagen_serpent",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31687,6 +32221,7 @@
     "type": "recipe",
     "copy-from": "mutagen_slime",
     "result": "mutagen_slime",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_maiar",
@@ -31734,6 +32269,7 @@
     "type": "recipe",
     "copy-from": "mutagen_spider",
     "result": "mutagen_spider",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_maiar",
@@ -31777,6 +32313,7 @@
     "type": "recipe",
     "copy-from": "mutagen_troglobite",
     "result": "mutagen_troglobite",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_maiar",
@@ -31816,6 +32353,7 @@
     "type": "recipe",
     "copy-from": "mutagen_ursine",
     "result": "mutagen_ursine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_animal",
@@ -31855,6 +32393,7 @@
     "type": "recipe",
     "copy-from": "mutant_blood_concentrate",
     "result": "mutant_blood_concentrate",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -31899,6 +32438,7 @@
     "type": "recipe",
     "copy-from": "mutant_human_cooked",
     "result": "mutant_human_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -31933,6 +32473,7 @@
     "type": "recipe",
     "copy-from": "mutant_human_cooked_seasoned",
     "result": "mutant_human_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -31974,6 +32515,7 @@
     "type": "recipe",
     "copy-from": "mutant_human_lard",
     "result": "mutant_human_lard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32012,6 +32554,7 @@
     "type": "recipe",
     "copy-from": "mutant_human_tallow",
     "result": "mutant_human_tallow",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32060,6 +32603,7 @@
     "type": "recipe",
     "copy-from": "mutant_lard",
     "result": "mutant_lard",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32098,6 +32642,7 @@
     "type": "recipe",
     "copy-from": "mutant_meat_cooked",
     "result": "mutant_meat_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32132,6 +32677,7 @@
     "type": "recipe",
     "copy-from": "mutant_meat_cooked_seasoned",
     "result": "mutant_meat_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32173,6 +32719,7 @@
     "type": "recipe",
     "copy-from": "mutant_meat_scrap_cooked",
     "result": "mutant_meat_scrap_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32207,6 +32754,7 @@
     "type": "recipe",
     "copy-from": "mutant_meat_scrap_cooked_seasoned",
     "result": "mutant_meat_scrap_cooked_seasoned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32248,6 +32796,7 @@
     "type": "recipe",
     "copy-from": "mutant_offal",
     "result": "mutant_offal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32271,6 +32820,7 @@
     "type": "recipe",
     "copy-from": "mutant_tallow",
     "result": "mutant_tallow",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32319,6 +32869,7 @@
     "type": "recipe",
     "copy-from": "mycus_juice",
     "result": "mycus_juice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32366,6 +32917,7 @@
     "type": "recipe",
     "copy-from": "nachos",
     "result": "nachos",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -32425,6 +32977,7 @@
     "type": "recipe",
     "copy-from": "nachosc",
     "result": "nachosc",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32474,6 +33027,7 @@
     "type": "recipe",
     "copy-from": "nachosm",
     "result": "nachosm",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32527,6 +33081,7 @@
     "type": "recipe",
     "copy-from": "nachosmc",
     "result": "nachosmc",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32591,6 +33146,7 @@
     "type": "recipe",
     "copy-from": "napalm",
     "result": "napalm",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -32675,6 +33231,7 @@
     "type": "recipe",
     "copy-from": "neoprene",
     "result": "neoprene",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -32777,6 +33334,7 @@
     "type": "recipe",
     "copy-from": "noodles_kimchi",
     "result": "noodles_kimchi",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -32866,6 +33424,7 @@
     "type": "recipe",
     "copy-from": "nopalitos",
     "result": "nopalitos",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32904,6 +33463,7 @@
     "type": "recipe",
     "copy-from": "oatmeal",
     "result": "oatmeal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32942,6 +33502,7 @@
     "type": "recipe",
     "copy-from": "oatmeal_cooked",
     "result": "oatmeal_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -32986,6 +33547,7 @@
     "type": "recipe",
     "copy-from": "oatmeal_deluxe",
     "result": "oatmeal_deluxe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33152,6 +33714,7 @@
     "type": "recipe",
     "copy-from": "oatmeal_mortar",
     "result": "oatmeal",
+    "skill_used": "cooking",
     "id_suffix": "mortar",
     "book_learn": [
       [
@@ -33187,6 +33750,7 @@
     "type": "recipe",
     "copy-from": "oatmeal_with_food_processor",
     "result": "oatmeal",
+    "skill_used": "cooking",
     "id_suffix": "with_food_processor",
     "book_learn": [
       [
@@ -33215,6 +33779,7 @@
     "type": "recipe",
     "copy-from": "offal",
     "result": "offal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33258,6 +33823,7 @@
     "type": "recipe",
     "copy-from": "offal_canned",
     "result": "offal_canned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -33345,6 +33911,7 @@
     "type": "recipe",
     "copy-from": "offal_canned_jarred",
     "result": "offal_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -33415,6 +33982,7 @@
     "type": "recipe",
     "copy-from": "offal_canned_jarred_3l",
     "result": "offal_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -33485,6 +34053,7 @@
     "type": "recipe",
     "copy-from": "offal_cooked",
     "result": "offal_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33527,6 +34096,7 @@
     "type": "recipe",
     "copy-from": "offal_pickled_jarred",
     "result": "offal_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -33605,6 +34175,7 @@
     "type": "recipe",
     "copy-from": "oj",
     "result": "oj",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33642,6 +34213,7 @@
     "type": "recipe",
     "copy-from": "onigiri",
     "result": "onigiri",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -33748,6 +34320,7 @@
     "type": "recipe",
     "copy-from": "onion_rings",
     "result": "onion_rings",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33804,6 +34377,7 @@
     "type": "recipe",
     "copy-from": "orangesoda",
     "result": "orangesoda",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33847,6 +34421,7 @@
     "type": "recipe",
     "copy-from": "orangesoda_syrup",
     "result": "orangesoda_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -33913,6 +34488,7 @@
     "type": "recipe",
     "copy-from": "oxy_powder",
     "result": "oxy_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -33995,6 +34571,7 @@
     "type": "recipe",
     "copy-from": "oxyacetylene",
     "result": "oxyacetylene",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -34052,6 +34629,7 @@
     "type": "recipe",
     "copy-from": "pancakes",
     "result": "pancakes",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34127,6 +34705,7 @@
     "type": "recipe",
     "copy-from": "peanutbutter",
     "result": "peanutbutter",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34174,6 +34753,7 @@
     "type": "recipe",
     "copy-from": "peanutbutter_imitation",
     "result": "peanutbutter_imitation",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34269,6 +34849,7 @@
     "type": "recipe",
     "copy-from": "pecan_roasted",
     "result": "pecan_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34303,6 +34884,7 @@
     "type": "recipe",
     "copy-from": "pelmeni",
     "result": "pelmeni",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34362,6 +34944,7 @@
     "type": "recipe",
     "copy-from": "pemmican",
     "result": "pemmican",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34456,6 +35039,7 @@
     "type": "recipe",
     "copy-from": "pheromone",
     "result": "pheromone",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -34506,6 +35090,7 @@
     "type": "recipe",
     "copy-from": "pickles_ferment",
     "result": "pickles_ferment",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "fermenting_book",
@@ -34580,6 +35165,7 @@
     "type": "recipe",
     "copy-from": "pie",
     "result": "pie",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -34661,6 +35247,7 @@
     "type": "recipe",
     "copy-from": "pie_maple",
     "result": "pie_maple",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -34746,6 +35333,7 @@
     "type": "recipe",
     "copy-from": "pie_meat",
     "result": "pie_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -34833,6 +35421,7 @@
     "type": "recipe",
     "copy-from": "pie_veggy",
     "result": "pie_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "baking_book",
@@ -34900,6 +35489,7 @@
     "type": "recipe",
     "copy-from": "pilk",
     "result": "pilk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34925,6 +35515,7 @@
     "type": "recipe",
     "copy-from": "pine_nuts",
     "result": "pine_nuts",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -34953,6 +35544,7 @@
     "type": "recipe",
     "copy-from": "pine_soda",
     "result": "pine_soda",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35010,6 +35602,7 @@
     "type": "recipe",
     "copy-from": "pine_tea",
     "result": "pine_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -35082,6 +35675,7 @@
     "type": "recipe",
     "copy-from": "pistachio_roasted",
     "result": "pistachio_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35116,6 +35710,7 @@
     "type": "recipe",
     "copy-from": "pizza_cheese",
     "result": "pizza_cheese",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -35203,6 +35798,7 @@
     "type": "recipe",
     "copy-from": "pizza_meat",
     "result": "pizza_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -35295,6 +35891,7 @@
     "type": "recipe",
     "copy-from": "pizza_supreme",
     "result": "pizza_supreme",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -35417,6 +36014,7 @@
     "type": "recipe",
     "copy-from": "pizza_veggy",
     "result": "pizza_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -35536,6 +36134,7 @@
     "type": "recipe",
     "copy-from": "plastic_chunk",
     "result": "plastic_chunk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35585,6 +36184,7 @@
     "type": "recipe",
     "copy-from": "popcorn",
     "result": "popcorn",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35619,6 +36219,7 @@
     "type": "recipe",
     "copy-from": "popcorn2",
     "result": "popcorn2",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35648,6 +36249,7 @@
     "type": "recipe",
     "copy-from": "popcorn3",
     "result": "popcorn3",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35698,6 +36300,7 @@
     "type": "recipe",
     "copy-from": "poppy_pain",
     "result": "poppy_pain",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -35760,6 +36363,7 @@
     "type": "recipe",
     "copy-from": "poppy_sleep",
     "result": "poppy_sleep",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -35822,6 +36426,7 @@
     "type": "recipe",
     "copy-from": "poppysyrup",
     "result": "poppysyrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -35884,6 +36489,7 @@
     "type": "recipe",
     "copy-from": "porridge_cooked",
     "result": "porridge_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -35932,6 +36538,7 @@
     "type": "recipe",
     "copy-from": "pot_copper_electroplating",
     "result": "pot_copper",
+    "skill_used": "cooking",
     "id_suffix": "electroplating",
     "book_learn": [
       [
@@ -35996,6 +36603,7 @@
     "type": "recipe",
     "copy-from": "potato_baked",
     "result": "potato_baked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36034,6 +36642,7 @@
     "type": "recipe",
     "copy-from": "potted_meat",
     "result": "potted_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -36113,6 +36722,7 @@
     "type": "recipe",
     "copy-from": "powder_eggs",
     "result": "powder_eggs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36145,6 +36755,7 @@
     "type": "recipe",
     "copy-from": "powder_eggs_ant",
     "result": "powder_eggs",
+    "skill_used": "cooking",
     "id_suffix": "ant",
     "book_learn": [
       [
@@ -36177,6 +36788,7 @@
     "type": "recipe",
     "copy-from": "protein_drink",
     "result": "protein_drink",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36202,6 +36814,7 @@
     "type": "recipe",
     "copy-from": "protein_powder",
     "result": "protein_powder",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36246,6 +36859,7 @@
     "type": "recipe",
     "copy-from": "protein_powder_with_from_food_processor",
     "result": "protein_powder",
+    "skill_used": "cooking",
     "id_suffix": "with_from_food_processor",
     "book_learn": [
       [
@@ -36291,6 +36905,7 @@
     "type": "recipe",
     "copy-from": "protein_shake",
     "result": "protein_shake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36337,6 +36952,7 @@
     "type": "recipe",
     "copy-from": "prussian_blue",
     "result": "prussian_blue",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -36427,6 +37043,7 @@
     "type": "recipe",
     "copy-from": "pur_tablets",
     "result": "pur_tablets",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -36501,6 +37118,7 @@
     "type": "recipe",
     "copy-from": "purifier",
     "result": "purifier",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "record_patient",
@@ -36552,6 +37170,7 @@
     "type": "recipe",
     "copy-from": "purifier_smart_shot",
     "result": "purifier_smart_shot",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_alpha",
@@ -36612,6 +37231,7 @@
     "type": "recipe",
     "copy-from": "purple_drink",
     "result": "purple_drink",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36655,6 +37275,7 @@
     "type": "recipe",
     "copy-from": "purple_drink_syrup",
     "result": "purple_drink_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36713,6 +37334,7 @@
     "type": "recipe",
     "copy-from": "quesadilla_cheese",
     "result": "quesadilla_cheese",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36754,6 +37376,7 @@
     "type": "recipe",
     "copy-from": "quikclot",
     "result": "quikclot",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_firstaid",
@@ -36818,6 +37441,7 @@
     "type": "recipe",
     "copy-from": "rehydrated_fish",
     "result": "rehydrated_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36849,6 +37473,7 @@
     "type": "recipe",
     "copy-from": "rehydrated_fruit",
     "result": "rehydrated_fruit",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36880,6 +37505,7 @@
     "type": "recipe",
     "copy-from": "rehydrated_meat",
     "result": "rehydrated_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36911,6 +37537,7 @@
     "type": "recipe",
     "copy-from": "rehydrated_veggy",
     "result": "rehydrated_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -36942,6 +37569,7 @@
     "type": "recipe",
     "copy-from": "rehydration_drink",
     "result": "rehydration_drink",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_firstaid",
@@ -36991,6 +37619,7 @@
     "type": "recipe",
     "copy-from": "rennet",
     "result": "rennet",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -37074,6 +37703,7 @@
     "type": "recipe",
     "copy-from": "rice_cooked",
     "result": "rice_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37118,6 +37748,7 @@
     "type": "recipe",
     "copy-from": "roasted_coffee_bean",
     "result": "roasted_coffee_bean",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37152,6 +37783,7 @@
     "type": "recipe",
     "copy-from": "rootbeer",
     "result": "rootbeer",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37201,6 +37833,7 @@
     "type": "recipe",
     "copy-from": "rootbeer_syrup",
     "result": "rootbeer_syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37259,6 +37892,7 @@
     "type": "recipe",
     "copy-from": "royal_beef",
     "result": "royal_beef",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37308,6 +37942,7 @@
     "type": "recipe",
     "copy-from": "rum",
     "result": "rum",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -37354,6 +37989,7 @@
     "type": "recipe",
     "copy-from": "salsa",
     "result": "salsa",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -37413,6 +38049,7 @@
     "type": "recipe",
     "copy-from": "salsify_baked",
     "result": "salsify_baked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37447,6 +38084,7 @@
     "type": "recipe",
     "copy-from": "salsify_omelette",
     "result": "salsify_omelette",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37488,6 +38126,7 @@
     "type": "recipe",
     "copy-from": "salsify_omelette_from_powder",
     "result": "salsify_omelette",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -37540,6 +38179,7 @@
     "type": "recipe",
     "copy-from": "salt",
     "result": "salt",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -37592,6 +38232,7 @@
     "type": "recipe",
     "copy-from": "salt_from_hickory",
     "result": "salt",
+    "skill_used": "cooking",
     "id_suffix": "from_hickory",
     "book_learn": [
       [
@@ -37641,6 +38282,7 @@
     "type": "recipe",
     "copy-from": "salt_from_mineral",
     "result": "salt",
+    "skill_used": "cooking",
     "id_suffix": "from_mineral",
     "book_learn": [
       [
@@ -37686,6 +38328,7 @@
     "type": "recipe",
     "copy-from": "salt_from_salt_water",
     "result": "salt",
+    "skill_used": "cooking",
     "id_suffix": "from_salt_water",
     "book_learn": [
       [
@@ -37725,6 +38368,7 @@
     "type": "recipe",
     "copy-from": "salt_water",
     "result": "salt_water",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37754,6 +38398,7 @@
     "type": "recipe",
     "copy-from": "salted_fish",
     "result": "salted_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37789,6 +38434,7 @@
     "type": "recipe",
     "copy-from": "salted_fish_vacuum_packed",
     "result": "salted_fish",
+    "skill_used": "cooking",
     "id_suffix": "vacuum_packed",
     "book_learn": [
       [
@@ -37844,6 +38490,7 @@
     "type": "recipe",
     "copy-from": "samhap",
     "result": "samhap",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -37925,6 +38572,7 @@
     "type": "recipe",
     "copy-from": "sandwich_cheese",
     "result": "sandwich_cheese",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37958,6 +38606,7 @@
     "type": "recipe",
     "copy-from": "sandwich_cheese_grilled",
     "result": "sandwich_cheese_grilled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -37992,6 +38641,7 @@
     "type": "recipe",
     "copy-from": "sandwich_deluxe",
     "result": "sandwich_deluxe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38233,6 +38883,7 @@
     "type": "recipe",
     "copy-from": "sandwich_deluxe_nocheese",
     "result": "sandwich_deluxe_nocheese",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38284,6 +38935,7 @@
     "type": "recipe",
     "copy-from": "sandwich_fairy",
     "result": "sandwich_fairy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "mag_glam",
@@ -38325,6 +38977,7 @@
     "type": "recipe",
     "copy-from": "sandwich_honey",
     "result": "sandwich_honey",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38355,6 +39008,7 @@
     "type": "recipe",
     "copy-from": "sandwich_jam",
     "result": "sandwich_jam",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38381,6 +39035,7 @@
     "type": "recipe",
     "copy-from": "sandwich_okay",
     "result": "sandwich_okay",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38421,6 +39076,7 @@
     "type": "recipe",
     "copy-from": "sandwich_pb",
     "result": "sandwich_pb",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38451,6 +39107,7 @@
     "type": "recipe",
     "copy-from": "sandwich_pbh",
     "result": "sandwich_pbh",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38495,6 +39152,7 @@
     "type": "recipe",
     "copy-from": "sandwich_pbj",
     "result": "sandwich_pbj",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38531,6 +39189,7 @@
     "type": "recipe",
     "copy-from": "sandwich_pbm",
     "result": "sandwich_pbm",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38567,6 +39226,7 @@
     "type": "recipe",
     "copy-from": "sandwich_sauce",
     "result": "sandwich_sauce",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38602,6 +39262,7 @@
     "type": "recipe",
     "copy-from": "sandwich_t",
     "result": "sandwich_t",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38635,6 +39296,7 @@
     "type": "recipe",
     "copy-from": "sandwich_veggy",
     "result": "sandwich_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38668,6 +39330,7 @@
     "type": "recipe",
     "copy-from": "sashimi",
     "result": "sashimi",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -38766,6 +39429,7 @@
     "type": "recipe",
     "copy-from": "sauce_pesto",
     "result": "sauce_pesto",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -38825,6 +39489,7 @@
     "type": "recipe",
     "copy-from": "sauce_red",
     "result": "sauce_red",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -38881,6 +39546,7 @@
     "type": "recipe",
     "copy-from": "sauce_red_canned",
     "result": "sauce_red",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -38968,6 +39634,7 @@
     "type": "recipe",
     "copy-from": "sauce_red_jarred",
     "result": "sauce_red",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -39045,6 +39712,7 @@
     "type": "recipe",
     "copy-from": "sauce_red_jarred_3l",
     "result": "sauce_red",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -39122,6 +39790,7 @@
     "type": "recipe",
     "copy-from": "sauerkraut_ferment",
     "result": "sauerkraut_ferment",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "fermenting_book",
@@ -39210,6 +39879,7 @@
     "type": "recipe",
     "copy-from": "sauerkraut_onions",
     "result": "sauerkraut_onions",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "fermenting_book",
@@ -39269,6 +39939,7 @@
     "type": "recipe",
     "copy-from": "sausage",
     "result": "sausage",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -39380,6 +40051,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood",
     "result": "sausage_blood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -39493,6 +40165,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood_cooked",
     "result": "sausage_blood_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -39527,6 +40200,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood_large",
     "result": "sausage_blood",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -39649,6 +40323,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood_raw",
     "result": "sausage_blood_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -39750,6 +40425,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood_raw_large",
     "result": "sausage_blood_raw",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -39860,6 +40536,7 @@
     "type": "recipe",
     "copy-from": "sausage_blood_smoke",
     "result": "sausage_blood",
+    "skill_used": "cooking",
     "id_suffix": "smoke",
     "book_learn": [
       [
@@ -39906,6 +40583,7 @@
     "type": "recipe",
     "copy-from": "sausage_casings",
     "result": "sausage_casings",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -39991,6 +40669,7 @@
     "type": "recipe",
     "copy-from": "sausage_casings_plastic",
     "result": "sausage_casings_plastic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "survival_book",
@@ -40045,6 +40724,7 @@
     "type": "recipe",
     "copy-from": "sausage_condiment",
     "result": "sausage_condiment",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40072,6 +40752,7 @@
     "type": "recipe",
     "copy-from": "sausage_cooked",
     "result": "sausage_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40106,6 +40787,7 @@
     "type": "recipe",
     "copy-from": "sausage_raw",
     "result": "sausage_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -40204,6 +40886,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland",
     "result": "sausage_wasteland",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40308,6 +40991,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland_cooked",
     "result": "sausage_wasteland_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40342,6 +41026,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland_large",
     "result": "sausage_wasteland",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -40455,6 +41140,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland_raw",
     "result": "sausage_wasteland_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40551,6 +41237,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland_raw_large",
     "result": "sausage_wasteland_raw",
+    "skill_used": "cooking",
     "id_suffix": "large",
     "book_learn": [
       [
@@ -40656,6 +41343,7 @@
     "type": "recipe",
     "copy-from": "sausage_wasteland_smoke",
     "result": "sausage_wasteland",
+    "skill_used": "cooking",
     "id_suffix": "smoke",
     "book_learn": [
       [
@@ -40694,6 +41382,7 @@
     "type": "recipe",
     "copy-from": "sausagegravy",
     "result": "sausagegravy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40765,6 +41454,7 @@
     "type": "recipe",
     "copy-from": "scrambled_eggs",
     "result": "scrambled_eggs",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -40800,6 +41490,7 @@
     "type": "recipe",
     "copy-from": "scrambled_eggs_from_powder",
     "result": "scrambled_eggs",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -40846,6 +41537,7 @@
     "type": "recipe",
     "copy-from": "scrambledeggsandbrain",
     "result": "scrambledeggsandbrain",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "offalcooking",
@@ -40944,6 +41636,7 @@
     "type": "recipe",
     "copy-from": "seasoning_italian",
     "result": "seasoning_italian",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -41004,6 +41697,7 @@
     "type": "recipe",
     "copy-from": "seasoning_salt",
     "result": "seasoning_salt",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -41130,6 +41824,7 @@
     "type": "recipe",
     "copy-from": "shield_scute",
     "result": "shield_scute",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_tailor",
@@ -41179,6 +41874,7 @@
     "type": "recipe",
     "copy-from": "sikhye",
     "result": "sikhye",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -41237,6 +41933,7 @@
     "type": "recipe",
     "copy-from": "sizzurp",
     "result": "sizzurp",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41344,6 +42041,7 @@
     "type": "recipe",
     "copy-from": "slime_scrap",
     "result": "slime_scrap",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "recipe_creepy",
@@ -41394,6 +42092,7 @@
     "type": "recipe",
     "copy-from": "sloppyjoe",
     "result": "sloppyjoe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "sweets_book",
@@ -41478,6 +42177,7 @@
     "type": "recipe",
     "copy-from": "small_hstomach_boiled",
     "result": "small_hstomach_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41522,6 +42222,7 @@
     "type": "recipe",
     "copy-from": "small_stomach_boiled",
     "result": "small_stomach_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41566,6 +42267,7 @@
     "type": "recipe",
     "copy-from": "smokebomb",
     "result": "smokebomb",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41644,6 +42346,7 @@
     "type": "recipe",
     "copy-from": "smores",
     "result": "smores",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "sweets_book",
@@ -41695,6 +42398,7 @@
     "type": "recipe",
     "copy-from": "soap",
     "result": "soap",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41755,6 +42459,7 @@
     "type": "recipe",
     "copy-from": "soap_flakes",
     "result": "soap_flakes",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41780,6 +42485,7 @@
     "type": "recipe",
     "copy-from": "soapy_water",
     "result": "soapy_water",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41810,6 +42516,7 @@
     "type": "recipe",
     "copy-from": "soup_blood",
     "result": "soup_blood",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -41903,6 +42610,7 @@
     "type": "recipe",
     "copy-from": "soup_blood_canned",
     "result": "soup_blood",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -42027,6 +42735,7 @@
     "type": "recipe",
     "copy-from": "soup_blood_jarred",
     "result": "soup_blood",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -42133,6 +42842,7 @@
     "type": "recipe",
     "copy-from": "soup_blood_jarred_3l",
     "result": "soup_blood",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -42239,6 +42949,7 @@
     "type": "recipe",
     "copy-from": "soup_cullenskink",
     "result": "soup_cullenskink",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -42322,6 +43033,7 @@
     "type": "recipe",
     "copy-from": "soup_fish",
     "result": "soup_fish",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -42348,6 +43060,7 @@
     "type": "recipe",
     "copy-from": "soup_fish_canned",
     "result": "soup_fish",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -42411,6 +43124,7 @@
     "type": "recipe",
     "copy-from": "soup_fish_jarred",
     "result": "soup_fish",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -42466,6 +43180,7 @@
     "type": "recipe",
     "copy-from": "soup_fish_jarred_3l",
     "result": "soup_fish",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -42521,6 +43236,7 @@
     "type": "recipe",
     "copy-from": "soup_meat",
     "result": "soup_meat",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -42547,6 +43263,7 @@
     "type": "recipe",
     "copy-from": "soup_meat_canned",
     "result": "soup_meat",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -42610,6 +43327,7 @@
     "type": "recipe",
     "copy-from": "soup_meat_jarred",
     "result": "soup_meat",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -42665,6 +43383,7 @@
     "type": "recipe",
     "copy-from": "soup_meat_jarred_3l",
     "result": "soup_meat",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -42720,6 +43439,7 @@
     "type": "recipe",
     "copy-from": "soup_mushroom",
     "result": "soup_mushroom",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -42746,6 +43466,7 @@
     "type": "recipe",
     "copy-from": "soup_mushroom_canned",
     "result": "soup_mushroom",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -42809,6 +43530,7 @@
     "type": "recipe",
     "copy-from": "soup_mushroom_jarred",
     "result": "soup_mushroom",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -42864,6 +43586,7 @@
     "type": "recipe",
     "copy-from": "soup_mushroom_jarred_3l",
     "result": "soup_mushroom",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -42919,6 +43642,7 @@
     "type": "recipe",
     "copy-from": "soup_veggy",
     "result": "soup_veggy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -42945,6 +43669,7 @@
     "type": "recipe",
     "copy-from": "soup_veggy_canned",
     "result": "soup_veggy",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -43008,6 +43733,7 @@
     "type": "recipe",
     "copy-from": "soup_veggy_jarred",
     "result": "soup_veggy",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -43067,6 +43793,7 @@
     "type": "recipe",
     "copy-from": "soup_veggy_jarred_3l",
     "result": "soup_veggy",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -43126,6 +43853,7 @@
     "type": "recipe",
     "copy-from": "soup_woods",
     "result": "soup_woods",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43152,6 +43880,7 @@
     "type": "recipe",
     "copy-from": "soup_woods_canned",
     "result": "soup_woods",
+    "skill_used": "cooking",
     "id_suffix": "canned",
     "book_learn": [
       [
@@ -43215,6 +43944,7 @@
     "type": "recipe",
     "copy-from": "soup_woods_jarred",
     "result": "soup_woods",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -43270,6 +44000,7 @@
     "type": "recipe",
     "copy-from": "soup_woods_jarred_3l",
     "result": "soup_woods",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -43325,6 +44056,7 @@
     "type": "recipe",
     "copy-from": "sourdough_bread",
     "result": "sourdough_bread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43375,6 +44107,7 @@
     "type": "recipe",
     "copy-from": "sourdough_split_uncovered",
     "result": "sourdough_split_uncovered",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43416,6 +44149,7 @@
     "type": "recipe",
     "copy-from": "sourdough_young_uncovered",
     "result": "sourdough_young_uncovered",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43451,6 +44185,7 @@
     "type": "recipe",
     "copy-from": "soy_milk",
     "result": "soy_milk",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43503,6 +44238,7 @@
     "type": "recipe",
     "copy-from": "soy_nuts",
     "result": "soy_nuts",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43537,6 +44273,7 @@
     "type": "recipe",
     "copy-from": "soysauce_acid_hydrolysis",
     "result": "soysauce",
+    "skill_used": "cooking",
     "id_suffix": "acid_hydrolysis",
     "book_learn": [
       [
@@ -43612,6 +44349,7 @@
     "type": "recipe",
     "copy-from": "soysauce_traditional",
     "result": "soysauce",
+    "skill_used": "cooking",
     "id_suffix": "traditional",
     "book_learn": [
       [
@@ -43685,6 +44423,7 @@
     "type": "recipe",
     "copy-from": "space_cake",
     "result": "space_cake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -43775,6 +44514,7 @@
     "type": "recipe",
     "copy-from": "spaghetti_bolognese",
     "result": "spaghetti_bolognese",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -43868,6 +44608,7 @@
     "type": "recipe",
     "copy-from": "spaghetti_cooked",
     "result": "spaghetti_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -43924,6 +44665,7 @@
     "type": "recipe",
     "copy-from": "spaghetti_pesto",
     "result": "spaghetti_pesto",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_italian",
@@ -44029,6 +44771,7 @@
     "type": "recipe",
     "copy-from": "spaghetti_raw",
     "result": "spaghetti_raw",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44073,6 +44816,7 @@
     "type": "recipe",
     "copy-from": "spanish_omelette",
     "result": "spanish_omelette",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44118,6 +44862,7 @@
     "type": "recipe",
     "copy-from": "spanish_omelette_from_powder",
     "result": "spanish_omelette",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -44170,6 +44915,7 @@
     "type": "recipe",
     "copy-from": "spezi",
     "result": "spezi",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44195,6 +44941,7 @@
     "type": "recipe",
     "copy-from": "sponge_cake",
     "result": "sponge_cake",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -44279,6 +45026,7 @@
     "type": "recipe",
     "copy-from": "spray_paint",
     "result": "spray_paint",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44344,6 +45092,7 @@
     "type": "recipe",
     "copy-from": "spurge_tea",
     "result": "spurge_tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "pocket_survival",
@@ -44412,6 +45161,7 @@
     "type": "recipe",
     "copy-from": "starch",
     "result": "starch",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44449,6 +45199,7 @@
     "type": "recipe",
     "copy-from": "starch_from_fibrous_stuff",
     "result": "starch",
+    "skill_used": "cooking",
     "id_suffix": "from_fibrous_stuff",
     "book_learn": [
       [
@@ -44483,6 +45234,7 @@
     "type": "recipe",
     "copy-from": "stewed_tripe",
     "result": "stewed_tripe",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook",
@@ -44605,6 +45357,7 @@
     "type": "recipe",
     "copy-from": "stomach_boiled",
     "result": "stomach_boiled",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44649,6 +45402,7 @@
     "type": "recipe",
     "copy-from": "sugar",
     "result": "sugar",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44683,6 +45437,7 @@
     "type": "recipe",
     "copy-from": "sugar_fried",
     "result": "sugar_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -44727,6 +45482,7 @@
     "type": "recipe",
     "copy-from": "sugar_from_beets",
     "result": "sugar",
+    "skill_used": "cooking",
     "id_suffix": "from_beets",
     "book_learn": [
       [
@@ -44799,6 +45555,7 @@
     "type": "recipe",
     "copy-from": "sugar_from_sweets",
     "result": "sugar",
+    "skill_used": "cooking",
     "id_suffix": "from_sweets",
     "book_learn": [
       [
@@ -44911,6 +45668,7 @@
     "type": "recipe",
     "copy-from": "sugar_from_wood",
     "result": "sugar",
+    "skill_used": "cooking",
     "id_suffix": "from_wood",
     "book_learn": [
       [
@@ -44981,6 +45739,7 @@
     "type": "recipe",
     "copy-from": "suicidesoda",
     "result": "suicidesoda",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45036,6 +45795,7 @@
     "type": "recipe",
     "copy-from": "superglue",
     "result": "superglue",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45136,6 +45896,7 @@
     "type": "recipe",
     "copy-from": "sushi_fishroll",
     "result": "sushi_fishroll",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -45243,6 +46004,7 @@
     "type": "recipe",
     "copy-from": "sushi_meatroll",
     "result": "sushi_meatroll",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -45351,6 +46113,7 @@
     "type": "recipe",
     "copy-from": "sushi_rice",
     "result": "sushi_rice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -45435,6 +46198,7 @@
     "type": "recipe",
     "copy-from": "sushi_veggyroll",
     "result": "sushi_veggyroll",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -45578,6 +46342,7 @@
     "type": "recipe",
     "copy-from": "sweet_sausage",
     "result": "sweet_sausage",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "family_cookbook",
@@ -45668,6 +46433,7 @@
     "type": "recipe",
     "copy-from": "sweet_water",
     "result": "sweet_water",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45713,6 +46479,7 @@
     "type": "recipe",
     "copy-from": "sweetbread_cooked",
     "result": "sweetbread_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45747,6 +46514,7 @@
     "type": "recipe",
     "copy-from": "syrup",
     "result": "syrup",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45787,6 +46555,7 @@
     "type": "recipe",
     "copy-from": "taco",
     "result": "taco",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -45854,6 +46623,7 @@
     "type": "recipe",
     "copy-from": "taint_tornado",
     "result": "taint_tornado",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "note_mutagen_conspiracy",
@@ -45899,6 +46669,7 @@
     "type": "recipe",
     "copy-from": "tallow",
     "result": "tallow",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -45947,6 +46718,7 @@
     "type": "recipe",
     "copy-from": "tallow_from_bone",
     "result": "tallow",
+    "skill_used": "cooking",
     "id_suffix": "from_bone",
     "book_learn": [
       [
@@ -45996,6 +46768,7 @@
     "type": "recipe",
     "copy-from": "tallow_tainted",
     "result": "tallow_tainted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46044,6 +46817,7 @@
     "type": "recipe",
     "copy-from": "tallow_tainted_from_bone",
     "result": "tallow_tainted",
+    "skill_used": "cooking",
     "id_suffix": "from_bone",
     "book_learn": [
       [
@@ -46093,6 +46867,7 @@
     "type": "recipe",
     "copy-from": "tea",
     "result": "tea",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46137,6 +46912,7 @@
     "type": "recipe",
     "copy-from": "tea_bark",
     "result": "tea_bark",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_survival",
@@ -46197,6 +46973,7 @@
     "type": "recipe",
     "copy-from": "tea_sweetened",
     "result": "tea_sweetened",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46248,6 +47025,7 @@
     "type": "recipe",
     "copy-from": "thc_liquid",
     "result": "thc_liquid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46312,6 +47090,7 @@
     "type": "recipe",
     "copy-from": "thc_liquid_unrefined",
     "result": "thc_liquid_unrefined",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46364,6 +47143,7 @@
     "type": "recipe",
     "copy-from": "thc_wax",
     "result": "thc_wax",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46408,6 +47188,7 @@
     "type": "recipe",
     "copy-from": "thorazine",
     "result": "thorazine",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -46482,6 +47263,7 @@
     "type": "recipe",
     "copy-from": "thyme_oil",
     "result": "thyme_oil",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "isherwood_herbal_remedies",
@@ -46538,6 +47320,7 @@
     "type": "recipe",
     "copy-from": "tin",
     "result": "tin",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -46625,6 +47408,7 @@
     "type": "recipe",
     "copy-from": "tin_from_lye",
     "result": "tin",
+    "skill_used": "cooking",
     "id_suffix": "from_lye",
     "book_learn": [
       [
@@ -46706,6 +47490,7 @@
     "type": "recipe",
     "copy-from": "toasterpastry",
     "result": "toasterpastry",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46734,6 +47519,7 @@
     "type": "recipe",
     "copy-from": "tobacco",
     "result": "tobacco",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -46765,6 +47551,7 @@
     "type": "recipe",
     "copy-from": "toettchen",
     "result": "toettchen",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "offalcooking",
@@ -46883,6 +47670,7 @@
     "type": "recipe",
     "copy-from": "tofu",
     "result": "tofu",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -46951,6 +47739,7 @@
     "type": "recipe",
     "copy-from": "tofu_fried",
     "result": "tofu_fried",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -46997,6 +47786,7 @@
     "type": "recipe",
     "copy-from": "tofu_kimchi",
     "result": "tofu_kimchi",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -47078,6 +47868,7 @@
     "type": "recipe",
     "copy-from": "tofu_rice",
     "result": "tofu_rice",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -47136,6 +47927,7 @@
     "type": "recipe",
     "copy-from": "tofu_stirfry",
     "result": "tofu_stirfry",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_east_asian",
@@ -47260,6 +48052,7 @@
     "type": "recipe",
     "copy-from": "tool_rocket_candy",
     "result": "tool_rocket_candy",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_anarch",
@@ -47315,6 +48108,7 @@
     "type": "recipe",
     "copy-from": "tortilla_corn",
     "result": "tortilla_corn",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_mexican",
@@ -47363,6 +48157,7 @@
     "type": "recipe",
     "copy-from": "veggy_aspic",
     "result": "veggy_aspic",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_daintydishes",
@@ -47422,6 +48217,7 @@
     "type": "recipe",
     "copy-from": "veggy_canned",
     "result": "veggy_canned",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "manual_sealing",
@@ -47509,6 +48305,7 @@
     "type": "recipe",
     "copy-from": "veggy_canned_jarred",
     "result": "veggy_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -47583,6 +48380,7 @@
     "type": "recipe",
     "copy-from": "veggy_canned_jarred_3l",
     "result": "veggy_canned",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -47657,6 +48455,7 @@
     "type": "recipe",
     "copy-from": "veggy_cooked",
     "result": "veggy_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -47691,6 +48490,7 @@
     "type": "recipe",
     "copy-from": "veggy_pickled_jarred",
     "result": "veggy_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred",
     "book_learn": [
       [
@@ -47840,6 +48640,7 @@
     "type": "recipe",
     "copy-from": "veggy_pickled_jarred_3l",
     "result": "veggy_pickled",
+    "skill_used": "cooking",
     "id_suffix": "jarred_3l",
     "book_learn": [
       [
@@ -47989,6 +48790,7 @@
     "type": "recipe",
     "copy-from": "veggy_salad",
     "result": "veggy_salad",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48182,6 +48984,7 @@
     "type": "recipe",
     "copy-from": "veggy_salted_vacuum_packed",
     "result": "veggy_salted",
+    "skill_used": "cooking",
     "id_suffix": "vacuum_packed",
     "book_learn": [
       [
@@ -48238,6 +49041,7 @@
     "type": "recipe",
     "copy-from": "veggy_sausage",
     "result": "veggy_sausage",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_foodfashions",
@@ -48311,6 +49115,7 @@
     "type": "recipe",
     "copy-from": "veggy_sausage_cooked",
     "result": "veggy_sausage_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "cookbook_foodfashions",
@@ -48385,6 +49190,7 @@
     "type": "recipe",
     "copy-from": "veggy_sausage_cooked_no_tofu",
     "result": "veggy_sausage_cooked",
+    "skill_used": "cooking",
     "id_suffix": "no_tofu",
     "book_learn": [
       [
@@ -48476,6 +49282,7 @@
     "type": "recipe",
     "copy-from": "veggy_sausage_no_tofu",
     "result": "veggy_sausage",
+    "skill_used": "cooking",
     "id_suffix": "no_tofu",
     "book_learn": [
       [
@@ -48566,6 +49373,7 @@
     "type": "recipe",
     "copy-from": "veggy_wild_cooked",
     "result": "veggy_wild_cooked",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48600,6 +49408,7 @@
     "type": "recipe",
     "copy-from": "vinegar",
     "result": "vinegar",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "vinegar_maker",
@@ -48629,6 +49438,7 @@
     "type": "recipe",
     "copy-from": "vodka_from_ethanol",
     "result": "vodka",
+    "skill_used": "cooking",
     "id_suffix": "from_ethanol",
     "book_learn": [
       [
@@ -48659,6 +49469,7 @@
     "type": "recipe",
     "copy-from": "vodka_from_wash",
     "result": "vodka",
+    "skill_used": "cooking",
     "id_suffix": "from_wash",
     "book_learn": [
       [
@@ -48706,6 +49517,7 @@
     "type": "recipe",
     "copy-from": "waffles",
     "result": "waffles",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48787,6 +49599,7 @@
     "type": "recipe",
     "copy-from": "walnut_roasted",
     "result": "walnut_roasted",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48821,6 +49634,7 @@
     "type": "recipe",
     "copy-from": "wastebread",
     "result": "wastebread",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48902,6 +49716,7 @@
     "type": "recipe",
     "copy-from": "water_acid",
     "result": "water_acid",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "adv_chemistry",
@@ -48939,6 +49754,7 @@
     "type": "recipe",
     "copy-from": "water_clean",
     "result": "water_clean",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -48973,6 +49789,7 @@
     "type": "recipe",
     "copy-from": "water_clean_using_water_purifier",
     "result": "water_clean",
+    "skill_used": "cooking",
     "id_suffix": "using_water_purifier",
     "book_learn": [
       [
@@ -49009,6 +49826,7 @@
     "type": "recipe",
     "copy-from": "whiskey",
     "result": "whiskey",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "distilling_cookbook",
@@ -49059,6 +49877,7 @@
     "type": "recipe",
     "copy-from": "wild_clay_yeast",
     "result": "wild_clay_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -49125,6 +49944,7 @@
     "type": "recipe",
     "copy-from": "wild_veggy_omelette",
     "result": "wild_veggy_omelette",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "compendium_cooking",
@@ -49166,6 +49986,7 @@
     "type": "recipe",
     "copy-from": "wild_veggy_omelette_from_powder",
     "result": "wild_veggy_omelette",
+    "skill_used": "cooking",
     "id_suffix": "from_powder",
     "book_learn": [
       [
@@ -49218,6 +50039,7 @@
     "type": "recipe",
     "copy-from": "wild_yeast",
     "result": "wild_yeast",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "brewing_cookbook",
@@ -49284,6 +50106,7 @@
     "type": "recipe",
     "copy-from": "zinc_metal",
     "result": "zinc_metal",
+    "skill_used": "cooking",
     "book_learn": [
       [
         "textbook_chemistry",
@@ -49331,6 +50154,7 @@
     "type": "recipe",
     "copy-from": "zinc_metal_chem_zinc",
     "result": "zinc_metal",
+    "skill_used": "cooking",
     "id_suffix": "chem_zinc",
     "book_learn": [
       [

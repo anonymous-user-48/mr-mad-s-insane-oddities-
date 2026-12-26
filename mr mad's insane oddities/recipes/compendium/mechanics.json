@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "1cyl_combustion",
     "result": "1cyl_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -118,6 +119,7 @@
     "type": "recipe",
     "copy-from": "1cyl_combustion_large",
     "result": "1cyl_combustion_large",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -233,6 +235,7 @@
     "type": "recipe",
     "copy-from": "2_shot_special",
     "result": "2_shot_special",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -274,6 +277,7 @@
     "type": "recipe",
     "copy-from": "3d_printer_advancedrig",
     "result": "3d_printer_advancedrig",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -335,6 +339,7 @@
     "type": "recipe",
     "copy-from": "3d_printer_basicrig",
     "result": "3d_printer_basicrig",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -396,6 +401,7 @@
     "type": "recipe",
     "copy-from": "android_arms",
     "result": "android_arms",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -473,6 +479,7 @@
     "type": "recipe",
     "copy-from": "android_chassis",
     "result": "android_chassis",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -522,6 +529,7 @@
     "type": "recipe",
     "copy-from": "android_legs",
     "result": "android_legs",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -603,6 +611,7 @@
     "type": "recipe",
     "copy-from": "arredondo_chute",
     "result": "arredondo_chute",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "mag_guns",
@@ -658,6 +667,7 @@
     "type": "recipe",
     "copy-from": "ashot",
     "result": "ashot",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -711,6 +721,7 @@
     "type": "recipe",
     "copy-from": "auger",
     "result": "auger",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -810,6 +821,7 @@
     "type": "recipe",
     "copy-from": "aux_flamer",
     "result": "aux_flamer",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -869,6 +881,7 @@
     "type": "recipe",
     "copy-from": "barrel_ported",
     "result": "barrel_ported",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -922,6 +935,7 @@
     "type": "recipe",
     "copy-from": "bigun",
     "result": "bigun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1013,6 +1027,7 @@
     "type": "recipe",
     "copy-from": "bomber_controls",
     "result": "bomber_controls",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1080,6 +1095,7 @@
     "type": "recipe",
     "copy-from": "broadfire_off",
     "result": "broadfire_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -1152,6 +1168,7 @@
     "type": "recipe",
     "copy-from": "cantilever_medium",
     "result": "cantilever_medium",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -1203,6 +1220,7 @@
     "type": "recipe",
     "copy-from": "cantilever_small",
     "result": "cantilever_small",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -1258,6 +1276,7 @@
     "type": "recipe",
     "copy-from": "car_headlight",
     "result": "car_headlight",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1311,6 +1330,7 @@
     "type": "recipe",
     "copy-from": "car_wide_headlight",
     "result": "car_wide_headlight",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1364,6 +1384,7 @@
     "type": "recipe",
     "copy-from": "cargo_lock",
     "result": "cargo_lock",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1412,6 +1433,7 @@
     "type": "recipe",
     "copy-from": "chainsaw_off",
     "result": "chainsaw_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -1475,6 +1497,7 @@
     "type": "recipe",
     "copy-from": "chemical_thrower",
     "result": "chemical_thrower",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1532,6 +1555,7 @@
     "type": "recipe",
     "copy-from": "clockworks",
     "result": "clockworks",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1590,6 +1614,7 @@
     "type": "recipe",
     "copy-from": "combatsaw_off",
     "result": "combatsaw_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1651,6 +1676,7 @@
     "type": "recipe",
     "copy-from": "condensor_coil",
     "result": "condensor_coil",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -1703,6 +1729,7 @@
     "type": "recipe",
     "copy-from": "copbot_chassis",
     "result": "copbot_chassis",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -1752,6 +1779,7 @@
     "type": "recipe",
     "copy-from": "crafted_suppressor",
     "result": "crafted_suppressor",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1797,6 +1825,7 @@
     "type": "recipe",
     "copy-from": "crossbow_draw_assist",
     "result": "crossbow_draw_assist",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1867,6 +1896,7 @@
     "type": "recipe",
     "copy-from": "crude_picklock",
     "result": "crude_picklock",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -1892,6 +1922,7 @@
     "type": "recipe",
     "copy-from": "delay_fuze",
     "result": "delay_fuze",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_traps_mil",
@@ -1995,6 +2026,7 @@
     "type": "recipe",
     "copy-from": "directed_floodlight",
     "result": "directed_floodlight",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_electronics",
@@ -2048,6 +2080,7 @@
     "type": "recipe",
     "copy-from": "doublespeargun",
     "result": "doublespeargun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -2097,6 +2130,7 @@
     "type": "recipe",
     "copy-from": "drive_by_wire_controls",
     "result": "drive_by_wire_controls",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2172,6 +2206,7 @@
     "type": "recipe",
     "copy-from": "drivebelt_makeshift",
     "result": "drivebelt_makeshift",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2220,6 +2255,7 @@
     "type": "recipe",
     "copy-from": "e_combatsaw_off",
     "result": "e_combatsaw_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2275,6 +2311,7 @@
     "type": "recipe",
     "copy-from": "evaporator_coil",
     "result": "evaporator_coil",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2314,6 +2351,7 @@
     "type": "recipe",
     "copy-from": "filter_air_makeshift",
     "result": "filter_air_makeshift",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2359,6 +2397,7 @@
     "type": "recipe",
     "copy-from": "filter_liquid_makeshift",
     "result": "filter_liquid_makeshift",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "mag_fieldrepair",
@@ -2412,6 +2451,7 @@
     "type": "recipe",
     "copy-from": "firekatana_off",
     "result": "firekatana_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -2484,6 +2524,7 @@
     "type": "recipe",
     "copy-from": "flamethrower_crude",
     "result": "flamethrower_crude",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -2546,6 +2587,7 @@
     "type": "recipe",
     "copy-from": "flamethrower_simple",
     "result": "flamethrower_simple",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -2607,6 +2649,7 @@
     "type": "recipe",
     "copy-from": "floodlight",
     "result": "floodlight",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_electronics",
@@ -2660,6 +2703,7 @@
     "type": "recipe",
     "copy-from": "folding_bicycle",
     "result": "folding_bicycle",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -2721,6 +2765,7 @@
     "type": "recipe",
     "copy-from": "folding_skateboard",
     "result": "folding_skateboard",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -2762,6 +2807,7 @@
     "type": "recipe",
     "copy-from": "foot_crank",
     "result": "foot_crank",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -2807,6 +2853,7 @@
     "type": "recipe",
     "copy-from": "fridgetank",
     "result": "fridgetank",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -2896,6 +2943,7 @@
     "type": "recipe",
     "copy-from": "goggles_welding",
     "result": "goggles_welding",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -2951,6 +2999,7 @@
     "type": "recipe",
     "copy-from": "goggles_welding_alt_creation",
     "result": "goggles_welding",
+    "skill_used": "mechanics",
     "id_suffix": "alt_creation",
     "book_learn": [
       [
@@ -3009,6 +3058,7 @@
     "type": "recipe",
     "copy-from": "handmade_carbine",
     "result": "handmade_carbine",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -3070,6 +3120,7 @@
     "type": "recipe",
     "copy-from": "handmade_revolver",
     "result": "handmade_revolver",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_pistol",
@@ -3117,6 +3168,7 @@
     "type": "recipe",
     "copy-from": "helsing",
     "result": "helsing",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -3193,6 +3245,7 @@
     "type": "recipe",
     "copy-from": "hover_repulsor",
     "result": "hover_repulsor",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3310,6 +3363,7 @@
     "type": "recipe",
     "copy-from": "hovercraft_section",
     "result": "hovercraft_section",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -3398,6 +3452,7 @@
     "type": "recipe",
     "copy-from": "hydrogen_cell",
     "result": "hydrogen_cell",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -3516,6 +3571,7 @@
     "type": "recipe",
     "copy-from": "i4_combustion",
     "result": "i4_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -3637,6 +3693,7 @@
     "type": "recipe",
     "copy-from": "i6_diesel",
     "result": "i6_diesel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -3750,6 +3807,7 @@
     "type": "recipe",
     "copy-from": "impact_fuze",
     "result": "impact_fuze",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_traps_mil",
@@ -3847,6 +3905,7 @@
     "type": "recipe",
     "copy-from": "jackhammer",
     "result": "jackhammer",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -3918,6 +3977,7 @@
     "type": "recipe",
     "copy-from": "jet_thruster",
     "result": "jet_thruster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -4033,6 +4093,7 @@
     "type": "recipe",
     "copy-from": "kitchen_unit",
     "result": "kitchen_unit",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4112,6 +4173,7 @@
     "type": "recipe",
     "copy-from": "large_repairkit",
     "result": "large_repairkit",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_gun",
@@ -4165,6 +4227,7 @@
     "type": "recipe",
     "copy-from": "m1919browning_stinger",
     "result": "m1919browning_stinger",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4209,6 +4272,7 @@
     "type": "recipe",
     "copy-from": "m2browning_sawn",
     "result": "m2browning_sawn",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4249,6 +4313,7 @@
     "type": "recipe",
     "copy-from": "minifreezer",
     "result": "minifreezer",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4338,6 +4403,7 @@
     "type": "recipe",
     "copy-from": "minifridge",
     "result": "minifridge",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4427,6 +4493,7 @@
     "type": "recipe",
     "copy-from": "mininuke_launcher",
     "result": "mininuke_launcher",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "recipe_mininuke_launch",
@@ -4504,6 +4571,7 @@
     "type": "recipe",
     "copy-from": "minispeargun",
     "result": "minispeargun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4553,6 +4621,7 @@
     "type": "recipe",
     "copy-from": "mod_flamethrower_nozzle",
     "result": "mod_flamethrower_nozzle",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_gaswarfare",
@@ -4614,6 +4683,7 @@
     "type": "recipe",
     "copy-from": "mountable_cooler",
     "result": "mountable_cooler",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4667,6 +4737,7 @@
     "type": "recipe",
     "copy-from": "mounted_spare_tire",
     "result": "mounted_spare_tire",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4714,6 +4785,7 @@
     "type": "recipe",
     "copy-from": "muffler",
     "result": "muffler",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4749,6 +4821,7 @@
     "type": "recipe",
     "copy-from": "muzzle_brake",
     "result": "muzzle_brake",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -4794,6 +4867,7 @@
     "type": "recipe",
     "copy-from": "omni_wheel",
     "result": "omni_wheel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -4855,6 +4929,7 @@
     "type": "recipe",
     "copy-from": "pallet_lifter",
     "result": "pallet_lifter",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4894,6 +4969,7 @@
     "type": "recipe",
     "copy-from": "picklocks",
     "result": "picklocks",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4911,6 +4987,7 @@
     "type": "recipe",
     "copy-from": "pipe_cleaner",
     "result": "pipe_cleaner",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4947,6 +5024,7 @@
     "type": "recipe",
     "copy-from": "pipe_pistol",
     "result": "pipe_pistol",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -4988,6 +5066,7 @@
     "type": "recipe",
     "copy-from": "plumber_toolkit",
     "result": "plumber_toolkit",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -5057,6 +5136,7 @@
     "type": "recipe",
     "copy-from": "pneumatic_shotgun",
     "result": "pneumatic_shotgun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5133,6 +5213,7 @@
     "type": "recipe",
     "copy-from": "pocketwatch_crude",
     "result": "pocketwatch_crude",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -5197,6 +5278,7 @@
     "type": "recipe",
     "copy-from": "power_armor_2lcanteen",
     "result": "power_armor_2lcanteen",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5230,6 +5312,7 @@
     "type": "recipe",
     "copy-from": "power_armor_XL_holster",
     "result": "power_armor_XL_holster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5263,6 +5346,7 @@
     "type": "recipe",
     "copy-from": "power_armor_ammo_pouch",
     "result": "power_armor_ammo_pouch",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5296,6 +5380,7 @@
     "type": "recipe",
     "copy-from": "power_armor_ammo_satchel",
     "result": "power_armor_ammo_satchel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5329,6 +5414,7 @@
     "type": "recipe",
     "copy-from": "power_armor_ammo_satchel_leg",
     "result": "power_armor_ammo_satchel_leg",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5362,6 +5448,7 @@
     "type": "recipe",
     "copy-from": "power_armor_axe_ring",
     "result": "power_armor_axe_ring",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5395,6 +5482,7 @@
     "type": "recipe",
     "copy-from": "power_armor_back_holster",
     "result": "power_armor_back_holster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5428,6 +5516,7 @@
     "type": "recipe",
     "copy-from": "power_armor_baldric",
     "result": "power_armor_baldric",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5461,6 +5550,7 @@
     "type": "recipe",
     "copy-from": "power_armor_bscabbard",
     "result": "power_armor_bscabbard",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5494,6 +5584,7 @@
     "type": "recipe",
     "copy-from": "power_armor_canteen",
     "result": "power_armor_canteen",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5527,6 +5618,7 @@
     "type": "recipe",
     "copy-from": "power_armor_grenade_pouch",
     "result": "power_armor_grenade_pouch",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5560,6 +5652,7 @@
     "type": "recipe",
     "copy-from": "power_armor_grenadebandolier",
     "result": "power_armor_grenadebandolier",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5593,6 +5686,7 @@
     "type": "recipe",
     "copy-from": "power_armor_holster",
     "result": "power_armor_holster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5626,6 +5720,7 @@
     "type": "recipe",
     "copy-from": "power_armor_legpouch_large",
     "result": "power_armor_legpouch_large",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5659,6 +5754,7 @@
     "type": "recipe",
     "copy-from": "power_armor_mag_satchel_leg",
     "result": "power_armor_mag_satchel_leg",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5692,6 +5788,7 @@
     "type": "recipe",
     "copy-from": "power_armor_scabbard",
     "result": "power_armor_scabbard",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5725,6 +5822,7 @@
     "type": "recipe",
     "copy-from": "power_armor_sheath",
     "result": "power_armor_sheath",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5758,6 +5856,7 @@
     "type": "recipe",
     "copy-from": "power_armor_sholster",
     "result": "power_armor_sholster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5791,6 +5890,7 @@
     "type": "recipe",
     "copy-from": "power_armor_shoulder_holster",
     "result": "power_armor_shoulder_holster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5824,6 +5924,7 @@
     "type": "recipe",
     "copy-from": "power_armor_shoulder_pouch",
     "result": "power_armor_shoulder_pouch",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -5857,6 +5958,7 @@
     "type": "recipe",
     "copy-from": "pump_complex",
     "result": "pump_complex",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -5922,6 +6024,7 @@
     "type": "recipe",
     "copy-from": "reverse_jointed_legs",
     "result": "reverse_jointed_legs",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -5977,6 +6080,7 @@
     "type": "recipe",
     "copy-from": "revolver_shotgun",
     "result": "revolver_shotgun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_shotgun",
@@ -6036,6 +6140,7 @@
     "type": "recipe",
     "copy-from": "shishkebab_off",
     "result": "shishkebab_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -6112,6 +6217,7 @@
     "type": "recipe",
     "copy-from": "shot_crafted_suppressor",
     "result": "shot_crafted_suppressor",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6143,6 +6249,7 @@
     "type": "recipe",
     "copy-from": "shot_suppressor",
     "result": "shot_suppressor",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_shotgun",
@@ -6193,6 +6300,7 @@
     "type": "recipe",
     "copy-from": "small_repairkit",
     "result": "small_repairkit",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_shotgun",
@@ -6280,6 +6388,7 @@
     "type": "recipe",
     "copy-from": "smg_luty",
     "result": "smg_luty",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_luty",
@@ -6341,6 +6450,7 @@
     "type": "recipe",
     "copy-from": "speargun",
     "result": "speargun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6390,6 +6500,7 @@
     "type": "recipe",
     "copy-from": "spidery_legs_small",
     "result": "spidery_legs_small",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -6449,6 +6560,7 @@
     "type": "recipe",
     "copy-from": "steam_watts_small",
     "result": "steam_watts_small",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -6566,6 +6678,7 @@
     "type": "recipe",
     "copy-from": "suppressor",
     "result": "suppressor",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6599,6 +6712,7 @@
     "type": "recipe",
     "copy-from": "tank_tread",
     "result": "tank_tread",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_robots",
@@ -6660,6 +6774,7 @@
     "type": "recipe",
     "copy-from": "tihar",
     "result": "tihar",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6736,6 +6851,7 @@
     "type": "recipe",
     "copy-from": "turret_autoloader",
     "result": "turret_autoloader",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6797,6 +6913,7 @@
     "type": "recipe",
     "copy-from": "turret_mount",
     "result": "turret_mount",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -6852,6 +6969,7 @@
     "type": "recipe",
     "copy-from": "u_shotgun",
     "result": "u_shotgun",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "manual_shotgun",
@@ -6897,6 +7015,7 @@
     "type": "recipe",
     "copy-from": "v12_combustion",
     "result": "v12_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7004,6 +7123,7 @@
     "type": "recipe",
     "copy-from": "v12_diesel",
     "result": "v12_diesel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7123,6 +7243,7 @@
     "type": "recipe",
     "copy-from": "v2_combustion",
     "result": "v2_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -7250,6 +7371,7 @@
     "type": "recipe",
     "copy-from": "v6_combustion",
     "result": "v6_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7357,6 +7479,7 @@
     "type": "recipe",
     "copy-from": "v6_diesel",
     "result": "v6_diesel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7476,6 +7599,7 @@
     "type": "recipe",
     "copy-from": "v8_combustion",
     "result": "v8_combustion",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7583,6 +7707,7 @@
     "type": "recipe",
     "copy-from": "v8_diesel",
     "result": "v8_diesel",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_biodiesel",
@@ -7702,6 +7827,7 @@
     "type": "recipe",
     "copy-from": "v_planter_item",
     "result": "v_planter_item",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7759,6 +7885,7 @@
     "type": "recipe",
     "copy-from": "v_plow_item",
     "result": "v_plow_item",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7816,6 +7943,7 @@
     "type": "recipe",
     "copy-from": "v_reaper_item",
     "result": "v_reaper_item",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7867,6 +7995,7 @@
     "type": "recipe",
     "copy-from": "v_scoop_item",
     "result": "v_scoop_item",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -7918,6 +8047,7 @@
     "type": "recipe",
     "copy-from": "vehicle_controls",
     "result": "vehicle_controls",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -7985,6 +8115,7 @@
     "type": "recipe",
     "copy-from": "vtol_thruster",
     "result": "vtol_thruster",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",
@@ -8100,6 +8231,7 @@
     "type": "recipe",
     "copy-from": "water_purifier",
     "result": "water_purifier",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -8169,6 +8301,7 @@
     "type": "recipe",
     "copy-from": "waterproof_gunmod",
     "result": "waterproof_gunmod",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8214,6 +8347,7 @@
     "type": "recipe",
     "copy-from": "welding_components",
     "result": "welding_components",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8269,6 +8403,7 @@
     "type": "recipe",
     "copy-from": "weldrig",
     "result": "weldrig",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8330,6 +8465,7 @@
     "type": "recipe",
     "copy-from": "wheel_mount_light",
     "result": "wheel_mount_light",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -8347,6 +8483,7 @@
     "type": "recipe",
     "copy-from": "wheel_mount_light_wood",
     "result": "wheel_mount_light_wood",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "compendium_mechanics",
@@ -8388,6 +8525,7 @@
     "type": "recipe",
     "copy-from": "zweifire_off",
     "result": "zweifire_off",
+    "skill_used": "mechanics",
     "book_learn": [
       [
         "book_icef",

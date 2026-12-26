@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "m320",
     "result": "m320",
+    "skill_used": "launcher",
     "book_learn": [
       [
         "compendium_launcher",

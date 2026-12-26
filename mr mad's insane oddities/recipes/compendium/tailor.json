@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "XL_holster",
     "result": "XL_holster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -38,6 +39,7 @@
     "type": "recipe",
     "copy-from": "acidchitin_armor_medium_quadruped",
     "result": "acidchitin_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -65,6 +67,7 @@
     "type": "recipe",
     "copy-from": "acidchitin_armor_small_quadruped",
     "result": "acidchitin_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -92,6 +95,7 @@
     "type": "recipe",
     "copy-from": "afs_quilt_patchwork",
     "result": "afs_quilt_patchwork",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -111,6 +115,7 @@
     "type": "recipe",
     "copy-from": "american_flag",
     "result": "american_flag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -130,6 +135,7 @@
     "type": "recipe",
     "copy-from": "ammo_pouch",
     "result": "ammo_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -150,6 +156,7 @@
     "type": "recipe",
     "copy-from": "ammo_satchel",
     "result": "ammo_satchel",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -170,6 +177,7 @@
     "type": "recipe",
     "copy-from": "ammo_satchel_leg",
     "result": "ammo_satchel_leg",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -195,6 +203,7 @@
     "type": "recipe",
     "copy-from": "apron_leather",
     "result": "apron_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -214,6 +223,7 @@
     "type": "recipe",
     "copy-from": "arm_warmers",
     "result": "arm_warmers",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -233,6 +243,7 @@
     "type": "recipe",
     "copy-from": "armguard_bone",
     "result": "armguard_bone",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -279,6 +290,7 @@
     "type": "recipe",
     "copy-from": "armguard_chitin",
     "result": "armguard_chitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -313,6 +325,7 @@
     "type": "recipe",
     "copy-from": "armguard_larmor",
     "result": "armguard_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -333,6 +346,7 @@
     "type": "recipe",
     "copy-from": "armguard_scute",
     "result": "armguard_scute",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -367,6 +381,7 @@
     "type": "recipe",
     "copy-from": "armguard_soft",
     "result": "armguard_soft",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -418,6 +433,7 @@
     "type": "recipe",
     "copy-from": "armor_acidchitin",
     "result": "armor_acidchitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -459,6 +475,7 @@
     "type": "recipe",
     "copy-from": "armor_chitin",
     "result": "armor_chitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -500,6 +517,7 @@
     "type": "recipe",
     "copy-from": "armor_farmor",
     "result": "armor_farmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -527,6 +545,7 @@
     "type": "recipe",
     "copy-from": "armor_lamellar",
     "result": "armor_lamellar",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armschina",
@@ -564,6 +583,7 @@
     "type": "recipe",
     "copy-from": "armor_larmor",
     "result": "armor_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -584,6 +604,7 @@
     "type": "recipe",
     "copy-from": "armor_nomad",
     "result": "armor_nomad",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -657,6 +678,7 @@
     "type": "recipe",
     "copy-from": "armor_nomad_light",
     "result": "armor_nomad_light",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -726,6 +748,7 @@
     "type": "recipe",
     "copy-from": "armor_scavenger",
     "result": "armor_scavenger",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -841,6 +864,7 @@
     "type": "recipe",
     "copy-from": "armor_scute",
     "result": "armor_scute",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -875,6 +899,7 @@
     "type": "recipe",
     "copy-from": "axe_ring",
     "result": "axe_ring",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -917,6 +942,7 @@
     "type": "recipe",
     "copy-from": "back_holster",
     "result": "back_holster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -936,6 +962,7 @@
     "type": "recipe",
     "copy-from": "backpack",
     "result": "backpack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -967,6 +994,7 @@
     "type": "recipe",
     "copy-from": "backpack_hiking",
     "result": "backpack_hiking",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -994,6 +1022,7 @@
     "type": "recipe",
     "copy-from": "backpack_leather",
     "result": "backpack_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1035,6 +1064,7 @@
     "type": "recipe",
     "copy-from": "backpack_tactical_large",
     "result": "backpack_tactical_large",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1062,6 +1092,7 @@
     "type": "recipe",
     "copy-from": "bag_canvas",
     "result": "bag_canvas",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1081,6 +1112,7 @@
     "type": "recipe",
     "copy-from": "bag_canvas_small",
     "result": "bag_canvas_small",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1100,6 +1132,7 @@
     "type": "recipe",
     "copy-from": "balclava",
     "result": "balclava",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1131,6 +1164,7 @@
     "type": "recipe",
     "copy-from": "baldric",
     "result": "baldric",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1179,6 +1213,7 @@
     "type": "recipe",
     "copy-from": "baldric_holster",
     "result": "baldric_holster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1198,6 +1233,7 @@
     "type": "recipe",
     "copy-from": "ballistic_vest_light",
     "result": "ballistic_vest_light",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1217,6 +1253,7 @@
     "type": "recipe",
     "copy-from": "bandana",
     "result": "bandana",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1236,6 +1273,7 @@
     "type": "recipe",
     "copy-from": "bandolier_grenade",
     "result": "bandolier_grenade",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1255,6 +1293,7 @@
     "type": "recipe",
     "copy-from": "bandolier_knife",
     "result": "bandolier_knife",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1274,6 +1313,7 @@
     "type": "recipe",
     "copy-from": "bandolier_pistol",
     "result": "bandolier_pistol",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1293,6 +1333,7 @@
     "type": "recipe",
     "copy-from": "bandolier_rifle",
     "result": "bandolier_rifle",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1312,6 +1353,7 @@
     "type": "recipe",
     "copy-from": "bandolier_shotgun",
     "result": "bandolier_shotgun",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1331,6 +1373,7 @@
     "type": "recipe",
     "copy-from": "bandolier_wrist",
     "result": "bandolier_wrist",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1350,6 +1393,7 @@
     "type": "recipe",
     "copy-from": "bastsandals",
     "result": "bastsandals",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1376,6 +1420,7 @@
     "type": "recipe",
     "copy-from": "bearskin_hat",
     "result": "bearskin_hat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1407,6 +1452,7 @@
     "type": "recipe",
     "copy-from": "belt_magazine",
     "result": "belt_magazine",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1427,6 +1473,7 @@
     "type": "recipe",
     "copy-from": "beret_wool",
     "result": "beret_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1446,6 +1493,7 @@
     "type": "recipe",
     "copy-from": "bholster",
     "result": "bholster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1465,6 +1513,7 @@
     "type": "recipe",
     "copy-from": "bigback",
     "result": "bigback",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1509,6 +1558,7 @@
     "type": "recipe",
     "copy-from": "bikini_bottom",
     "result": "bikini_bottom",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -1536,6 +1586,7 @@
     "type": "recipe",
     "copy-from": "bikini_top",
     "result": "bikini_top",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1555,6 +1606,7 @@
     "type": "recipe",
     "copy-from": "bikini_top_fur",
     "result": "bikini_top_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1586,6 +1638,7 @@
     "type": "recipe",
     "copy-from": "bikini_top_leather",
     "result": "bikini_top_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1605,6 +1658,7 @@
     "type": "recipe",
     "copy-from": "blanket",
     "result": "blanket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1624,6 +1678,7 @@
     "type": "recipe",
     "copy-from": "blazer",
     "result": "blazer",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1643,6 +1698,7 @@
     "type": "recipe",
     "copy-from": "blindfold",
     "result": "blindfold",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1731,6 +1787,7 @@
     "type": "recipe",
     "copy-from": "bodypillow",
     "result": "bodypillow",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1760,6 +1817,7 @@
     "type": "recipe",
     "copy-from": "bondage_mask",
     "result": "bondage_mask",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1779,6 +1837,7 @@
     "type": "recipe",
     "copy-from": "bondage_suit",
     "result": "bondage_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1798,6 +1857,7 @@
     "type": "recipe",
     "copy-from": "boots",
     "result": "boots",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1817,6 +1877,7 @@
     "type": "recipe",
     "copy-from": "boots_acidchitin",
     "result": "boots_acidchitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1851,6 +1912,7 @@
     "type": "recipe",
     "copy-from": "boots_chitin",
     "result": "boots_chitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1885,6 +1947,7 @@
     "type": "recipe",
     "copy-from": "boots_fsurvivor",
     "result": "boots_fsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -1950,6 +2013,7 @@
     "type": "recipe",
     "copy-from": "boots_fur",
     "result": "boots_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -1991,6 +2055,7 @@
     "type": "recipe",
     "copy-from": "boots_h20survivor",
     "result": "boots_h20survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2056,6 +2121,7 @@
     "type": "recipe",
     "copy-from": "boots_hsurvivor",
     "result": "boots_hsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2138,6 +2204,7 @@
     "type": "recipe",
     "copy-from": "boots_larmor",
     "result": "boots_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2158,6 +2225,7 @@
     "type": "recipe",
     "copy-from": "boots_lsurvivor",
     "result": "boots_lsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2225,6 +2293,7 @@
     "type": "recipe",
     "copy-from": "boots_sasurvivor",
     "result": "boots_sasurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2304,6 +2373,7 @@
     "type": "recipe",
     "copy-from": "boots_scute",
     "result": "boots_scute",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -2338,6 +2408,7 @@
     "type": "recipe",
     "copy-from": "boots_survivor",
     "result": "boots_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2406,6 +2477,7 @@
     "type": "recipe",
     "copy-from": "boots_western",
     "result": "boots_western",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -2433,6 +2505,7 @@
     "type": "recipe",
     "copy-from": "boots_winter",
     "result": "boots_winter",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2466,6 +2539,7 @@
     "type": "recipe",
     "copy-from": "boots_wsurvivor",
     "result": "boots_wsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2533,6 +2607,7 @@
     "type": "recipe",
     "copy-from": "bootsheath",
     "result": "bootsheath",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2552,6 +2627,7 @@
     "type": "recipe",
     "copy-from": "bootstrap",
     "result": "bootstrap",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2571,6 +2647,7 @@
     "type": "recipe",
     "copy-from": "bow_sling",
     "result": "bow_sling",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2617,6 +2694,7 @@
     "type": "recipe",
     "copy-from": "boxer_briefs",
     "result": "boxer_briefs",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -2644,6 +2722,7 @@
     "type": "recipe",
     "copy-from": "boxer_shorts",
     "result": "boxer_shorts",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -2671,6 +2750,7 @@
     "type": "recipe",
     "copy-from": "boy_shorts",
     "result": "boy_shorts",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -2698,6 +2778,7 @@
     "type": "recipe",
     "copy-from": "bra",
     "result": "bra",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2723,6 +2804,7 @@
     "type": "recipe",
     "copy-from": "brass_catcher",
     "result": "brass_catcher",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2743,6 +2825,7 @@
     "type": "recipe",
     "copy-from": "breeches",
     "result": "breeches",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -2770,6 +2853,7 @@
     "type": "recipe",
     "copy-from": "briefs",
     "result": "briefs",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -2797,6 +2881,7 @@
     "type": "recipe",
     "copy-from": "bscabbard",
     "result": "bscabbard",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2845,6 +2930,7 @@
     "type": "recipe",
     "copy-from": "camisole",
     "result": "camisole",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2864,6 +2950,7 @@
     "type": "recipe",
     "copy-from": "cap_arming",
     "result": "cap_arming",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -2887,6 +2974,7 @@
     "type": "recipe",
     "copy-from": "chainmail_hauberk",
     "result": "chainmail_hauberk",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2924,6 +3012,7 @@
     "type": "recipe",
     "copy-from": "chainmail_suit",
     "result": "chainmail_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -2967,6 +3056,7 @@
     "type": "recipe",
     "copy-from": "chainmail_suit_hauberk",
     "result": "chainmail_suit",
+    "skill_used": "tailor",
     "id_suffix": "hauberk",
     "book_learn": [
       [
@@ -2993,6 +3083,7 @@
     "type": "recipe",
     "copy-from": "chaps_leather",
     "result": "chaps_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3012,6 +3103,7 @@
     "type": "recipe",
     "copy-from": "chestpouch",
     "result": "chestpouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3032,6 +3124,7 @@
     "type": "recipe",
     "copy-from": "chestrig",
     "result": "chestrig",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3052,6 +3145,7 @@
     "type": "recipe",
     "copy-from": "chestwrap",
     "result": "chestwrap",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3071,6 +3165,7 @@
     "type": "recipe",
     "copy-from": "chestwrap_fur",
     "result": "chestwrap_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3094,6 +3189,7 @@
     "type": "recipe",
     "copy-from": "chestwrap_leather",
     "result": "chestwrap_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3117,6 +3213,7 @@
     "type": "recipe",
     "copy-from": "chestwrap_wool",
     "result": "chestwrap_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3136,6 +3233,7 @@
     "type": "recipe",
     "copy-from": "chitin_armor_medium_quadruped",
     "result": "chitin_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3163,6 +3261,7 @@
     "type": "recipe",
     "copy-from": "chitin_armor_small_quadruped",
     "result": "chitin_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3190,6 +3289,7 @@
     "type": "recipe",
     "copy-from": "cloak",
     "result": "cloak",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3209,6 +3309,7 @@
     "type": "recipe",
     "copy-from": "cloak_fur",
     "result": "cloak_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_survival",
@@ -3248,6 +3349,7 @@
     "type": "recipe",
     "copy-from": "cloak_leather",
     "result": "cloak_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3267,6 +3369,7 @@
     "type": "recipe",
     "copy-from": "cloak_wool",
     "result": "cloak_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3286,6 +3389,7 @@
     "type": "recipe",
     "copy-from": "coat_faux_fur",
     "result": "coat_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3323,6 +3427,7 @@
     "type": "recipe",
     "copy-from": "coat_fur",
     "result": "coat_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_survival",
@@ -3368,6 +3473,7 @@
     "type": "recipe",
     "copy-from": "coat_gut",
     "result": "coat_gut",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "trappers_companion",
@@ -3399,6 +3505,7 @@
     "type": "recipe",
     "copy-from": "coat_lab",
     "result": "coat_lab",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3422,6 +3529,7 @@
     "type": "recipe",
     "copy-from": "coat_rain",
     "result": "coat_rain",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3461,6 +3569,7 @@
     "type": "recipe",
     "copy-from": "coat_winter",
     "result": "coat_winter",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3484,6 +3593,7 @@
     "type": "recipe",
     "copy-from": "cordage_36",
     "result": "cordage_36",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3511,6 +3621,7 @@
     "type": "recipe",
     "copy-from": "cordage_6",
     "result": "cordage_6",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3534,6 +3645,7 @@
     "type": "recipe",
     "copy-from": "corset",
     "result": "corset",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3553,6 +3665,7 @@
     "type": "recipe",
     "copy-from": "cotton_ball",
     "result": "cotton_ball",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3580,6 +3693,7 @@
     "type": "recipe",
     "copy-from": "cotton_ball_by hand",
     "result": "cotton_ball",
+    "skill_used": "tailor",
     "id_suffix": "by hand",
     "book_learn": [
       [
@@ -3600,6 +3714,7 @@
     "type": "recipe",
     "copy-from": "cowboy_hat",
     "result": "cowboy_hat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3619,6 +3734,7 @@
     "type": "recipe",
     "copy-from": "cowl_wool",
     "result": "cowl_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3638,6 +3754,7 @@
     "type": "recipe",
     "copy-from": "cuirass_bone",
     "result": "cuirass_bone",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3684,6 +3801,7 @@
     "type": "recipe",
     "copy-from": "dinosuit",
     "result": "dinosuit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3703,6 +3821,7 @@
     "type": "recipe",
     "copy-from": "down_blanket",
     "result": "down_blanket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3728,6 +3847,7 @@
     "type": "recipe",
     "copy-from": "down_mattress",
     "result": "down_mattress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3753,6 +3873,7 @@
     "type": "recipe",
     "copy-from": "down_pillow",
     "result": "down_pillow",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3778,6 +3899,7 @@
     "type": "recipe",
     "copy-from": "dragonskin",
     "result": "dragonskin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3817,6 +3939,7 @@
     "type": "recipe",
     "copy-from": "dress",
     "result": "dress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -3848,6 +3971,7 @@
     "type": "recipe",
     "copy-from": "dress_shoes",
     "result": "dress_shoes",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -3867,6 +3991,7 @@
     "type": "recipe",
     "copy-from": "dress_wedding",
     "result": "dress_wedding",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3890,6 +4015,7 @@
     "type": "recipe",
     "copy-from": "duffelbag",
     "result": "duffelbag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3921,6 +4047,7 @@
     "type": "recipe",
     "copy-from": "duster",
     "result": "duster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3948,6 +4075,7 @@
     "type": "recipe",
     "copy-from": "duster_faux_fur",
     "result": "duster_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -3985,6 +4113,7 @@
     "type": "recipe",
     "copy-from": "duster_fur",
     "result": "duster_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4016,6 +4145,7 @@
     "type": "recipe",
     "copy-from": "duster_leather",
     "result": "duster_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4043,6 +4173,7 @@
     "type": "recipe",
     "copy-from": "duster_survivor",
     "result": "duster_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4128,6 +4259,7 @@
     "type": "recipe",
     "copy-from": "electric_blanket",
     "result": "electric_blanket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4179,6 +4311,7 @@
     "type": "recipe",
     "copy-from": "faux_fur_cat_ears",
     "result": "faux_fur_cat_ears",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4217,6 +4350,7 @@
     "type": "recipe",
     "copy-from": "faux_fur_cat_tail",
     "result": "faux_fur_cat_tail",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4274,6 +4408,7 @@
     "type": "recipe",
     "copy-from": "faux_fur_collar",
     "result": "faux_fur_collar",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4317,6 +4452,7 @@
     "type": "recipe",
     "copy-from": "felt_patch_knitting",
     "result": "felt_patch",
+    "skill_used": "tailor",
     "id_suffix": "knitting",
     "book_learn": [
       [
@@ -4329,6 +4465,7 @@
     "type": "recipe",
     "copy-from": "fiber_mat",
     "result": "fiber_mat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4360,6 +4497,7 @@
     "type": "recipe",
     "copy-from": "flintlock_pouch",
     "result": "flintlock_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4379,6 +4517,7 @@
     "type": "recipe",
     "copy-from": "flotation_vest_ms",
     "result": "flotation_vest_ms",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4406,6 +4545,7 @@
     "type": "recipe",
     "copy-from": "flotation_vest_sandbag",
     "result": "flotation_vest_sandbag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4439,6 +4579,7 @@
     "type": "recipe",
     "copy-from": "footrags",
     "result": "footrags",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4458,6 +4599,7 @@
     "type": "recipe",
     "copy-from": "footrags_fur",
     "result": "footrags_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4481,6 +4623,7 @@
     "type": "recipe",
     "copy-from": "footrags_leather",
     "result": "footrags_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4504,6 +4647,7 @@
     "type": "recipe",
     "copy-from": "footrags_wool",
     "result": "footrags_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4523,6 +4667,7 @@
     "type": "recipe",
     "copy-from": "fsurvivor_suit",
     "result": "fsurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_portfolio",
@@ -4647,6 +4792,7 @@
     "type": "recipe",
     "copy-from": "fur_blanket",
     "result": "fur_blanket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4672,6 +4818,7 @@
     "type": "recipe",
     "copy-from": "fur_cat_ears",
     "result": "fur_cat_ears",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4710,6 +4857,7 @@
     "type": "recipe",
     "copy-from": "fur_cat_tail",
     "result": "fur_cat_tail",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4767,6 +4915,7 @@
     "type": "recipe",
     "copy-from": "fur_collar",
     "result": "fur_collar",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -4810,6 +4959,7 @@
     "type": "recipe",
     "copy-from": "gambeson",
     "result": "gambeson",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -4833,6 +4983,7 @@
     "type": "recipe",
     "copy-from": "gauntlets_acidchitin",
     "result": "gauntlets_acidchitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4867,6 +5018,7 @@
     "type": "recipe",
     "copy-from": "gauntlets_chitin",
     "result": "gauntlets_chitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4901,6 +5053,7 @@
     "type": "recipe",
     "copy-from": "gauntlets_larmor",
     "result": "gauntlets_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4921,6 +5074,7 @@
     "type": "recipe",
     "copy-from": "gauntlets_scute",
     "result": "gauntlets_scute",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -4955,6 +5109,7 @@
     "type": "recipe",
     "copy-from": "glasses_safety",
     "result": "glasses_safety",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -4991,6 +5146,7 @@
     "type": "recipe",
     "copy-from": "gloves_fingerless",
     "result": "gloves_fingerless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5016,6 +5172,7 @@
     "type": "recipe",
     "copy-from": "gloves_fingerless_from patches",
     "result": "gloves_fingerless",
+    "skill_used": "tailor",
     "id_suffix": "from patches",
     "book_learn": [
       [
@@ -5048,6 +5205,7 @@
     "type": "recipe",
     "copy-from": "gloves_fingerless_mod",
     "result": "gloves_fingerless_mod",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5083,6 +5241,7 @@
     "type": "recipe",
     "copy-from": "gloves_fsurvivor",
     "result": "gloves_fsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5149,6 +5308,7 @@
     "type": "recipe",
     "copy-from": "gloves_fur",
     "result": "gloves_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -5188,6 +5348,7 @@
     "type": "recipe",
     "copy-from": "gloves_fur_fingerless",
     "result": "gloves_fur_fingerless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5213,6 +5374,7 @@
     "type": "recipe",
     "copy-from": "gloves_fur_fingerless_from patches",
     "result": "gloves_fur_fingerless",
+    "skill_used": "tailor",
     "id_suffix": "from patches",
     "book_learn": [
       [
@@ -5253,6 +5415,7 @@
     "type": "recipe",
     "copy-from": "gloves_h20survivor",
     "result": "gloves_h20survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5308,6 +5471,7 @@
     "type": "recipe",
     "copy-from": "gloves_hsurvivor",
     "result": "gloves_hsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5394,6 +5558,7 @@
     "type": "recipe",
     "copy-from": "gloves_leather",
     "result": "gloves_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -5429,6 +5594,7 @@
     "type": "recipe",
     "copy-from": "gloves_light",
     "result": "gloves_light",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5448,6 +5614,7 @@
     "type": "recipe",
     "copy-from": "gloves_light_fingerless",
     "result": "gloves_light_fingerless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5473,6 +5640,7 @@
     "type": "recipe",
     "copy-from": "gloves_light_fingerless_from patches",
     "result": "gloves_light_fingerless",
+    "skill_used": "tailor",
     "id_suffix": "from patches",
     "book_learn": [
       [
@@ -5493,6 +5661,7 @@
     "type": "recipe",
     "copy-from": "gloves_liner",
     "result": "gloves_liner",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -5528,6 +5697,7 @@
     "type": "recipe",
     "copy-from": "gloves_liner_wool",
     "result": "gloves_liner_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -5555,6 +5725,7 @@
     "type": "recipe",
     "copy-from": "gloves_lsurvivor",
     "result": "gloves_lsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5633,6 +5804,7 @@
     "type": "recipe",
     "copy-from": "gloves_sasurvivor",
     "result": "gloves_sasurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5716,6 +5888,7 @@
     "type": "recipe",
     "copy-from": "gloves_survivor",
     "result": "gloves_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5795,6 +5968,7 @@
     "type": "recipe",
     "copy-from": "gloves_survivor_fingerless",
     "result": "gloves_survivor_fingerless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5820,6 +5994,7 @@
     "type": "recipe",
     "copy-from": "gloves_wool",
     "result": "gloves_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5839,6 +6014,7 @@
     "type": "recipe",
     "copy-from": "gloves_wool_fingerless",
     "result": "gloves_wool_fingerless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5864,6 +6040,7 @@
     "type": "recipe",
     "copy-from": "gloves_wool_fingerless_from patches",
     "result": "gloves_wool_fingerless",
+    "skill_used": "tailor",
     "id_suffix": "from patches",
     "book_learn": [
       [
@@ -5876,6 +6053,7 @@
     "type": "recipe",
     "copy-from": "gloves_work",
     "result": "gloves_work",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -5921,6 +6099,7 @@
     "type": "recipe",
     "copy-from": "gloves_wraps",
     "result": "gloves_wraps",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5940,6 +6119,7 @@
     "type": "recipe",
     "copy-from": "gloves_wraps_fur",
     "result": "gloves_wraps_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5963,6 +6143,7 @@
     "type": "recipe",
     "copy-from": "gloves_wraps_leather",
     "result": "gloves_wraps_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -5986,6 +6167,7 @@
     "type": "recipe",
     "copy-from": "gloves_wraps_wool",
     "result": "gloves_wraps_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6005,6 +6187,7 @@
     "type": "recipe",
     "copy-from": "gloves_wsurvivor",
     "result": "gloves_wsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6083,6 +6266,7 @@
     "type": "recipe",
     "copy-from": "gown",
     "result": "gown",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6106,6 +6290,7 @@
     "type": "recipe",
     "copy-from": "greatcoat",
     "result": "greatcoat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6133,6 +6318,7 @@
     "type": "recipe",
     "copy-from": "greaves_bone",
     "result": "greaves_bone",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6179,6 +6365,7 @@
     "type": "recipe",
     "copy-from": "grenade_pouch",
     "result": "grenade_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6212,6 +6399,7 @@
     "type": "recipe",
     "copy-from": "grenadebandolier",
     "result": "grenadebandolier",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6231,6 +6419,7 @@
     "type": "recipe",
     "copy-from": "h20survivor_suit",
     "result": "h20survivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6325,6 +6514,7 @@
     "type": "recipe",
     "copy-from": "hakama",
     "result": "hakama",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_japanese",
@@ -6348,6 +6538,7 @@
     "type": "recipe",
     "copy-from": "haori",
     "result": "haori",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_japanese",
@@ -6371,6 +6562,7 @@
     "type": "recipe",
     "copy-from": "hat_boonie",
     "result": "hat_boonie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6390,6 +6582,7 @@
     "type": "recipe",
     "copy-from": "hat_cotton",
     "result": "hat_cotton",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6409,6 +6602,7 @@
     "type": "recipe",
     "copy-from": "hat_faux_fur",
     "result": "hat_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6436,6 +6630,7 @@
     "type": "recipe",
     "copy-from": "hat_fur",
     "result": "hat_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6467,6 +6662,7 @@
     "type": "recipe",
     "copy-from": "hat_hard_hooded",
     "result": "hat_hard_hooded",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6496,6 +6692,7 @@
     "type": "recipe",
     "copy-from": "hat_hunting",
     "result": "hat_hunting",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6515,6 +6712,7 @@
     "type": "recipe",
     "copy-from": "hat_knit",
     "result": "hat_knit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6540,6 +6738,7 @@
     "type": "recipe",
     "copy-from": "hat_noise_cancelling",
     "result": "hat_noise_cancelling",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6559,6 +6758,7 @@
     "type": "recipe",
     "copy-from": "heels",
     "result": "heels",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -6582,6 +6782,7 @@
     "type": "recipe",
     "copy-from": "helmet_acidchitin",
     "result": "helmet_acidchitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6616,6 +6817,7 @@
     "type": "recipe",
     "copy-from": "helmet_bone",
     "result": "helmet_bone",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6662,6 +6864,7 @@
     "type": "recipe",
     "copy-from": "helmet_chitin",
     "result": "helmet_chitin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6696,6 +6899,7 @@
     "type": "recipe",
     "copy-from": "helmet_hsurvivor",
     "result": "helmet_hsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6823,6 +7027,7 @@
     "type": "recipe",
     "copy-from": "helmet_larmor",
     "result": "helmet_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6843,6 +7048,7 @@
     "type": "recipe",
     "copy-from": "helmet_liner",
     "result": "helmet_liner",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -6874,6 +7080,7 @@
     "type": "recipe",
     "copy-from": "helmet_nomad",
     "result": "helmet_nomad",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -6913,6 +7120,7 @@
     "type": "recipe",
     "copy-from": "helmet_sasurvivor",
     "result": "helmet_sasurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7036,6 +7244,7 @@
     "type": "recipe",
     "copy-from": "helmet_scavenger",
     "result": "helmet_scavenger",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7111,6 +7320,7 @@
     "type": "recipe",
     "copy-from": "helmet_scute",
     "result": "helmet_scute",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7145,6 +7355,7 @@
     "type": "recipe",
     "copy-from": "helmet_survivor",
     "result": "helmet_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7275,6 +7486,7 @@
     "type": "recipe",
     "copy-from": "holster",
     "result": "holster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7294,6 +7506,7 @@
     "type": "recipe",
     "copy-from": "hood_fsurvivor",
     "result": "hood_fsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -7349,6 +7562,7 @@
     "type": "recipe",
     "copy-from": "hood_h20survivor",
     "result": "hood_h20survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7400,6 +7614,7 @@
     "type": "recipe",
     "copy-from": "hood_lsurvivor",
     "result": "hood_lsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7463,6 +7678,7 @@
     "type": "recipe",
     "copy-from": "hood_rain",
     "result": "hood_rain",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7503,6 +7719,7 @@
     "type": "recipe",
     "copy-from": "hood_survivor",
     "result": "hood_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7574,6 +7791,7 @@
     "type": "recipe",
     "copy-from": "hood_wsurvivor",
     "result": "hood_wsurvivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7644,6 +7862,7 @@
     "type": "recipe",
     "copy-from": "hoodie",
     "result": "hoodie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7671,6 +7890,7 @@
     "type": "recipe",
     "copy-from": "horse_tack",
     "result": "horse_tack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7712,6 +7932,7 @@
     "type": "recipe",
     "copy-from": "hot_pants",
     "result": "hot_pants",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7739,6 +7960,7 @@
     "type": "recipe",
     "copy-from": "hot_pants_fur",
     "result": "hot_pants_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7770,6 +7992,7 @@
     "type": "recipe",
     "copy-from": "hot_pants_leather",
     "result": "hot_pants_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7797,6 +8020,7 @@
     "type": "recipe",
     "copy-from": "house_coat",
     "result": "house_coat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7816,6 +8040,7 @@
     "type": "recipe",
     "copy-from": "hsurvivor_suit",
     "result": "hsurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -7932,6 +8157,7 @@
     "type": "recipe",
     "copy-from": "jacket_flannel",
     "result": "jacket_flannel",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7963,6 +8189,7 @@
     "type": "recipe",
     "copy-from": "jacket_jean",
     "result": "jacket_jean",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -7994,6 +8221,7 @@
     "type": "recipe",
     "copy-from": "jacket_leather",
     "result": "jacket_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -8021,6 +8249,7 @@
     "type": "recipe",
     "copy-from": "jacket_leather_mod",
     "result": "jacket_leather_mod",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8060,6 +8289,7 @@
     "type": "recipe",
     "copy-from": "jacket_light",
     "result": "jacket_light",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -8087,6 +8317,7 @@
     "type": "recipe",
     "copy-from": "jacket_windbreaker",
     "result": "jacket_windbreaker",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -8114,6 +8345,7 @@
     "type": "recipe",
     "copy-from": "javelin_bag",
     "result": "javelin_bag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8134,6 +8366,7 @@
     "type": "recipe",
     "copy-from": "jeans",
     "result": "jeans",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -8169,6 +8402,7 @@
     "type": "recipe",
     "copy-from": "jumpsuit",
     "result": "jumpsuit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -8196,6 +8430,7 @@
     "type": "recipe",
     "copy-from": "keffiyeh",
     "result": "keffiyeh",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8215,6 +8450,7 @@
     "type": "recipe",
     "copy-from": "kevlar",
     "result": "kevlar",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8234,6 +8470,7 @@
     "type": "recipe",
     "copy-from": "kevlar_armor_medium_quadruped",
     "result": "kevlar_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8267,6 +8504,7 @@
     "type": "recipe",
     "copy-from": "kevlar_armor_small_quadruped",
     "result": "kevlar_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8300,6 +8538,7 @@
     "type": "recipe",
     "copy-from": "kilt",
     "result": "kilt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "scots_cookbook",
@@ -8323,6 +8562,7 @@
     "type": "recipe",
     "copy-from": "kilt_leather",
     "result": "kilt_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "scots_cookbook",
@@ -8346,6 +8586,7 @@
     "type": "recipe",
     "copy-from": "kimono",
     "result": "kimono",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_japanese",
@@ -8369,6 +8610,7 @@
     "type": "recipe",
     "copy-from": "knit_scarf",
     "result": "knit_scarf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8380,6 +8622,7 @@
     "type": "recipe",
     "copy-from": "large_tent_kit",
     "result": "large_tent_kit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "fun_survival",
@@ -8449,6 +8692,7 @@
     "type": "recipe",
     "copy-from": "large_tent_kit__repair",
     "result": "large_tent_kit",
+    "skill_used": "tailor",
     "id_suffix": "_repair",
     "book_learn": [
       [
@@ -8525,6 +8769,7 @@
     "type": "recipe",
     "copy-from": "leather_armor_medium_quadruped",
     "result": "leather_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8551,6 +8796,7 @@
     "type": "recipe",
     "copy-from": "leather_armor_small_quadruped",
     "result": "leather_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8576,6 +8822,7 @@
     "type": "recipe",
     "copy-from": "leather_armor_small_quadruped_from_scratch",
     "result": "leather_armor_small_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -8604,6 +8851,7 @@
     "type": "recipe",
     "copy-from": "leather_belt",
     "result": "leather_belt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8623,6 +8871,7 @@
     "type": "recipe",
     "copy-from": "leather_cat_ears",
     "result": "leather_cat_ears",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -8661,6 +8910,7 @@
     "type": "recipe",
     "copy-from": "leather_cat_tail",
     "result": "leather_cat_tail",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -8718,6 +8968,7 @@
     "type": "recipe",
     "copy-from": "leather_collar",
     "result": "leather_collar",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",
@@ -8761,6 +9012,7 @@
     "type": "recipe",
     "copy-from": "leather_funnel",
     "result": "leather_funnel",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8784,6 +9036,7 @@
     "type": "recipe",
     "copy-from": "leather_pouch",
     "result": "leather_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8804,6 +9057,7 @@
     "type": "recipe",
     "copy-from": "leather_tarp",
     "result": "leather_tarp",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8827,6 +9081,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_medium_quadruped",
     "result": "leatherbone_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8864,6 +9119,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_medium_quadruped_from_leatherarmor",
     "result": "leatherbone_armor_medium_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_leatherarmor",
     "book_learn": [
       [
@@ -8902,6 +9158,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_small_quadruped",
     "result": "leatherbone_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -8939,6 +9196,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_small_quadruped_from_leatherharness",
     "result": "leatherbone_armor_small_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_leatherharness",
     "book_learn": [
       [
@@ -8977,6 +9235,7 @@
     "type": "recipe",
     "copy-from": "leatherbone_armor_small_quadruped_from_scratch",
     "result": "leatherbone_armor_small_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -9023,6 +9282,7 @@
     "type": "recipe",
     "copy-from": "leathersandals",
     "result": "leathersandals",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9042,6 +9302,7 @@
     "type": "recipe",
     "copy-from": "leg_warmers",
     "result": "leg_warmers",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9061,6 +9322,7 @@
     "type": "recipe",
     "copy-from": "leg_warmers_f",
     "result": "leg_warmers_f",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -9092,6 +9354,7 @@
     "type": "recipe",
     "copy-from": "leg_warmers_xlf",
     "result": "leg_warmers_xlf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -9123,6 +9386,7 @@
     "type": "recipe",
     "copy-from": "leggings",
     "result": "leggings",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -9150,6 +9414,7 @@
     "type": "recipe",
     "copy-from": "legguard_hard",
     "result": "legguard_hard",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -9201,6 +9466,7 @@
     "type": "recipe",
     "copy-from": "legguard_metal",
     "result": "legguard_metal",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -9246,6 +9512,7 @@
     "type": "recipe",
     "copy-from": "legpouch",
     "result": "legpouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9266,6 +9533,7 @@
     "type": "recipe",
     "copy-from": "legpouch_large",
     "result": "legpouch_large",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9286,6 +9554,7 @@
     "type": "recipe",
     "copy-from": "legrig",
     "result": "legrig",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9326,6 +9595,7 @@
     "type": "recipe",
     "copy-from": "leotard",
     "result": "leotard",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9345,6 +9615,7 @@
     "type": "recipe",
     "copy-from": "loincloth",
     "result": "loincloth",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9364,6 +9635,7 @@
     "type": "recipe",
     "copy-from": "loincloth_fur",
     "result": "loincloth_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9387,6 +9659,7 @@
     "type": "recipe",
     "copy-from": "loincloth_leather",
     "result": "loincloth_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9410,6 +9683,7 @@
     "type": "recipe",
     "copy-from": "loincloth_wool",
     "result": "loincloth_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9429,6 +9703,7 @@
     "type": "recipe",
     "copy-from": "long_knit_scarf",
     "result": "long_knit_scarf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9440,6 +9715,7 @@
     "type": "recipe",
     "copy-from": "long_patchwork_scarf",
     "result": "long_patchwork_scarf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9459,6 +9735,7 @@
     "type": "recipe",
     "copy-from": "long_underpants",
     "result": "long_underpants",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -9486,6 +9763,7 @@
     "type": "recipe",
     "copy-from": "long_undertop",
     "result": "long_undertop",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9505,6 +9783,7 @@
     "type": "recipe",
     "copy-from": "long_undertop_sleeveless",
     "result": "long_undertop_sleeveless",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9524,6 +9803,7 @@
     "type": "recipe",
     "copy-from": "long_undertop_sleeveless_cutting",
     "result": "long_undertop_sleeveless",
+    "skill_used": "tailor",
     "id_suffix": "cutting",
     "book_learn": [
       [
@@ -9550,6 +9830,7 @@
     "type": "recipe",
     "copy-from": "longshirt",
     "result": "longshirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9569,6 +9850,7 @@
     "type": "recipe",
     "copy-from": "lsurvivor_armor",
     "result": "lsurvivor_armor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9658,6 +9940,7 @@
     "type": "recipe",
     "copy-from": "lsurvivor_pants",
     "result": "lsurvivor_pants",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9747,6 +10030,7 @@
     "type": "recipe",
     "copy-from": "lsurvivor_suit",
     "result": "lsurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9848,6 +10132,7 @@
     "type": "recipe",
     "copy-from": "mag_satchel_leg",
     "result": "mag_satchel_leg",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -9868,6 +10153,7 @@
     "type": "recipe",
     "copy-from": "maid_dress",
     "result": "maid_dress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -9891,6 +10177,7 @@
     "type": "recipe",
     "copy-from": "maid_hat",
     "result": "maid_hat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -9914,6 +10201,7 @@
     "type": "recipe",
     "copy-from": "mask_filter",
     "result": "mask_filter",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -9993,6 +10281,7 @@
     "type": "recipe",
     "copy-from": "mask_gas",
     "result": "mask_gas",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10064,6 +10353,7 @@
     "type": "recipe",
     "copy-from": "mask_gas_xl",
     "result": "mask_gas_xl",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10155,6 +10445,7 @@
     "type": "recipe",
     "copy-from": "mask_gas_xl_expand-existing",
     "result": "mask_gas_xl",
+    "skill_used": "tailor",
     "id_suffix": "expand-existing",
     "book_learn": [
       [
@@ -10231,6 +10522,7 @@
     "type": "recipe",
     "copy-from": "mask_rioter",
     "result": "mask_rioter",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -10262,6 +10554,7 @@
     "type": "recipe",
     "copy-from": "mask_ski",
     "result": "mask_ski",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10293,6 +10586,7 @@
     "type": "recipe",
     "copy-from": "mattress",
     "result": "mattress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -10324,6 +10618,7 @@
     "type": "recipe",
     "copy-from": "mittens",
     "result": "mittens",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -10349,6 +10644,7 @@
     "type": "recipe",
     "copy-from": "mocassins",
     "result": "mocassins",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_survival",
@@ -10388,6 +10684,7 @@
     "type": "recipe",
     "copy-from": "nanoskirt",
     "result": "nanoskirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -10411,6 +10708,7 @@
     "type": "recipe",
     "copy-from": "nature_ghillie",
     "result": "nature_ghillie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_portfolio",
@@ -10503,6 +10801,7 @@
     "type": "recipe",
     "copy-from": "nomex_gloves",
     "result": "nomex_gloves",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10534,6 +10833,7 @@
     "type": "recipe",
     "copy-from": "nomex_hood",
     "result": "nomex_hood",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10565,6 +10865,7 @@
     "type": "recipe",
     "copy-from": "nomex_socks",
     "result": "nomex_socks",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10596,6 +10897,7 @@
     "type": "recipe",
     "copy-from": "nomex_suit",
     "result": "nomex_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_fireman",
@@ -10623,6 +10925,7 @@
     "type": "recipe",
     "copy-from": "oldguard_armor",
     "result": "oldguard_armor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_oldguard",
@@ -10665,6 +10968,7 @@
     "type": "recipe",
     "copy-from": "overalls",
     "result": "overalls",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10692,6 +10996,7 @@
     "type": "recipe",
     "copy-from": "pack_basket",
     "result": "pack_basket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -10727,6 +11032,7 @@
     "type": "recipe",
     "copy-from": "panties",
     "result": "panties",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -10754,6 +11060,7 @@
     "type": "recipe",
     "copy-from": "pants",
     "result": "pants",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10789,6 +11096,7 @@
     "type": "recipe",
     "copy-from": "pants_cargo",
     "result": "pants_cargo",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10816,6 +11124,7 @@
     "type": "recipe",
     "copy-from": "pants_faux_fur",
     "result": "pants_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10853,6 +11162,7 @@
     "type": "recipe",
     "copy-from": "pants_fur",
     "result": "pants_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10890,6 +11200,7 @@
     "type": "recipe",
     "copy-from": "pants_leather",
     "result": "pants_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -10909,6 +11220,7 @@
     "type": "recipe",
     "copy-from": "pants_ski",
     "result": "pants_ski",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -10936,6 +11248,7 @@
     "type": "recipe",
     "copy-from": "pants_survivor",
     "result": "pants_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11019,6 +11332,7 @@
     "type": "recipe",
     "copy-from": "patchwork_scarf",
     "result": "patchwork_scarf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11038,6 +11352,7 @@
     "type": "recipe",
     "copy-from": "peacoat",
     "result": "peacoat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -11065,6 +11380,7 @@
     "type": "recipe",
     "copy-from": "petpack",
     "result": "petpack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11090,6 +11406,7 @@
     "type": "recipe",
     "copy-from": "pillow",
     "result": "pillow",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11115,6 +11432,7 @@
     "type": "recipe",
     "copy-from": "pirate_flag",
     "result": "pirate_flag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11134,6 +11452,7 @@
     "type": "recipe",
     "copy-from": "poncho",
     "result": "poncho",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11153,6 +11472,7 @@
     "type": "recipe",
     "copy-from": "poncho_knitted",
     "result": "poncho",
+    "skill_used": "tailor",
     "id_suffix": "knitted",
     "book_learn": [
       [
@@ -11179,6 +11499,7 @@
     "type": "recipe",
     "copy-from": "quiver",
     "result": "quiver",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11202,6 +11523,7 @@
     "type": "recipe",
     "copy-from": "quiver_atlatl",
     "result": "quiver_atlatl",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11225,6 +11547,7 @@
     "type": "recipe",
     "copy-from": "quiver_birchbark",
     "result": "quiver_birchbark",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11254,6 +11577,7 @@
     "type": "recipe",
     "copy-from": "quiver_birchbark_atlatl",
     "result": "quiver_birchbark_atlatl",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11283,6 +11607,7 @@
     "type": "recipe",
     "copy-from": "quiver_large",
     "result": "quiver_large",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11323,6 +11648,7 @@
     "type": "recipe",
     "copy-from": "quiver_large_birchbark",
     "result": "quiver_large_birchbark",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "recipe_arrows",
@@ -11352,6 +11678,7 @@
     "type": "recipe",
     "copy-from": "rag_knitting",
     "result": "rag",
+    "skill_used": "tailor",
     "id_suffix": "knitting",
     "book_learn": [
       [
@@ -11364,6 +11691,7 @@
     "type": "recipe",
     "copy-from": "ragpouch",
     "result": "ragpouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11384,6 +11712,7 @@
     "type": "recipe",
     "copy-from": "rebreather_xl_mod_existing",
     "result": "rebreather_xl",
+    "skill_used": "tailor",
     "id_suffix": "mod_existing",
     "book_learn": [
       [
@@ -11452,6 +11781,7 @@
     "type": "recipe",
     "copy-from": "reins_tackle",
     "result": "reins_tackle",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11482,6 +11812,7 @@
     "type": "recipe",
     "copy-from": "rope_30",
     "result": "rope_30",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11505,6 +11836,7 @@
     "type": "recipe",
     "copy-from": "rope_6_from_cloth",
     "result": "rope_6",
+    "skill_used": "tailor",
     "id_suffix": "from_cloth",
     "book_learn": [
       [
@@ -11541,6 +11873,7 @@
     "type": "recipe",
     "copy-from": "rope_6_from_string",
     "result": "rope_6",
+    "skill_used": "tailor",
     "id_suffix": "from_string",
     "book_learn": [
       [
@@ -11569,6 +11902,7 @@
     "type": "recipe",
     "copy-from": "rubber_armor_medium_quadruped",
     "result": "rubber_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11594,6 +11928,7 @@
     "type": "recipe",
     "copy-from": "rubber_armor_medium_quadruped_from_scratch",
     "result": "rubber_armor_medium_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -11635,6 +11970,7 @@
     "type": "recipe",
     "copy-from": "rubber_armor_small_quadruped",
     "result": "rubber_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11660,6 +11996,7 @@
     "type": "recipe",
     "copy-from": "rubber_armor_small_quadruped_from_scratch",
     "result": "rubber_armor_small_quadruped",
+    "skill_used": "tailor",
     "id_suffix": "from_scratch",
     "book_learn": [
       [
@@ -11701,6 +12038,7 @@
     "type": "recipe",
     "copy-from": "saddlebag",
     "result": "saddlebag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11728,6 +12066,7 @@
     "type": "recipe",
     "copy-from": "salsurvivor_suit",
     "result": "salsurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11835,6 +12174,7 @@
     "type": "recipe",
     "copy-from": "sandal_armor",
     "result": "sandal_armor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -11858,6 +12198,7 @@
     "type": "recipe",
     "copy-from": "sasurvivor_suit",
     "result": "sasurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -11971,6 +12312,7 @@
     "type": "recipe",
     "copy-from": "scabbard",
     "result": "scabbard",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12019,6 +12361,7 @@
     "type": "recipe",
     "copy-from": "scarf",
     "result": "scarf",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12044,6 +12387,7 @@
     "type": "recipe",
     "copy-from": "scarf_fur",
     "result": "scarf_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12075,6 +12419,7 @@
     "type": "recipe",
     "copy-from": "scarf_fur_long",
     "result": "scarf_fur_long",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12106,6 +12451,7 @@
     "type": "recipe",
     "copy-from": "scarf_fur_long_merge_scarves",
     "result": "scarf_fur_long",
+    "skill_used": "tailor",
     "id_suffix": "merge_scarves",
     "book_learn": [
       [
@@ -12138,6 +12484,7 @@
     "type": "recipe",
     "copy-from": "scarf_long",
     "result": "scarf_long",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12163,6 +12510,7 @@
     "type": "recipe",
     "copy-from": "sheath",
     "result": "sheath",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12182,6 +12530,7 @@
     "type": "recipe",
     "copy-from": "sheath_birchbark",
     "result": "sheath_birchbark",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12207,6 +12556,7 @@
     "type": "recipe",
     "copy-from": "sheet",
     "result": "sheet",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12226,6 +12576,7 @@
     "type": "recipe",
     "copy-from": "shoes_birchbark",
     "result": "shoes_birchbark",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_survival",
@@ -12259,6 +12610,7 @@
     "type": "recipe",
     "copy-from": "sholster",
     "result": "sholster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12278,6 +12630,7 @@
     "type": "recipe",
     "copy-from": "shorts",
     "result": "shorts",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12297,6 +12650,7 @@
     "type": "recipe",
     "copy-from": "shorts_cargo",
     "result": "shorts_cargo",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -12320,6 +12674,7 @@
     "type": "recipe",
     "copy-from": "shorts_cargo_from_pants",
     "result": "shorts_cargo",
+    "skill_used": "tailor",
     "id_suffix": "from_pants",
     "book_learn": [
       [
@@ -12340,6 +12695,7 @@
     "type": "recipe",
     "copy-from": "shorts_denim",
     "result": "shorts_denim",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12359,6 +12715,7 @@
     "type": "recipe",
     "copy-from": "shorts_denim_from_fabric",
     "result": "shorts_denim",
+    "skill_used": "tailor",
     "id_suffix": "from_fabric",
     "book_learn": [
       [
@@ -12387,6 +12744,7 @@
     "type": "recipe",
     "copy-from": "shotbelt_20",
     "result": "shotbelt_20",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12407,6 +12765,7 @@
     "type": "recipe",
     "copy-from": "shoulder_holster",
     "result": "shoulder_holster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12432,6 +12791,7 @@
     "type": "recipe",
     "copy-from": "shoulder_pouch",
     "result": "shoulder_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12457,6 +12817,7 @@
     "type": "recipe",
     "copy-from": "ski_jacket",
     "result": "ski_jacket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12490,6 +12851,7 @@
     "type": "recipe",
     "copy-from": "skirt",
     "result": "skirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "manual_tailor",
@@ -12517,6 +12879,7 @@
     "type": "recipe",
     "copy-from": "skirt_armor",
     "result": "skirt_armor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -12540,6 +12903,7 @@
     "type": "recipe",
     "copy-from": "skirt_armor_leather",
     "result": "skirt_armor_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -12563,6 +12927,7 @@
     "type": "recipe",
     "copy-from": "skirt_armor_plate",
     "result": "skirt_armor_plate",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_armwest",
@@ -12586,6 +12951,7 @@
     "type": "recipe",
     "copy-from": "skirt_leather",
     "result": "skirt_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12605,6 +12971,7 @@
     "type": "recipe",
     "copy-from": "sleeping_bag_fur_roll",
     "result": "sleeping_bag_fur_roll",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_survival",
@@ -12646,6 +13013,7 @@
     "type": "recipe",
     "copy-from": "sleeping_bag_roll",
     "result": "sleeping_bag_roll",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12665,6 +13033,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster",
     "result": "sleeveless_duster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12692,6 +13061,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_faux_fur",
     "result": "sleeveless_duster_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12729,6 +13099,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_faux_fur_from_duster_faux_fur",
     "result": "sleeveless_duster_faux_fur",
+    "skill_used": "tailor",
     "id_suffix": "from_duster_faux_fur",
     "book_learn": [
       [
@@ -12755,6 +13126,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_from_duster",
     "result": "sleeveless_duster",
+    "skill_used": "tailor",
     "id_suffix": "from_duster",
     "book_learn": [
       [
@@ -12781,6 +13153,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_fur",
     "result": "sleeveless_duster_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12812,6 +13185,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_fur_from_duster_fur",
     "result": "sleeveless_duster_fur",
+    "skill_used": "tailor",
     "id_suffix": "from_duster_fur",
     "book_learn": [
       [
@@ -12838,6 +13212,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_leather",
     "result": "sleeveless_duster_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -12865,6 +13240,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_leather_from_duster_leather",
     "result": "sleeveless_duster_leather",
+    "skill_used": "tailor",
     "id_suffix": "from_duster_leather",
     "book_learn": [
       [
@@ -12891,6 +13267,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_survivor",
     "result": "sleeveless_duster_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -12980,6 +13357,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_duster_survivor_from_duster_survivor",
     "result": "sleeveless_duster_survivor",
+    "skill_used": "tailor",
     "id_suffix": "from_duster_survivor",
     "book_learn": [
       [
@@ -13006,6 +13384,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat",
     "result": "sleeveless_trenchcoat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13025,6 +13404,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_faux_fur",
     "result": "sleeveless_trenchcoat_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -13062,6 +13442,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_faux_fur_from_trenchcoat_faux_fur",
     "result": "sleeveless_trenchcoat_faux_fur",
+    "skill_used": "tailor",
     "id_suffix": "from_trenchcoat_faux_fur",
     "book_learn": [
       [
@@ -13088,6 +13469,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_from_trenchcoat",
     "result": "sleeveless_trenchcoat",
+    "skill_used": "tailor",
     "id_suffix": "from_trenchcoat",
     "book_learn": [
       [
@@ -13114,6 +13496,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_fur",
     "result": "sleeveless_trenchcoat_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -13145,6 +13528,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_fur_from_trenchcoat_fur",
     "result": "sleeveless_trenchcoat_fur",
+    "skill_used": "tailor",
     "id_suffix": "from_trenchcoat_fur",
     "book_learn": [
       [
@@ -13171,6 +13555,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_leather",
     "result": "sleeveless_trenchcoat_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -13198,6 +13583,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_leather_from_trenchcoat_leather",
     "result": "sleeveless_trenchcoat_leather",
+    "skill_used": "tailor",
     "id_suffix": "from_trenchcoat_leather",
     "book_learn": [
       [
@@ -13224,6 +13610,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_survivor",
     "result": "sleeveless_trenchcoat_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13313,6 +13700,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_trenchcoat_survivor_from_trenchcoat_survivor",
     "result": "sleeveless_trenchcoat_survivor",
+    "skill_used": "tailor",
     "id_suffix": "from_trenchcoat_survivor",
     "book_learn": [
       [
@@ -13339,6 +13727,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_tunic",
     "result": "sleeveless_tunic",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13358,6 +13747,7 @@
     "type": "recipe",
     "copy-from": "sleeveless_tunic_cutting",
     "result": "sleeveless_tunic",
+    "skill_used": "tailor",
     "id_suffix": "cutting",
     "book_learn": [
       [
@@ -13384,6 +13774,7 @@
     "type": "recipe",
     "copy-from": "snuggie",
     "result": "snuggie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13403,6 +13794,7 @@
     "type": "recipe",
     "copy-from": "socks",
     "result": "socks",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13422,6 +13814,7 @@
     "type": "recipe",
     "copy-from": "socks_ankle",
     "result": "socks_ankle",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13441,6 +13834,7 @@
     "type": "recipe",
     "copy-from": "socks_thick",
     "result": "socks_thick",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13460,6 +13854,7 @@
     "type": "recipe",
     "copy-from": "socks_wool",
     "result": "socks_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13471,6 +13866,7 @@
     "type": "recipe",
     "copy-from": "sparkledogsuit",
     "result": "sparkledogsuit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13515,6 +13911,7 @@
     "type": "recipe",
     "copy-from": "spearsling",
     "result": "spearsling",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13544,6 +13941,7 @@
     "type": "recipe",
     "copy-from": "spiked_boxing",
     "result": "spiked_boxing",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13569,6 +13967,7 @@
     "type": "recipe",
     "copy-from": "sports_bra",
     "result": "sports_bra",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13588,6 +13987,7 @@
     "type": "recipe",
     "copy-from": "stockings",
     "result": "stockings",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13607,6 +14007,7 @@
     "type": "recipe",
     "copy-from": "stockings_snake_tail",
     "result": "stockings_snake_tail",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13626,6 +14027,7 @@
     "type": "recipe",
     "copy-from": "stockings_snake_tail_fur",
     "result": "stockings_snake_tail_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13645,6 +14047,7 @@
     "type": "recipe",
     "copy-from": "stockings_snake_tail_leather",
     "result": "stockings_snake_tail_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13664,6 +14067,7 @@
     "type": "recipe",
     "copy-from": "stockings_snake_tail_wool",
     "result": "stockings_snake_tail_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13683,6 +14087,7 @@
     "type": "recipe",
     "copy-from": "stockings_tent_arms",
     "result": "stockings_tent_arms",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13702,6 +14107,7 @@
     "type": "recipe",
     "copy-from": "stockings_tent_arms_from_stockings",
     "result": "stockings_tent_arms",
+    "skill_used": "tailor",
     "id_suffix": "from_stockings",
     "book_learn": [
       [
@@ -13728,6 +14134,7 @@
     "type": "recipe",
     "copy-from": "stockings_tent_legs",
     "result": "stockings_tent_legs",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13747,6 +14154,7 @@
     "type": "recipe",
     "copy-from": "stockings_tent_legs_from_stockings",
     "result": "stockings_tent_legs",
+    "skill_used": "tailor",
     "id_suffix": "from_stockings",
     "book_learn": [
       [
@@ -13773,6 +14181,7 @@
     "type": "recipe",
     "copy-from": "stockings_wool",
     "result": "stockings_wool",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13784,6 +14193,7 @@
     "type": "recipe",
     "copy-from": "stone_pouch",
     "result": "stone_pouch",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13809,6 +14219,7 @@
     "type": "recipe",
     "copy-from": "straw_basket",
     "result": "straw_basket",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13832,6 +14243,7 @@
     "type": "recipe",
     "copy-from": "straw_fedora",
     "result": "straw_fedora",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -13871,6 +14283,7 @@
     "type": "recipe",
     "copy-from": "straw_hat",
     "result": "straw_hat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13894,6 +14307,7 @@
     "type": "recipe",
     "copy-from": "straw_sandals",
     "result": "straw_sandals",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13917,6 +14331,7 @@
     "type": "recipe",
     "copy-from": "string_36",
     "result": "string_36",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13941,6 +14356,7 @@
     "type": "recipe",
     "copy-from": "string_6",
     "result": "string_6",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -13961,6 +14377,7 @@
     "type": "recipe",
     "copy-from": "suit",
     "result": "suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -13984,6 +14401,7 @@
     "type": "recipe",
     "copy-from": "sundress",
     "result": "sundress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -14015,6 +14433,7 @@
     "type": "recipe",
     "copy-from": "superalloy_armor_medium_quadruped",
     "result": "superalloy_armor_medium_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14034,6 +14453,7 @@
     "type": "recipe",
     "copy-from": "superalloy_armor_small_quadruped",
     "result": "superalloy_armor_small_quadruped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14053,6 +14473,7 @@
     "type": "recipe",
     "copy-from": "survivor_belt_notools",
     "result": "survivor_belt_notools",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14122,6 +14543,7 @@
     "type": "recipe",
     "copy-from": "survivor_duffel_bag",
     "result": "survivor_duffel_bag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14206,6 +14628,7 @@
     "type": "recipe",
     "copy-from": "survivor_hiking_backpack",
     "result": "survivor_hiking_backpack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14290,6 +14713,7 @@
     "type": "recipe",
     "copy-from": "survivor_pack",
     "result": "survivor_pack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14378,6 +14802,7 @@
     "type": "recipe",
     "copy-from": "survivor_rucksack",
     "result": "survivor_rucksack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14470,6 +14895,7 @@
     "type": "recipe",
     "copy-from": "survivor_runner_pack",
     "result": "survivor_runner_pack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14558,6 +14984,7 @@
     "type": "recipe",
     "copy-from": "survivor_suit",
     "result": "survivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14667,6 +15094,7 @@
     "type": "recipe",
     "copy-from": "survivor_vest",
     "result": "survivor_vest",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14747,6 +15175,7 @@
     "type": "recipe",
     "copy-from": "sweater",
     "result": "sweater",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14772,6 +15201,7 @@
     "type": "recipe",
     "copy-from": "tabi_dress",
     "result": "tabi_dress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_japanese",
@@ -14795,6 +15225,7 @@
     "type": "recipe",
     "copy-from": "tacvest",
     "result": "tacvest",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14836,6 +15267,7 @@
     "type": "recipe",
     "copy-from": "tailors_kit",
     "result": "tailors_kit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -14893,6 +15325,7 @@
     "type": "recipe",
     "copy-from": "tank_top",
     "result": "tank_top",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14912,6 +15345,7 @@
     "type": "recipe",
     "copy-from": "teddy_bear",
     "result": "teddy_bear",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -14937,6 +15371,7 @@
     "type": "recipe",
     "copy-from": "tent_kit",
     "result": "tent_kit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "fun_survival",
@@ -15006,6 +15441,7 @@
     "type": "recipe",
     "copy-from": "tent_kit__repair",
     "result": "tent_kit",
+    "skill_used": "tailor",
     "id_suffix": "_repair",
     "book_learn": [
       [
@@ -15082,6 +15518,7 @@
     "type": "recipe",
     "copy-from": "thermal_shirt",
     "result": "thermal_shirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15101,6 +15538,7 @@
     "type": "recipe",
     "copy-from": "thread",
     "result": "thread",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15128,6 +15566,7 @@
     "type": "recipe",
     "copy-from": "tights",
     "result": "tights",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15147,6 +15586,7 @@
     "type": "recipe",
     "copy-from": "tinfoil_hat",
     "result": "tinfoil_hat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15167,6 +15607,7 @@
     "type": "recipe",
     "copy-from": "tool_belt",
     "result": "tool_belt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15196,6 +15637,7 @@
     "type": "recipe",
     "copy-from": "torso_bandolier_shotgun",
     "result": "torso_bandolier_shotgun",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15215,6 +15657,7 @@
     "type": "recipe",
     "copy-from": "towel_knitting",
     "result": "towel",
+    "skill_used": "tailor",
     "id_suffix": "knitting",
     "book_learn": [
       [
@@ -15235,6 +15678,7 @@
     "type": "recipe",
     "copy-from": "travelpack",
     "result": "travelpack",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15261,6 +15705,7 @@
     "type": "recipe",
     "copy-from": "trenchcoat",
     "result": "trenchcoat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -15288,6 +15733,7 @@
     "type": "recipe",
     "copy-from": "trenchcoat_faux_fur",
     "result": "trenchcoat_faux_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -15325,6 +15771,7 @@
     "type": "recipe",
     "copy-from": "trenchcoat_fur",
     "result": "trenchcoat_fur",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -15356,6 +15803,7 @@
     "type": "recipe",
     "copy-from": "trenchcoat_leather",
     "result": "trenchcoat_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -15383,6 +15831,7 @@
     "type": "recipe",
     "copy-from": "trenchcoat_survivor",
     "result": "trenchcoat_survivor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15468,6 +15917,7 @@
     "type": "recipe",
     "copy-from": "tricorne",
     "result": "tricorne",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15510,6 +15960,7 @@
     "type": "recipe",
     "copy-from": "tshirt",
     "result": "tshirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15529,6 +15980,7 @@
     "type": "recipe",
     "copy-from": "tshirt_cropped",
     "result": "tshirt_cropped",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15548,6 +16000,7 @@
     "type": "recipe",
     "copy-from": "tshirt_cropped_from_longshirt",
     "result": "tshirt_cropped",
+    "skill_used": "tailor",
     "id_suffix": "from_longshirt",
     "book_learn": [
       [
@@ -15574,6 +16027,7 @@
     "type": "recipe",
     "copy-from": "tshirt_from_longshirt",
     "result": "tshirt",
+    "skill_used": "tailor",
     "id_suffix": "from_longshirt",
     "book_learn": [
       [
@@ -15600,6 +16054,7 @@
     "type": "recipe",
     "copy-from": "tunic",
     "result": "tunic",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15619,6 +16074,7 @@
     "type": "recipe",
     "copy-from": "tunic_rag",
     "result": "tunic_rag",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15638,6 +16094,7 @@
     "type": "recipe",
     "copy-from": "turban",
     "result": "turban",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15657,6 +16114,7 @@
     "type": "recipe",
     "copy-from": "tux",
     "result": "tux",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -15680,6 +16138,7 @@
     "type": "recipe",
     "copy-from": "under_armor",
     "result": "under_armor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15699,6 +16158,7 @@
     "type": "recipe",
     "copy-from": "under_armor_shorts",
     "result": "under_armor_shorts",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -15726,6 +16186,7 @@
     "type": "recipe",
     "copy-from": "undershirt",
     "result": "undershirt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15745,6 +16206,7 @@
     "type": "recipe",
     "copy-from": "union_suit",
     "result": "union_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_tailor",
@@ -15789,6 +16251,7 @@
     "type": "recipe",
     "copy-from": "unitard",
     "result": "unitard",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15808,6 +16271,7 @@
     "type": "recipe",
     "copy-from": "urban_ghillie",
     "result": "urban_ghillie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_portfolio",
@@ -15898,6 +16362,7 @@
     "type": "recipe",
     "copy-from": "vambrace_larmor",
     "result": "vambrace_larmor",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15918,6 +16383,7 @@
     "type": "recipe",
     "copy-from": "vest",
     "result": "vest",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15958,6 +16424,7 @@
     "type": "recipe",
     "copy-from": "vest_leather",
     "result": "vest_leather",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -15983,6 +16450,7 @@
     "type": "recipe",
     "copy-from": "vest_leather_from_patches",
     "result": "vest_leather",
+    "skill_used": "tailor",
     "id_suffix": "from_patches",
     "book_learn": [
       [
@@ -16011,6 +16479,7 @@
     "type": "recipe",
     "copy-from": "vest_leather_mod",
     "result": "vest_leather_mod",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16046,6 +16515,7 @@
     "type": "recipe",
     "copy-from": "vine_30",
     "result": "vine_30",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16065,6 +16535,7 @@
     "type": "recipe",
     "copy-from": "waistcoat",
     "result": "waistcoat",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16088,6 +16559,7 @@
     "type": "recipe",
     "copy-from": "waterskin",
     "result": "waterskin",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16107,6 +16579,7 @@
     "type": "recipe",
     "copy-from": "waterskin2",
     "result": "waterskin2",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16126,6 +16599,7 @@
     "type": "recipe",
     "copy-from": "waterskin2_sealed_stomach",
     "result": "waterskin2",
+    "skill_used": "tailor",
     "id_suffix": "sealed_stomach",
     "book_learn": [
       [
@@ -16153,6 +16627,7 @@
     "type": "recipe",
     "copy-from": "waterskin3",
     "result": "waterskin3",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16172,6 +16647,7 @@
     "type": "recipe",
     "copy-from": "waterskin_sealed_stomach",
     "result": "waterskin",
+    "skill_used": "tailor",
     "id_suffix": "sealed_stomach",
     "book_learn": [
       [
@@ -16199,6 +16675,7 @@
     "type": "recipe",
     "copy-from": "webbing_belt",
     "result": "webbing_belt",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16230,6 +16707,7 @@
     "type": "recipe",
     "copy-from": "wetsuit",
     "result": "wetsuit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16281,6 +16759,7 @@
     "type": "recipe",
     "copy-from": "wetsuit_booties",
     "result": "wetsuit_booties",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16332,6 +16811,7 @@
     "type": "recipe",
     "copy-from": "wetsuit_gloves",
     "result": "wetsuit_gloves",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16383,6 +16863,7 @@
     "type": "recipe",
     "copy-from": "wetsuit_hood",
     "result": "wetsuit_hood",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16434,6 +16915,7 @@
     "type": "recipe",
     "copy-from": "wetsuit_spring",
     "result": "wetsuit_spring",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "textbook_tailor",
@@ -16485,6 +16967,7 @@
     "type": "recipe",
     "copy-from": "wolfsuit",
     "result": "wolfsuit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16504,6 +16987,7 @@
     "type": "recipe",
     "copy-from": "wool_hoodie",
     "result": "wool_hoodie",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16523,6 +17007,7 @@
     "type": "recipe",
     "copy-from": "wool_mattress",
     "result": "wool_mattress",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16548,6 +17033,7 @@
     "type": "recipe",
     "copy-from": "wool_pillow",
     "result": "wool_pillow",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16573,6 +17059,7 @@
     "type": "recipe",
     "copy-from": "wool_suit",
     "result": "wool_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16592,6 +17079,7 @@
     "type": "recipe",
     "copy-from": "wristholster",
     "result": "wristholster",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16611,6 +17099,7 @@
     "type": "recipe",
     "copy-from": "wristsheath",
     "result": "wristsheath",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16630,6 +17119,7 @@
     "type": "recipe",
     "copy-from": "wsurvivor_suit",
     "result": "wsurvivor_suit",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "compendium_tailor",
@@ -16744,6 +17234,7 @@
     "type": "recipe",
     "copy-from": "yukata",
     "result": "yukata",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "tailor_japanese",
@@ -16767,6 +17258,7 @@
     "type": "recipe",
     "copy-from": "zentai",
     "result": "zentai",
+    "skill_used": "tailor",
     "book_learn": [
       [
         "mag_animecon",

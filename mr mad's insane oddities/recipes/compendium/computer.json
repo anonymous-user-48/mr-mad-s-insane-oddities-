@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "armor_carbonplate",
     "result": "armor_carbonplate",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_robots",
@@ -34,6 +35,7 @@
     "type": "recipe",
     "copy-from": "arrow_cf",
     "result": "arrow_cf",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -76,6 +78,7 @@
     "type": "recipe",
     "copy-from": "aug_nato_conversion",
     "result": "aug_nato_conversion",
+    "skill_used": "computer",
     "book_learn": [
       [
         "manual_rifle",
@@ -131,6 +134,7 @@
     "type": "recipe",
     "copy-from": "bag_plastic_printed",
     "result": "bag_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -151,6 +155,7 @@
     "type": "recipe",
     "copy-from": "bag_zipper_printed",
     "result": "bag_zipper",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -171,6 +176,7 @@
     "type": "recipe",
     "copy-from": "bag_zipper_small_printed",
     "result": "bag_zipper_small",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -191,6 +197,7 @@
     "type": "recipe",
     "copy-from": "blank_card",
     "result": "blank_card",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -234,6 +241,7 @@
     "type": "recipe",
     "copy-from": "bolt_cf",
     "result": "bolt_cf",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -276,6 +284,7 @@
     "type": "recipe",
     "copy-from": "bottle_plastic_printed",
     "result": "bottle_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -296,6 +305,7 @@
     "type": "recipe",
     "copy-from": "bottle_plastic_small_printed",
     "result": "bottle_plastic_small",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -316,6 +326,7 @@
     "type": "recipe",
     "copy-from": "bottle_twoliter_printed",
     "result": "bottle_twoliter",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -336,6 +347,7 @@
     "type": "recipe",
     "copy-from": "broadsword_carbon",
     "result": "broadsword_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -367,6 +379,7 @@
     "type": "recipe",
     "copy-from": "broadsword_carbon_blade",
     "result": "broadsword_carbon",
+    "skill_used": "computer",
     "id_suffix": "blade",
     "book_learn": [
       [
@@ -405,6 +418,7 @@
     "type": "recipe",
     "copy-from": "c_fishspear",
     "result": "c_fishspear",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -436,6 +450,7 @@
     "type": "recipe",
     "copy-from": "carbon_armguard",
     "result": "carbon_armguard",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -467,6 +482,7 @@
     "type": "recipe",
     "copy-from": "carbon_boots",
     "result": "carbon_boots",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -498,6 +514,7 @@
     "type": "recipe",
     "copy-from": "carbon_buckler",
     "result": "carbon_buckler",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_robots",
@@ -529,6 +546,7 @@
     "type": "recipe",
     "copy-from": "carbon_chestguard",
     "result": "carbon_chestguard",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -560,6 +578,7 @@
     "type": "recipe",
     "copy-from": "carbon_fiber_filament",
     "result": "carbon_fiber_filament",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -607,6 +626,7 @@
     "type": "recipe",
     "copy-from": "carbon_gloves",
     "result": "carbon_gloves",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -638,6 +658,7 @@
     "type": "recipe",
     "copy-from": "carbon_grip",
     "result": "carbon_grip",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -679,6 +700,7 @@
     "type": "recipe",
     "copy-from": "carbon_helmet",
     "result": "carbon_helmet",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -710,6 +732,7 @@
     "type": "recipe",
     "copy-from": "carbon_legguard",
     "result": "carbon_legguard",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -741,6 +764,7 @@
     "type": "recipe",
     "copy-from": "carbon_pistol",
     "result": "carbon_pistol",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_robots",
@@ -792,6 +816,7 @@
     "type": "recipe",
     "copy-from": "carbon_plate",
     "result": "carbon_plate",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -823,6 +848,7 @@
     "type": "recipe",
     "copy-from": "carbon_receiver",
     "result": "carbon_receiver",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -868,6 +894,7 @@
     "type": "recipe",
     "copy-from": "carbon_rifle",
     "result": "carbon_rifle",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -919,6 +946,7 @@
     "type": "recipe",
     "copy-from": "carbon_shield",
     "result": "carbon_shield",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -950,6 +978,7 @@
     "type": "recipe",
     "copy-from": "carbon_stock",
     "result": "carbon_stock",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -991,6 +1020,7 @@
     "type": "recipe",
     "copy-from": "carbonfiber_boat_hull",
     "result": "carbonfiber_boat_hull",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1022,6 +1052,7 @@
     "type": "recipe",
     "copy-from": "carbonmag_223",
     "result": "carbonmag_223",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1057,6 +1088,7 @@
     "type": "recipe",
     "copy-from": "cargo_aisle_carbon",
     "result": "cargo_aisle_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1082,6 +1114,7 @@
     "type": "recipe",
     "copy-from": "cargo_rack_carbon",
     "result": "cargo_rack_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1105,6 +1138,7 @@
     "type": "recipe",
     "copy-from": "cash_card",
     "result": "cash_card",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1124,6 +1158,7 @@
     "type": "recipe",
     "copy-from": "crossbow_carbon",
     "result": "crossbow_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1166,6 +1201,7 @@
     "type": "recipe",
     "copy-from": "frame_carbon",
     "result": "frame_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1185,6 +1221,7 @@
     "type": "recipe",
     "copy-from": "frame_plastic_printed",
     "result": "frame_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1205,6 +1242,7 @@
     "type": "recipe",
     "copy-from": "funnel_printed",
     "result": "funnel",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1225,6 +1263,7 @@
     "type": "recipe",
     "copy-from": "g36_stanag_adapter",
     "result": "g36_stanag_adapter",
+    "skill_used": "computer",
     "book_learn": [
       [
         "manual_rifle",
@@ -1274,6 +1313,7 @@
     "type": "recipe",
     "copy-from": "gasdiscount_platinum",
     "result": "gasdiscount_platinum",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1293,6 +1333,7 @@
     "type": "recipe",
     "copy-from": "glock40bigmag",
     "result": "glock40bigmag",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1328,6 +1369,7 @@
     "type": "recipe",
     "copy-from": "glock40mag",
     "result": "glock40mag",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1363,6 +1405,7 @@
     "type": "recipe",
     "copy-from": "glockbigmag",
     "result": "glockbigmag",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1398,6 +1441,7 @@
     "type": "recipe",
     "copy-from": "glockmag",
     "result": "glockmag",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1433,6 +1477,7 @@
     "type": "recipe",
     "copy-from": "greatsword_carbon",
     "result": "greatsword_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1464,6 +1509,7 @@
     "type": "recipe",
     "copy-from": "greatsword_carbon_blade",
     "result": "greatsword_carbon",
+    "skill_used": "computer",
     "id_suffix": "blade",
     "book_learn": [
       [
@@ -1502,6 +1548,7 @@
     "type": "recipe",
     "copy-from": "hat_hard_printed",
     "result": "hat_hard",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1522,6 +1569,7 @@
     "type": "recipe",
     "copy-from": "id_industrial",
     "result": "id_industrial",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1541,6 +1589,7 @@
     "type": "recipe",
     "copy-from": "id_military",
     "result": "id_military",
+    "skill_used": "computer",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -1564,6 +1613,7 @@
     "type": "recipe",
     "copy-from": "id_science",
     "result": "id_science",
+    "skill_used": "computer",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -1587,6 +1637,7 @@
     "type": "recipe",
     "copy-from": "jamadhar_carbon",
     "result": "jamadhar_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1606,6 +1657,7 @@
     "type": "recipe",
     "copy-from": "jerrycan_carbon",
     "result": "jerrycan_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1625,6 +1677,7 @@
     "type": "recipe",
     "copy-from": "jerrycan_printed",
     "result": "jerrycan",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1645,6 +1698,7 @@
     "type": "recipe",
     "copy-from": "jug_plastic_printed",
     "result": "jug_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1665,6 +1719,7 @@
     "type": "recipe",
     "copy-from": "katar_carbon",
     "result": "katar_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1696,6 +1751,7 @@
     "type": "recipe",
     "copy-from": "knife_carbon",
     "result": "knife_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1715,6 +1771,7 @@
     "type": "recipe",
     "copy-from": "mil_gps_device",
     "result": "mil_gps_device",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_anarch",
@@ -1748,6 +1805,7 @@
     "type": "recipe",
     "copy-from": "mil_scouter",
     "result": "mil_scouter",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -1781,6 +1839,7 @@
     "type": "recipe",
     "copy-from": "nodachi_carbon",
     "result": "nodachi_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -1812,6 +1871,7 @@
     "type": "recipe",
     "copy-from": "nodachi_carbon_blade",
     "result": "nodachi_carbon",
+    "skill_used": "computer",
     "id_suffix": "blade",
     "book_learn": [
       [
@@ -1850,6 +1910,7 @@
     "type": "recipe",
     "copy-from": "plastic_boat_hull_printed",
     "result": "plastic_boat_hull",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1870,6 +1931,7 @@
     "type": "recipe",
     "copy-from": "plastic_sheet_printed",
     "result": "plastic_sheet",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -1890,6 +1952,7 @@
     "type": "recipe",
     "copy-from": "programmable_autopilot",
     "result": "programmable_autopilot",
+    "skill_used": "computer",
     "book_learn": [
       [
         "manual_electronics",
@@ -2029,6 +2092,7 @@
     "type": "recipe",
     "copy-from": "rigid_plastic_sheet_printed",
     "result": "rigid_plastic_sheet",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2049,6 +2113,7 @@
     "type": "recipe",
     "copy-from": "rope_30_plastic_printed",
     "result": "rope_30_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2069,6 +2134,7 @@
     "type": "recipe",
     "copy-from": "rope_6_plastic_printed",
     "result": "rope_6_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2089,6 +2155,7 @@
     "type": "recipe",
     "copy-from": "saiga10mag",
     "result": "saiga10mag",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -2124,6 +2191,7 @@
     "type": "recipe",
     "copy-from": "saiga410mag_10rd",
     "result": "saiga410mag_10rd",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -2159,6 +2227,7 @@
     "type": "recipe",
     "copy-from": "sarcophagus_access_code",
     "result": "sarcophagus_access_code",
+    "skill_used": "computer",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -2196,6 +2265,7 @@
     "type": "recipe",
     "copy-from": "satellitemap",
     "result": "satellitemap",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -2215,6 +2285,7 @@
     "type": "recipe",
     "copy-from": "sd_memory_card",
     "result": "sd_memory_card",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -2234,6 +2305,7 @@
     "type": "recipe",
     "copy-from": "sheet_carbon",
     "result": "sheet_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -2265,6 +2337,7 @@
     "type": "recipe",
     "copy-from": "shield_riot_printed",
     "result": "shield_riot",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2297,6 +2370,7 @@
     "type": "recipe",
     "copy-from": "software_hacking",
     "result": "software_hacking",
+    "skill_used": "computer",
     "book_learn": [
       [
         "sa_cryptology_key",
@@ -2324,6 +2398,7 @@
     "type": "recipe",
     "copy-from": "software_math",
     "result": "software_math",
+    "skill_used": "computer",
     "book_learn": [
       [
         "reference_cooking",
@@ -2351,6 +2426,7 @@
     "type": "recipe",
     "copy-from": "software_medical",
     "result": "software_medical",
+    "skill_used": "computer",
     "book_learn": [
       [
         "reference_firstaid1",
@@ -2378,6 +2454,7 @@
     "type": "recipe",
     "copy-from": "software_useless",
     "result": "software_useless",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -2401,6 +2478,7 @@
     "type": "recipe",
     "copy-from": "software_utility",
     "result": "software_utility",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -2420,6 +2498,7 @@
     "type": "recipe",
     "copy-from": "spear_carbon",
     "result": "spear_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "compendium_computer",
@@ -2439,6 +2518,7 @@
     "type": "recipe",
     "copy-from": "string_36_plastic_printed",
     "result": "string_36_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2459,6 +2539,7 @@
     "type": "recipe",
     "copy-from": "string_6_plastic_printed",
     "result": "string_6_plastic",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2479,6 +2560,7 @@
     "type": "recipe",
     "copy-from": "sword_carbon",
     "result": "sword_carbon",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",
@@ -2510,6 +2592,7 @@
     "type": "recipe",
     "copy-from": "sword_carbon_blade",
     "result": "sword_carbon",
+    "skill_used": "computer",
     "id_suffix": "blade",
     "book_learn": [
       [
@@ -2548,6 +2631,7 @@
     "type": "recipe",
     "copy-from": "tonfa_printed",
     "result": "tonfa",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2572,6 +2656,7 @@
     "type": "recipe",
     "copy-from": "trash_can_empty_printed",
     "result": "trash_can_empty",
+    "skill_used": "computer",
     "id_suffix": "printed",
     "book_learn": [
       [
@@ -2592,6 +2677,7 @@
     "type": "recipe",
     "copy-from": "wing_carbon_item",
     "result": "wing_carbon_item",
+    "skill_used": "computer",
     "book_learn": [
       [
         "textbook_computer",

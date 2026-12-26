@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "3d_printer_basic",
     "result": "3d_printer_basic",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_computer",
@@ -80,6 +81,7 @@
     "type": "recipe",
     "copy-from": "EMPbomb",
     "result": "EMPbomb",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_anarch",
@@ -159,6 +161,7 @@
     "type": "recipe",
     "copy-from": "UPS_off",
     "result": "UPS_off",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -214,6 +217,7 @@
     "type": "recipe",
     "copy-from": "accelerator_gunmod",
     "result": "accelerator_gunmod",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -297,6 +301,7 @@
     "type": "recipe",
     "copy-from": "accelerator_pistol_gunmod",
     "result": "accelerator_pistol_gunmod",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -380,6 +385,7 @@
     "type": "recipe",
     "copy-from": "acid_from batteries",
     "result": "acid",
+    "skill_used": "electronics",
     "id_suffix": "from batteries",
     "book_learn": [
       [
@@ -430,6 +436,7 @@
     "type": "recipe",
     "copy-from": "adv_UPS_off",
     "result": "adv_UPS_off",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -487,6 +494,7 @@
     "type": "recipe",
     "copy-from": "adv_butchery",
     "result": "adv_butchery",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -554,6 +562,7 @@
     "type": "recipe",
     "copy-from": "afs_bio_missiles",
     "result": "afs_bio_missiles",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -665,6 +674,7 @@
     "type": "recipe",
     "copy-from": "ai_module",
     "result": "ai_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -732,6 +742,7 @@
     "type": "recipe",
     "copy-from": "ai_module_advanced",
     "result": "ai_module_advanced",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -799,6 +810,7 @@
     "type": "recipe",
     "copy-from": "ai_module_basic",
     "result": "ai_module_basic",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -866,6 +878,7 @@
     "type": "recipe",
     "copy-from": "alternator_bicycle",
     "result": "alternator_bicycle",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -919,6 +932,7 @@
     "type": "recipe",
     "copy-from": "amplifier",
     "result": "amplifier",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "radio_book",
@@ -964,6 +978,7 @@
     "type": "recipe",
     "copy-from": "antenna",
     "result": "antenna",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "radio_book",
@@ -1001,6 +1016,7 @@
     "type": "recipe",
     "copy-from": "atomic_coffeepot",
     "result": "atomic_coffeepot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_caseless",
@@ -1083,6 +1099,7 @@
     "type": "recipe",
     "copy-from": "atomic_lamp",
     "result": "atomic_lamp",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -1159,6 +1176,7 @@
     "type": "recipe",
     "copy-from": "atomic_light",
     "result": "atomic_light",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -1235,6 +1253,7 @@
     "type": "recipe",
     "copy-from": "atomic_soda_machine",
     "result": "atomic_soda_machine",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_caseless",
@@ -1327,6 +1346,7 @@
     "type": "recipe",
     "copy-from": "battery_car",
     "result": "battery_car",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1398,6 +1418,7 @@
     "type": "recipe",
     "copy-from": "battery_charger",
     "result": "battery_charger",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1447,6 +1468,7 @@
     "type": "recipe",
     "copy-from": "battery_motorbike",
     "result": "battery_motorbike",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1518,6 +1540,7 @@
     "type": "recipe",
     "copy-from": "battery_ups",
     "result": "battery_ups",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -1575,6 +1598,7 @@
     "type": "recipe",
     "copy-from": "battery_ups_toggle",
     "result": "battery_ups_toggle",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -1620,6 +1644,7 @@
     "type": "recipe",
     "copy-from": "beeper",
     "result": "beeper",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "mag_electronics",
@@ -1661,6 +1686,7 @@
     "type": "recipe",
     "copy-from": "bio_armor_arms",
     "result": "bio_armor_arms",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -1752,6 +1778,7 @@
     "type": "recipe",
     "copy-from": "bio_armor_head",
     "result": "bio_armor_head",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -1843,6 +1870,7 @@
     "type": "recipe",
     "copy-from": "bio_armor_legs",
     "result": "bio_armor_legs",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -1934,6 +1962,7 @@
     "type": "recipe",
     "copy-from": "bio_armor_torso",
     "result": "bio_armor_torso",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2025,6 +2054,7 @@
     "type": "recipe",
     "copy-from": "bio_batteries",
     "result": "bio_batteries",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2120,6 +2150,7 @@
     "type": "recipe",
     "copy-from": "bio_blood_anal",
     "result": "bio_blood_anal",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2215,6 +2246,7 @@
     "type": "recipe",
     "copy-from": "bio_cable",
     "result": "bio_cable",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2314,6 +2346,7 @@
     "type": "recipe",
     "copy-from": "bio_climate",
     "result": "bio_climate",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2437,6 +2470,7 @@
     "type": "recipe",
     "copy-from": "bio_emp_armgun",
     "result": "bio_emp_armgun",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2560,6 +2594,7 @@
     "type": "recipe",
     "copy-from": "bio_evap",
     "result": "bio_evap",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2671,6 +2706,7 @@
     "type": "recipe",
     "copy-from": "bio_flashlight",
     "result": "bio_flashlight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2766,6 +2802,7 @@
     "type": "recipe",
     "copy-from": "bio_infolink",
     "result": "bio_infolink",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2867,6 +2904,7 @@
     "type": "recipe",
     "copy-from": "bio_laser",
     "result": "bio_laser",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -2984,6 +3022,7 @@
     "type": "recipe",
     "copy-from": "bio_lighter",
     "result": "bio_lighter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3073,6 +3112,7 @@
     "type": "recipe",
     "copy-from": "bio_memory",
     "result": "bio_memory",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3156,6 +3196,7 @@
     "type": "recipe",
     "copy-from": "bio_minirose",
     "result": "bio_minirose",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3261,6 +3302,7 @@
     "type": "recipe",
     "copy-from": "bio_power_armor_interface",
     "result": "bio_power_armor_interface",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3372,6 +3414,7 @@
     "type": "recipe",
     "copy-from": "bio_power_storage",
     "result": "bio_power_storage",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_augs",
@@ -3461,6 +3504,7 @@
     "type": "recipe",
     "copy-from": "bio_power_storage_mkII",
     "result": "bio_power_storage_mkII",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3550,6 +3594,7 @@
     "type": "recipe",
     "copy-from": "bio_shock_absorber",
     "result": "bio_shock_absorber",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3661,6 +3706,7 @@
     "type": "recipe",
     "copy-from": "bio_shotgun",
     "result": "bio_shotgun",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3772,6 +3818,7 @@
     "type": "recipe",
     "copy-from": "bio_sunglasses",
     "result": "bio_sunglasses",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3867,6 +3914,7 @@
     "type": "recipe",
     "copy-from": "bio_synaptic_regen",
     "result": "bio_synaptic_regen",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -3962,6 +4010,7 @@
     "type": "recipe",
     "copy-from": "bio_syringe",
     "result": "bio_syringe",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4073,6 +4122,7 @@
     "type": "recipe",
     "copy-from": "bio_ups",
     "result": "bio_ups",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4168,6 +4218,7 @@
     "type": "recipe",
     "copy-from": "bio_water_extractor",
     "result": "bio_water_extractor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4279,6 +4330,7 @@
     "type": "recipe",
     "copy-from": "bio_weight",
     "result": "bio_weight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4366,6 +4418,7 @@
     "type": "recipe",
     "copy-from": "bionic_scanner",
     "result": "bionic_scanner",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4449,6 +4502,7 @@
     "type": "recipe",
     "copy-from": "bn_bio_solar",
     "result": "bn_bio_solar",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4554,6 +4608,7 @@
     "type": "recipe",
     "copy-from": "bot_EMP_hack",
     "result": "bot_EMP_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4629,6 +4684,7 @@
     "type": "recipe",
     "copy-from": "bot_c4_hack",
     "result": "bot_c4_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -4704,6 +4760,7 @@
     "type": "recipe",
     "copy-from": "bot_copbot",
     "result": "bot_copbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_copbot",
@@ -4817,6 +4874,7 @@
     "type": "recipe",
     "copy-from": "bot_eyebot",
     "result": "bot_eyebot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_eyebot",
@@ -4934,6 +4992,7 @@
     "type": "recipe",
     "copy-from": "bot_flashbang_hack",
     "result": "bot_flashbang_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5009,6 +5068,7 @@
     "type": "recipe",
     "copy-from": "bot_gasbomb_hack",
     "result": "bot_gasbomb_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5084,6 +5144,7 @@
     "type": "recipe",
     "copy-from": "bot_grenade_hack",
     "result": "bot_grenade_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5159,6 +5220,7 @@
     "type": "recipe",
     "copy-from": "bot_grocerybot",
     "result": "bot_grocerybot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_grocerybot",
@@ -5254,6 +5316,7 @@
     "type": "recipe",
     "copy-from": "bot_haulerbot",
     "result": "bot_haulerbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_haulerbot",
@@ -5387,6 +5450,7 @@
     "type": "recipe",
     "copy-from": "bot_hazmatbot",
     "result": "bot_hazmatbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_hazmatbot",
@@ -5470,6 +5534,7 @@
     "type": "recipe",
     "copy-from": "bot_laserturret",
     "result": "bot_laserturret",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5571,6 +5636,7 @@
     "type": "recipe",
     "copy-from": "bot_manhack",
     "result": "bot_manhack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5646,6 +5712,7 @@
     "type": "recipe",
     "copy-from": "bot_mininuke_hack",
     "result": "bot_mininuke_hack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -5721,6 +5788,7 @@
     "type": "recipe",
     "copy-from": "bot_molebot",
     "result": "bot_molebot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_molebot",
@@ -5798,6 +5866,7 @@
     "type": "recipe",
     "copy-from": "bot_nursebot",
     "result": "bot_nursebot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_nursebot",
@@ -5893,6 +5962,7 @@
     "type": "recipe",
     "copy-from": "bot_riotbot",
     "result": "bot_riotbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_riotbot",
@@ -6006,6 +6076,7 @@
     "type": "recipe",
     "copy-from": "bot_science_bot",
     "result": "bot_science_bot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_sciencebot",
@@ -6125,6 +6196,7 @@
     "type": "recipe",
     "copy-from": "bot_secubot",
     "result": "bot_secubot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_secubot",
@@ -6238,6 +6310,7 @@
     "type": "recipe",
     "copy-from": "bot_skitterbot",
     "result": "bot_skitterbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_skitterbot",
@@ -6339,6 +6412,7 @@
     "type": "recipe",
     "copy-from": "bot_talon_m202a1",
     "result": "bot_talon_m202a1",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_secubot",
@@ -6452,6 +6526,7 @@
     "type": "recipe",
     "copy-from": "bot_talon_m249",
     "result": "bot_talon_m249",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_secubot",
@@ -6565,6 +6640,7 @@
     "type": "recipe",
     "copy-from": "bot_talon_m2hb",
     "result": "bot_talon_m2hb",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_secubot",
@@ -6678,6 +6754,7 @@
     "type": "recipe",
     "copy-from": "bot_tankbot",
     "result": "bot_tankbot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_tankbot",
@@ -6815,6 +6892,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_antimateriel",
     "result": "bot_turret_antimateriel",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_antimateriel",
@@ -6916,6 +6994,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_light",
     "result": "bot_turret_light",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -7021,6 +7100,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_longrange",
     "result": "bot_turret_longrange",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_antimateriel",
@@ -7122,6 +7202,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_mark19",
     "result": "bot_turret_mark19",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_antimateriel",
@@ -7223,6 +7304,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_medium",
     "result": "bot_turret_medium",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -7328,6 +7410,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_mini",
     "result": "bot_turret_mini",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -7399,6 +7482,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_riot",
     "result": "bot_turret_riot",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -7516,6 +7600,7 @@
     "type": "recipe",
     "copy-from": "bot_turret_searchlight",
     "result": "bot_turret_searchlight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "schematics_searchlight",
@@ -7599,6 +7684,7 @@
     "type": "recipe",
     "copy-from": "camera_control",
     "result": "camera_control",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -7642,6 +7728,7 @@
     "type": "recipe",
     "copy-from": "coffeemaker",
     "result": "coffeemaker",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -7727,6 +7814,7 @@
     "type": "recipe",
     "copy-from": "coilgun",
     "result": "coilgun",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -7817,6 +7905,7 @@
     "type": "recipe",
     "copy-from": "control_laptop",
     "result": "control_laptop",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -7868,6 +7957,7 @@
     "type": "recipe",
     "copy-from": "crude_firestarter",
     "result": "crude_firestarter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -7903,6 +7993,7 @@
     "type": "recipe",
     "copy-from": "dehydrator",
     "result": "dehydrator",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -7970,6 +8061,7 @@
     "type": "recipe",
     "copy-from": "directional_antenna",
     "result": "directional_antenna",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "radio_book",
@@ -8026,6 +8118,7 @@
     "type": "recipe",
     "copy-from": "dna_editor",
     "result": "dna_editor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -8089,6 +8182,7 @@
     "type": "recipe",
     "copy-from": "elec_chainsaw_off",
     "result": "elec_chainsaw_off",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8156,6 +8250,7 @@
     "type": "recipe",
     "copy-from": "elec_jackhammer",
     "result": "elec_jackhammer",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -8239,6 +8334,7 @@
     "type": "recipe",
     "copy-from": "electric_lantern",
     "result": "electric_lantern",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -8300,6 +8396,7 @@
     "type": "recipe",
     "copy-from": "electric_lighter",
     "result": "electric_lighter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "mag_electronics",
@@ -8339,6 +8436,7 @@
     "type": "recipe",
     "copy-from": "electrohack",
     "result": "electrohack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_anarch",
@@ -8394,6 +8492,7 @@
     "type": "recipe",
     "copy-from": "electrolysis_kit",
     "result": "electrolysis_kit",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -8429,6 +8528,7 @@
     "type": "recipe",
     "copy-from": "electronics_controls",
     "result": "electronics_controls",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -8472,6 +8572,7 @@
     "type": "recipe",
     "copy-from": "element",
     "result": "element",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -8503,6 +8604,7 @@
     "type": "recipe",
     "copy-from": "flashlight",
     "result": "flashlight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -8568,6 +8670,7 @@
     "type": "recipe",
     "copy-from": "foldable_solar_panel",
     "result": "foldable_solar_panel",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -8623,6 +8726,7 @@
     "type": "recipe",
     "copy-from": "food_processor",
     "result": "food_processor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -8682,6 +8786,7 @@
     "type": "recipe",
     "copy-from": "gatling_mech_laser_rebuilt",
     "result": "gatling_mech_laser_rebuilt",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -8723,6 +8828,7 @@
     "type": "recipe",
     "copy-from": "geiger_off",
     "result": "geiger_off",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -8778,6 +8884,7 @@
     "type": "recipe",
     "copy-from": "genome_sampler",
     "result": "genome_sampler",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -8853,6 +8960,7 @@
     "type": "recipe",
     "copy-from": "goggles_ir",
     "result": "goggles_ir",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fireman",
@@ -8922,6 +9030,7 @@
     "type": "recipe",
     "copy-from": "goggles_nv",
     "result": "goggles_nv",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fireman",
@@ -8985,6 +9094,7 @@
     "type": "recipe",
     "copy-from": "gps_device",
     "result": "gps_device",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "radio_book",
@@ -9048,6 +9158,7 @@
     "type": "recipe",
     "copy-from": "grenade_emp",
     "result": "grenade_emp",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_anarch",
@@ -9143,6 +9254,7 @@
     "type": "recipe",
     "copy-from": "gun_module",
     "result": "gun_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -9208,6 +9320,7 @@
     "type": "recipe",
     "copy-from": "heavy_atomic_battery_cell",
     "result": "heavy_atomic_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_atomic_battery",
@@ -9253,6 +9366,7 @@
     "type": "recipe",
     "copy-from": "heavy_battery_cell",
     "result": "heavy_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -9298,6 +9412,7 @@
     "type": "recipe",
     "copy-from": "heavy_plus_battery_cell",
     "result": "heavy_plus_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -9343,6 +9458,7 @@
     "type": "recipe",
     "copy-from": "hotplate",
     "result": "hotplate",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -9422,6 +9538,7 @@
     "type": "recipe",
     "copy-from": "huge_atomic_battery_cell",
     "result": "huge_atomic_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_atomic_battery",
@@ -9465,6 +9582,7 @@
     "type": "recipe",
     "copy-from": "identification_module",
     "result": "identification_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -9520,6 +9638,7 @@
     "type": "recipe",
     "copy-from": "knife_heat",
     "result": "knife_heat",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_caseless",
@@ -9608,6 +9727,7 @@
     "type": "recipe",
     "copy-from": "large_storage_battery",
     "result": "large_storage_battery",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -9663,6 +9783,7 @@
     "type": "recipe",
     "copy-from": "laser_cannon",
     "result": "laser_cannon",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -9704,6 +9825,7 @@
     "type": "recipe",
     "copy-from": "laser_designator_item",
     "result": "laser_designator_item",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -9771,6 +9893,7 @@
     "type": "recipe",
     "copy-from": "laser_rifle_cheap",
     "result": "laser_rifle_cheap",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -9846,6 +9969,7 @@
     "type": "recipe",
     "copy-from": "laser_sight",
     "result": "laser_sight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_rifle",
@@ -9947,6 +10071,7 @@
     "type": "recipe",
     "copy-from": "light_atomic_battery_cell",
     "result": "light_atomic_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_atomic_battery",
@@ -9992,6 +10117,7 @@
     "type": "recipe",
     "copy-from": "light_minus_atomic_battery_cell",
     "result": "light_minus_atomic_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_atomic_battery",
@@ -10037,6 +10163,7 @@
     "type": "recipe",
     "copy-from": "lightstrip_inactive",
     "result": "lightstrip_inactive",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10076,6 +10203,7 @@
     "type": "recipe",
     "copy-from": "lit_wing_carbon_item",
     "result": "lit_wing_carbon_item",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10129,6 +10257,7 @@
     "type": "recipe",
     "copy-from": "lit_wing_metal_item",
     "result": "lit_wing_metal_item",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10182,6 +10311,7 @@
     "type": "recipe",
     "copy-from": "lit_wing_wood_item",
     "result": "lit_wing_wood_item",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10235,6 +10365,7 @@
     "type": "recipe",
     "copy-from": "magazine_battery_mod",
     "result": "magazine_battery_mod",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10280,6 +10411,7 @@
     "type": "recipe",
     "copy-from": "makeshift_sealer",
     "result": "makeshift_sealer",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -10353,6 +10485,7 @@
     "type": "recipe",
     "copy-from": "medium_atomic_battery_cell",
     "result": "medium_atomic_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_atomic_battery",
@@ -10398,6 +10531,7 @@
     "type": "recipe",
     "copy-from": "medium_battery_cell",
     "result": "medium_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10443,6 +10577,7 @@
     "type": "recipe",
     "copy-from": "medium_plus_battery_cell",
     "result": "medium_plus_battery_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10488,6 +10623,7 @@
     "type": "recipe",
     "copy-from": "medium_storage_battery",
     "result": "medium_storage_battery",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -10543,6 +10679,7 @@
     "type": "recipe",
     "copy-from": "memory_module",
     "result": "memory_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -10604,6 +10741,7 @@
     "type": "recipe",
     "copy-from": "microcentrifuge",
     "result": "microcentrifuge",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -10669,6 +10807,7 @@
     "type": "recipe",
     "copy-from": "mininuke",
     "result": "mininuke",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -10751,6 +10890,7 @@
     "type": "recipe",
     "copy-from": "minireactor",
     "result": "minireactor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -10832,6 +10972,7 @@
     "type": "recipe",
     "copy-from": "mod_air_pump",
     "result": "mod_air_pump",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -10900,6 +11041,7 @@
     "type": "recipe",
     "copy-from": "mod_makeshift_capacitor",
     "result": "mod_makeshift_capacitor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -10981,6 +11123,7 @@
     "type": "recipe",
     "copy-from": "motor",
     "result": "motor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -11058,6 +11201,7 @@
     "type": "recipe",
     "copy-from": "motor_enhanced",
     "result": "motor_enhanced",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -11175,6 +11319,7 @@
     "type": "recipe",
     "copy-from": "motor_large",
     "result": "motor_large",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -11258,6 +11403,7 @@
     "type": "recipe",
     "copy-from": "motor_micro",
     "result": "motor_micro",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -11303,6 +11449,7 @@
     "type": "recipe",
     "copy-from": "motor_small",
     "result": "motor_small",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -11350,6 +11497,7 @@
     "type": "recipe",
     "copy-from": "motor_super",
     "result": "motor_super",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -11453,6 +11601,7 @@
     "type": "recipe",
     "copy-from": "motor_tiny",
     "result": "motor_tiny",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -11500,6 +11649,7 @@
     "type": "recipe",
     "copy-from": "multi_cooker_improved",
     "result": "multi_cooker_improved",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -11537,6 +11687,7 @@
     "type": "recipe",
     "copy-from": "noise_emitter",
     "result": "noise_emitter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -11580,6 +11731,7 @@
     "type": "recipe",
     "copy-from": "noise_emitter_radio-mod",
     "result": "noise_emitter",
+    "skill_used": "electronics",
     "id_suffix": "radio-mod",
     "book_learn": [
       [
@@ -11636,6 +11788,7 @@
     "type": "recipe",
     "copy-from": "omnicamera",
     "result": "omnicamera",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_electronics",
@@ -11701,6 +11854,7 @@
     "type": "recipe",
     "copy-from": "omnicamera_from-cameras",
     "result": "omnicamera",
+    "skill_used": "electronics",
     "id_suffix": "from-cameras",
     "book_learn": [
       [
@@ -11755,6 +11909,7 @@
     "type": "recipe",
     "copy-from": "pathfinding_module",
     "result": "pathfinding_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -11810,6 +11965,7 @@
     "type": "recipe",
     "copy-from": "plut_cell",
     "result": "plut_cell",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_atomic_lab",
@@ -11897,6 +12053,7 @@
     "type": "recipe",
     "copy-from": "plut_generator_item",
     "result": "plut_generator_item",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -12002,6 +12159,7 @@
     "type": "recipe",
     "copy-from": "portable_nanofab",
     "result": "portable_nanofab",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -12075,6 +12233,7 @@
     "type": "recipe",
     "copy-from": "power_supply",
     "result": "power_supply",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -12118,6 +12277,7 @@
     "type": "recipe",
     "copy-from": "quad_rotors",
     "result": "quad_rotors",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -12179,6 +12339,7 @@
     "type": "recipe",
     "copy-from": "rad_monitor",
     "result": "rad_monitor",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -12234,6 +12395,7 @@
     "type": "recipe",
     "copy-from": "radio",
     "result": "radio",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "radio_book",
@@ -12285,6 +12447,7 @@
     "type": "recipe",
     "copy-from": "radio_mod",
     "result": "radio_mod",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -12358,6 +12521,7 @@
     "type": "recipe",
     "copy-from": "rail_laser_sight",
     "result": "rail_laser_sight",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_rifle",
@@ -12459,6 +12623,7 @@
     "type": "recipe",
     "copy-from": "reading_light",
     "result": "reading_light",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -12520,6 +12685,7 @@
     "type": "recipe",
     "copy-from": "rebar_rifle",
     "result": "rebar_rifle",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -12603,6 +12769,7 @@
     "type": "recipe",
     "copy-from": "rebreather",
     "result": "rebreather",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_swimming",
@@ -12694,6 +12861,7 @@
     "type": "recipe",
     "copy-from": "rebreather_xl",
     "result": "rebreather_xl",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_swimming",
@@ -12785,6 +12953,7 @@
     "type": "recipe",
     "copy-from": "receiver",
     "result": "receiver",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -12840,6 +13009,7 @@
     "type": "recipe",
     "copy-from": "recharge_station",
     "result": "recharge_station",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_mechanics",
@@ -12899,6 +13069,7 @@
     "type": "recipe",
     "copy-from": "recon_mech_laser_rebuilt",
     "result": "recon_mech_laser_rebuilt",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -12940,6 +13111,7 @@
     "type": "recipe",
     "copy-from": "remotevehcontrol",
     "result": "remotevehcontrol",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -13009,6 +13181,7 @@
     "type": "recipe",
     "copy-from": "robobench",
     "result": "robobench",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -13076,6 +13249,7 @@
     "type": "recipe",
     "copy-from": "scouter",
     "result": "scouter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -13175,6 +13349,7 @@
     "type": "recipe",
     "copy-from": "self_monitoring_module",
     "result": "self_monitoring_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -13236,6 +13411,7 @@
     "type": "recipe",
     "copy-from": "sensor_module",
     "result": "sensor_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -13303,6 +13479,7 @@
     "type": "recipe",
     "copy-from": "sheet_metal_lit",
     "result": "sheet_metal_lit",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -13352,6 +13529,7 @@
     "type": "recipe",
     "copy-from": "soda_machine",
     "result": "soda_machine",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -13424,6 +13602,7 @@
     "type": "recipe",
     "copy-from": "solar_panel",
     "result": "solar_panel",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -13479,6 +13658,7 @@
     "type": "recipe",
     "copy-from": "solar_panel_v2",
     "result": "solar_panel_v2",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -13532,6 +13712,7 @@
     "type": "recipe",
     "copy-from": "solarpack",
     "result": "solarpack",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -13608,6 +13789,7 @@
     "type": "recipe",
     "copy-from": "solder_wire",
     "result": "solder_wire",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -13673,6 +13855,7 @@
     "type": "recipe",
     "copy-from": "soldering_iron",
     "result": "soldering_iron",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -13751,6 +13934,7 @@
     "type": "recipe",
     "copy-from": "storage_battery",
     "result": "storage_battery",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -13806,6 +13990,7 @@
     "type": "recipe",
     "copy-from": "storage_battery_from_medium",
     "result": "storage_battery",
+    "skill_used": "electronics",
     "id_suffix": "from_medium",
     "book_learn": [
       [
@@ -13862,6 +14047,7 @@
     "type": "recipe",
     "copy-from": "survivor_light",
     "result": "survivor_light",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -13934,6 +14120,7 @@
     "type": "recipe",
     "copy-from": "targeting_module",
     "result": "targeting_module",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_robots",
@@ -13993,6 +14180,7 @@
     "type": "recipe",
     "copy-from": "tazer",
     "result": "tazer",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "advanced_electronics",
@@ -14042,6 +14230,7 @@
     "type": "recipe",
     "copy-from": "thermal_cooling",
     "result": "thermal_cooling",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14139,6 +14328,7 @@
     "type": "recipe",
     "copy-from": "thermal_cooling_mask",
     "result": "thermal_cooling_mask",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14244,6 +14434,7 @@
     "type": "recipe",
     "copy-from": "thermal_cooling_suit",
     "result": "thermal_cooling_suit",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14341,6 +14532,7 @@
     "type": "recipe",
     "copy-from": "thermal_cooling_suit_thermal_suit_from_bits",
     "result": "thermal_cooling_suit",
+    "skill_used": "electronics",
     "id_suffix": "thermal_suit_from_bits",
     "book_learn": [
       [
@@ -14417,6 +14609,7 @@
     "type": "recipe",
     "copy-from": "thermal_cooling_thermal_outfit_from_bits",
     "result": "thermal_cooling",
+    "skill_used": "electronics",
     "id_suffix": "thermal_outfit_from_bits",
     "book_learn": [
       [
@@ -14493,6 +14686,7 @@
     "type": "recipe",
     "copy-from": "thermal_gloves",
     "result": "thermal_gloves",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14548,6 +14742,7 @@
     "type": "recipe",
     "copy-from": "thermal_mask",
     "result": "thermal_mask",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14607,6 +14802,7 @@
     "type": "recipe",
     "copy-from": "thermal_outfit",
     "result": "thermal_outfit",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14654,6 +14850,7 @@
     "type": "recipe",
     "copy-from": "thermal_outfit_thermal_outfit_from_bits",
     "result": "thermal_outfit",
+    "skill_used": "electronics",
     "id_suffix": "thermal_outfit_from_bits",
     "book_learn": [
       [
@@ -14714,6 +14911,7 @@
     "type": "recipe",
     "copy-from": "thermal_socks",
     "result": "thermal_socks",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14783,6 +14981,7 @@
     "type": "recipe",
     "copy-from": "thermal_suit",
     "result": "thermal_suit",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "textbook_fabrication",
@@ -14834,6 +15033,7 @@
     "type": "recipe",
     "copy-from": "transponder",
     "result": "transponder",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -14889,6 +15089,7 @@
     "type": "recipe",
     "copy-from": "turret_controls",
     "result": "turret_controls",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -14962,6 +15163,7 @@
     "type": "recipe",
     "copy-from": "two_way_radio",
     "result": "two_way_radio",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -15017,6 +15219,7 @@
     "type": "recipe",
     "copy-from": "unbio_blaster_gun",
     "result": "unbio_blaster_gun",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -15088,6 +15291,7 @@
     "type": "recipe",
     "copy-from": "usb_drive",
     "result": "usb_drive",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -15135,6 +15339,7 @@
     "type": "recipe",
     "copy-from": "voltmeter",
     "result": "voltmeter",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_electronics",
@@ -15192,6 +15397,7 @@
     "type": "recipe",
     "copy-from": "wearable_atomic_light",
     "result": "wearable_atomic_light",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "compendium_electronics",
@@ -15274,6 +15480,7 @@
     "type": "recipe",
     "copy-from": "welder",
     "result": "welder",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "manual_mechanics",
@@ -15343,6 +15550,7 @@
     "type": "recipe",
     "copy-from": "wrist_comp_control",
     "result": "wrist_comp_control",
+    "skill_used": "electronics",
     "book_learn": [
       [
         "recipe_lab_elec",

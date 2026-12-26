@@ -3,6 +3,7 @@
     "type": "recipe",
     "copy-from": "beartrap",
     "result": "beartrap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "mag_traps",
@@ -44,6 +45,7 @@
     "type": "recipe",
     "copy-from": "blade_trap",
     "result": "blade_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "manual_mechanics",
@@ -97,6 +99,7 @@
     "type": "recipe",
     "copy-from": "board_trap",
     "result": "board_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -139,6 +142,7 @@
     "type": "recipe",
     "copy-from": "board_trap_use_nailboards",
     "result": "board_trap",
+    "skill_used": "traps",
     "id_suffix": "use_nailboards",
     "book_learn": [
       [
@@ -172,6 +176,7 @@
     "type": "recipe",
     "copy-from": "boobytrap_closed_cans_such_as_drinks",
     "result": "boobytrap",
+    "skill_used": "traps",
     "id_suffix": "closed_cans_such_as_drinks",
     "book_learn": [
       [
@@ -226,6 +231,7 @@
     "type": "recipe",
     "copy-from": "can_alarm_trap",
     "result": "can_alarm_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -277,6 +283,7 @@
     "type": "recipe",
     "copy-from": "crossbow_trap",
     "result": "crossbow_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -312,6 +319,7 @@
     "type": "recipe",
     "copy-from": "emp_trap",
     "result": "emp_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -405,6 +413,7 @@
     "type": "recipe",
     "copy-from": "glass_shard_trap",
     "result": "glass_shard_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -424,6 +433,7 @@
     "type": "recipe",
     "copy-from": "landmine",
     "result": "landmine",
+    "skill_used": "traps",
     "book_learn": [
       [
         "manual_traps_mil",
@@ -546,6 +556,7 @@
     "type": "recipe",
     "copy-from": "manhack_hatch_from_manhack",
     "result": "manhack_hatch",
+    "skill_used": "traps",
     "id_suffix": "from_manhack",
     "book_learn": [
       [
@@ -584,6 +595,7 @@
     "type": "recipe",
     "copy-from": "mine_incendiary",
     "result": "mine_incendiary",
+    "skill_used": "traps",
     "book_learn": [
       [
         "manual_traps_mil",
@@ -634,6 +646,7 @@
     "type": "recipe",
     "copy-from": "shotgun_trap",
     "result": "shotgun_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -673,6 +686,7 @@
     "type": "recipe",
     "copy-from": "shotgun_trap_single",
     "result": "shotgun_trap_single",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -712,6 +726,7 @@
     "type": "recipe",
     "copy-from": "snare_spear",
     "result": "snare_spear",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -765,6 +780,7 @@
     "type": "recipe",
     "copy-from": "sprinkler_trap",
     "result": "sprinkler_trap",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -810,6 +826,7 @@
     "type": "recipe",
     "copy-from": "telepad",
     "result": "telepad",
+    "skill_used": "traps",
     "book_learn": [
       [
         "recipe_lab_elec",
@@ -861,6 +878,7 @@
     "type": "recipe",
     "copy-from": "tesla_wire",
     "result": "tesla_wire",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -916,6 +934,7 @@
     "type": "recipe",
     "copy-from": "tripwire",
     "result": "tripwire",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -936,6 +955,7 @@
     "type": "recipe",
     "copy-from": "tripwire_acid",
     "result": "tripwire_acid",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -975,6 +995,7 @@
     "type": "recipe",
     "copy-from": "tripwire_incendiary",
     "result": "tripwire_incendiary",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",
@@ -1008,6 +1029,7 @@
     "type": "recipe",
     "copy-from": "tripwire_shock",
     "result": "tripwire_shock",
+    "skill_used": "traps",
     "book_learn": [
       [
         "compendium_traps",

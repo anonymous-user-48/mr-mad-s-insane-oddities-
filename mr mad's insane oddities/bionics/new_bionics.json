@@ -267,9 +267,10 @@
     "id": "bio_faulty_electromagnetic_leak",
     "type": "bionic",
     "name": { "str": "Electromagnetic Leak" },
-    "description": "A damaged shielding coil leaks electromagnetic interference through your power system, reducing your bionic power storage capacity by 25 kJ.  Multiple leaks stack.",
-    "capacity": "-25 kJ",
-    "flags": [ "BIONIC_FAULTY", "MULTIINSTALL" ],
+    "description": "A damaged shielding coil leaks electromagnetic interference through your power system, draining 25 kJ of bionic power about once an hour while it is active.  It starts active, and multiple leaks stack.",
+    "react_cost": "25 kJ",
+    "time": 3600,
+    "flags": [ "BIONIC_FAULTY", "MULTIINSTALL", "BIONIC_TOGGLED", "INITIALLY_ACTIVATE", "BIONIC_SLEEP_FRIENDLY" ],
     "starting_bionic": true,
     "points": -1
   },
@@ -278,7 +279,7 @@
     "copy-from": "bionic_general_faulty",
     "type": "BIONIC_ITEM",
     "name": { "str": "Electromagnetic Leak" },
-    "description": "A bionic module with a damaged shielding coil that would interfere with the user's power storage.",
+    "description": "A bionic module with a damaged shielding coil that would leak the user's bionic power.",
     "weight": "300 g",
     "difficulty": 7
   },
