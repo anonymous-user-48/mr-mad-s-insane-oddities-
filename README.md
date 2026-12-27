@@ -13,7 +13,7 @@ and medical gear.
 ## Recommended settings ##
 
 - **Reality bubble: 6 or greater.** This mod is best played with a reality
-  bubble of at least 6, so set it to 6 or higher in your world options.
+  bubble of at least 6, so set it to 6 or higher in your options.
 
 ## Firearms ##
 
