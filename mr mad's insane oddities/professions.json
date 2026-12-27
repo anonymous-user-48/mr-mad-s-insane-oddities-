@@ -262,7 +262,7 @@
     "id": "game_tester",
     "name": "Game Tester",
     "description": "A profession built purely for game testing: heavy power armor, maximum skills, and only armor, damage-reduction, and movement-speed mutations and bionics, plus testing-only power storage and generation. Not balanced, not fair, and not intended for a real run.",
-    "points": 50,
+    "points": 1000,
     "traits": [
       "QUICK",
       "CHITIN_FUR3",
