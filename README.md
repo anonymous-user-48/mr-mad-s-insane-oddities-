@@ -10,6 +10,11 @@ and medical gear.
 > duplicate entries. Enable "mr mad's insane oddities" at world creation;
 > already-generated areas won't gain the new spawns.
 
+## Recommended settings ##
+
+- **Reality bubble: 6 or greater.** This mod is best played with a reality
+  bubble of at least 6, so set it to 6 or higher in your world options.
+
 ## Firearms ##
 
 Anti-tank and anti-materiel rifles, hand cannons, and other oddities, each
