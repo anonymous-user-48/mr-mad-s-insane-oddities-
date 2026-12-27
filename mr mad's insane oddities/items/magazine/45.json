@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1911mag39",
+    "type": "MAGAZINE",
+    "looks_like": "m1911bigmag",
+    "name": {
+      "str": "M1911 39-round magazine"
+    },
+    "description": "An enormously extended 39-round magazine for use with the M1911 handgun, in the style of the magazines fitted to Lebman machine pistols.  It hangs far below the grip and is awkward to carry, but it feeds for a long time.",
+    "weight": "350 g",
+    "volume": "1500 ml",
+    "price": "120 USD",
+    "price_postapoc": "5 USD",
+    "material": "steel",
+    "symbol": "#",
+    "color": "light_gray",
+    "ammo_type": [
+      "45"
+    ],
+    "capacity": 39,
+    "reliability": 7,
+    "flags": [
+      "MAG_BULKY"
+    ]
+  }
+]

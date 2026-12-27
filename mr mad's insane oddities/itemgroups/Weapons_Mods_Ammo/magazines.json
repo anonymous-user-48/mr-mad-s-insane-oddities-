@@ -13,7 +13,8 @@
       { "item": "lahti_skis", "prob": 2 },
       { "item": "solothurn_mag20", "prob": 2, "charges": [ 10, 20 ] },
       { "item": "wz35_mag4", "prob": 3, "charges": [ 2, 4 ] },
-      { "item": "minigun_drum500", "prob": 2, "charges": [ 250, 500 ] }
+      { "item": "minigun_drum500", "prob": 2, "charges": [ 250, 500 ] },
+      { "item": "m1911mag39", "prob": 2, "charges": [ 20, 39 ] }
     ]
   }
 ]

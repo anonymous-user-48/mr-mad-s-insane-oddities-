@@ -2,7 +2,9 @@
   {
     "id": "retool_ar15_50beowulf",
     "type": "GUNMOD",
-    "name": { "str": ".50 Beowulf AR-15 conversion kit" },
+    "name": {
+      "str": ".50 Beowulf AR-15 conversion kit"
+    },
     "description": "A complete AR-15 upper assembly with a .50 Beowulf barrel and bolt.",
     "weight": "1000 g",
     "volume": "500 ml",
@@ -14,17 +16,37 @@
     "symbol": ":",
     "color": "green",
     "location": "bore",
-    "mod_targets": [ "ar15", "m4a1", "m16a4", "h&k416a5", "m27iar" ],
+    "mod_targets": [
+      "ar15",
+      "m4a1",
+      "m16a4",
+      "h&k416a5",
+      "m27iar"
+    ],
     "install_time": "1 m",
-    "ammo_modifier": [ "50beowulf" ],
-    "magazine_adaptor": [ [ "50beowulf", [ "50beowulf_mag10", "50beowulf_mag20" ] ] ],
-    "flags": [ "IRREMOVABLE" ]
+    "ammo_modifier": [
+      "50beowulf"
+    ],
+    "magazine_adaptor": [
+      [
+        "50beowulf",
+        [
+          "50beowulf_mag10",
+          "50beowulf_mag20"
+        ]
+      ]
+    ],
+    "flags": [
+      "IRREMOVABLE"
+    ]
   },
   {
     "id": "Jericho_carbine_kit",
     "type": "GUNMOD",
     "looks_like": "retool_ar15_50beowulf",
-    "name": { "str": "Jericho Carbine Conversion Kit" },
+    "name": {
+      "str": "Jericho Carbine Conversion Kit"
+    },
     "description": "A shoulder stock, extended receiver and reworked fire control group that turns a .551 Jericho into a carbine.  It adds 3-round automatic fire, Accuracy suffers slightly.",
     "weight": "800 g",
     "volume": "500 ml",
@@ -35,14 +57,93 @@
     "symbol": ":",
     "color": "red",
     "location": "mechanism",
-    "weapon_category": [ "RIFLES" ],
-    "mod_targets": [ "WMaker" ],
-    "acceptable_ammo": [ "551" ],
+    "weapon_category": [
+      "RIFLES"
+    ],
+    "mod_targets": [
+      "WMaker"
+    ],
+    "acceptable_ammo": [
+      "551"
+    ],
     "install_time": "20 m",
-    "min_skills": [ [ "weapon", 3 ], [ "mechanics", 3 ] ],
+    "min_skills": [
+      [
+        "weapon",
+        3
+      ],
+      [
+        "mechanics",
+        3
+      ]
+    ],
     "dispersion_modifier": 30,
-    "magazine_adaptor": [ [ "551", [ "WMaker_551_mag7", "WMaker_551_mag10", "WMaker_551_mag25" ] ] ],
-    "mode_modifier": [ [ "AUTO", "auto", 3 ] ],
-    "flags": [ "INSTALL_DIFFICULT" ]
+    "magazine_adaptor": [
+      [
+        "551",
+        [
+          "WMaker_551_mag7",
+          "WMaker_551_mag10",
+          "WMaker_551_mag25"
+        ]
+      ]
+    ],
+    "mode_modifier": [
+      [
+        "AUTO",
+        "auto",
+        3
+      ]
+    ],
+    "flags": [
+      "INSTALL_DIFFICULT"
+    ]
+  },
+  {
+    "id": "lebman_1911_mechanism",
+    "type": "GUNMOD",
+    "looks_like": "autofire",
+    "name": {
+      "str": "Lebman 1911 mechanism"
+    },
+    "description": "A reworked fire control group in the style of Hyman Lebman's Depression-era machine pistols.  Once fitted to an M1911 it removes semi-automatic fire entirely, converting the pistol to full-auto only.  Accuracy suffers and the conversion cannot be undone.",
+    "weight": "150 g",
+    "volume": "250 ml",
+    "integral_volume": "0 ml",
+    "integral_weight": "0 g",
+    "price": "900 USD",
+    "price_postapoc": "10 USD",
+    "material": "steel",
+    "symbol": ":",
+    "color": "red",
+    "location": "mechanism",
+    "mod_targets": [
+      "m1911",
+      "m1911_MEU"
+    ],
+    "install_time": "30 m",
+    "min_skills": [
+      [
+        "weapon",
+        4
+      ],
+      [
+        "mechanics",
+        3
+      ]
+    ],
+    "dispersion_modifier": 75,
+    "loudness_modifier": 2,
+    "mode_modifier": [
+      [
+        "DEFAULT",
+        "auto",
+        5
+      ]
+    ],
+    "flags": [
+      "INSTALL_DIFFICULT",
+      "IRREMOVABLE"
+    ]
   }
 ]

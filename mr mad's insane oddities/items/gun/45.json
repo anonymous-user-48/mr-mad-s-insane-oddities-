@@ -1,0 +1,32 @@
+[
+  {
+    "id": "m1911",
+    "copy-from": "m1911",
+    "type": "GUN",
+    "magazines": [
+      [
+        "45",
+        [
+          "m1911mag",
+          "m1911bigmag",
+          "m1911mag39"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "m1911_MEU",
+    "copy-from": "m1911_MEU",
+    "type": "GUN",
+    "magazines": [
+      [
+        "45",
+        [
+          "m1911mag",
+          "m1911bigmag",
+          "m1911mag39"
+        ]
+      ]
+    ]
+  }
+]
