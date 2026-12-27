@@ -8,7 +8,8 @@
       { "group": "nested_20mm", "prob": 5 },
       { "group": "nested_kolibri", "prob": 3 },
       { "group": "nested_ssk950_110lb", "prob": 2 },
-      { "group": "nested_ssk950_50lb", "prob": 1 }
+      { "group": "nested_ssk950_50lb", "prob": 1 },
+      { "item": "deagle_44_gold", "prob": 5, "charges": [ 4, 8 ] }
     ]
   }
 ]

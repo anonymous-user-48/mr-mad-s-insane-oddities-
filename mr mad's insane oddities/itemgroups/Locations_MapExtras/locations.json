@@ -11,7 +11,8 @@
       { "group": "nested_ptrs41", "prob": 2 },
       { "group": "nested_lahti", "prob": 2 },
       { "group": "nested_ptrd41", "prob": 3 },
-      { "group": "nested_wz35", "prob": 2 }
+      { "group": "nested_wz35", "prob": 2 },
+      { "item": "deagle_44_gold", "prob": 3, "charges-min": 0, "charges-max": 0 }
     ]
   },
   {

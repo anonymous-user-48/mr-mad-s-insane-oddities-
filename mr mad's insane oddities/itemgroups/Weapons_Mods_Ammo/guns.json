@@ -17,7 +17,8 @@
     "//": "Gun store pistols.",
     "items": [
       { "item": "triple_action_thunder", "prob": 5, "charges-min": 0, "charges-max": 0 },
-      { "group": "nested_kolibri_store", "prob": 2 }
+      { "group": "nested_kolibri_store", "prob": 2 },
+      { "item": "deagle_44_gold", "prob": 2, "charges-min": 0, "charges-max": 0 }
     ]
   },
   {
