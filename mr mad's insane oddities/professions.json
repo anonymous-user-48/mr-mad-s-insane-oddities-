@@ -5,7 +5,16 @@
     "name": "big bore prepper",
     "description": "Your bunker was the envy of every prepper forum, right up until the dead started pounding on the door. You held out as long as you could, but when the horde broke through, you made the call: you rigged the charges and blew the whole place, stockpile and all, to take them with it. Now it's rubble. You managed to walk out alive with the clothes on your back, your 20mm anti-tank rifle, and a handful of rounds you've counted a hundred times. Everyone else would call it a catastrophe. You'd call it a setback. and you'd still say you were prepared, just not for this.",
     "points": 6,
-    "skills": [ { "level": 4, "name": "gun" }, { "level": 4, "name": "rifle" } ],
+    "skills": [
+      {
+        "level": 4,
+        "name": "gun"
+      },
+      {
+        "level": 4,
+        "name": "rifle"
+      }
+    ],
     "items": {
       "both": {
         "items": [
@@ -21,15 +30,37 @@
           "molle_pack"
         ],
         "entries": [
-          { "item": "ear_plugs", "custom-flags": [ "no_auto_equip" ] },
-          { "item": "knife_combat", "container-item": "sheath" },
-          { "item": "20x102mag" },
-          { "item": "20x102", "charges": 27 },
-          { "item": "Anzio20mm", "ammo-item": "20x102", "charges": 3 }
+          {
+            "item": "ear_plugs",
+            "custom-flags": [
+              "no_auto_equip"
+            ]
+          },
+          {
+            "item": "knife_combat",
+            "container-item": "sheath"
+          },
+          {
+            "item": "20x102mag"
+          },
+          {
+            "item": "20x102",
+            "charges": 27
+          },
+          {
+            "item": "Anzio20mm",
+            "ammo-item": "20x102",
+            "charges": 3
+          }
         ]
       },
-      "male": [ "boxer_shorts" ],
-      "female": [ "boy_shorts", "sports_bra" ]
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "boy_shorts",
+        "sports_bra"
+      ]
     }
   },
   {
@@ -38,14 +69,36 @@
     "name": "Bionic Boxer",
     "description": "You were a prize fighter in the illegal underground augmented leagues, where banned bionics were the price of entry and back-alley clinics did the install work no sanctioned surgeon would touch.  Your myomer muscles, braced skeleton and adrenaline pump made you a champion in the cage, right up until the promoters started eating the audience.  Now the only bell that matters is the one that keeps you alive.",
     "points": 6,
-    "traits": [ "PROF_BOXER", "GOODCARDIO" ],
-    "skills": [
-      { "level": 2, "name": "swimming" },
-      { "level": 4, "name": "melee" },
-      { "level": 5, "name": "unarmed" },
-      { "level": 5, "name": "dodge" }
+    "traits": [
+      "PROF_BOXER",
+      "GOODCARDIO"
     ],
-    "CBMs": [ "bio_str_enhancer", "bio_weight", "bio_adrenaline", "bio_painkiller", "bio_metabolics", "bio_power_storage" ],
+    "skills": [
+      {
+        "level": 2,
+        "name": "swimming"
+      },
+      {
+        "level": 4,
+        "name": "melee"
+      },
+      {
+        "level": 5,
+        "name": "unarmed"
+      },
+      {
+        "level": 5,
+        "name": "dodge"
+      }
+    ],
+    "CBMs": [
+      "bio_str_enhancer",
+      "bio_weight",
+      "bio_adrenaline",
+      "bio_painkiller",
+      "bio_metabolics",
+      "bio_power_storage"
+    ],
     "items": {
       "both": {
         "items": [
@@ -65,10 +118,22 @@
           "smart_phone",
           "wristwatch"
         ],
-        "entries": [ { "item": "towel", "custom-flags": [ "no_auto_equip" ] } ]
+        "entries": [
+          {
+            "item": "towel",
+            "custom-flags": [
+              "no_auto_equip"
+            ]
+          }
+        ]
       },
-      "male": [ "boxer_shorts" ],
-      "female": [ "sports_bra", "boy_shorts" ]
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "sports_bra",
+        "boy_shorts"
+      ]
     }
   },
   {
@@ -77,20 +142,60 @@
     "name": "Heavy Gunner",
     "description": "The Army built its heavy weapons teams around you, because you were the one soldier who could carry a Browning .50 and fire it from the hip like a rifle.  Your massive frame and military strength augmentations made you a walking weapons platform.  Command is gone, your team is gone, but Ma Deuce is still in your hands.",
     "points": 8,
-    "traits": [ "PROF_MILITARY", "MASSIVE_FRAME" ],
-    "forbidden_traits": [ "SMALL", "SMALL_OK", "SMALL2" ],
-    "skills": [
-      { "level": 2, "name": "swimming" },
-      { "level": 2, "name": "firstaid" },
-      { "level": 5, "name": "gun" },
-      { "level": 5, "name": "rifle" },
-      { "level": 3, "name": "melee" },
-      { "level": 2, "name": "dodge" },
-      { "level": 2, "name": "throw" },
-      { "level": 2, "name": "survival" },
-      { "level": 2, "name": "mechanics" }
+    "traits": [
+      "PROF_MILITARY",
+      "MASSIVE_FRAME"
     ],
-    "CBMs": [ "bio_str_enhancer", "bio_weight", "bio_adrenaline", "bio_metabolics", "bio_power_storage" ],
+    "forbidden_traits": [
+      "SMALL",
+      "SMALL_OK",
+      "SMALL2"
+    ],
+    "skills": [
+      {
+        "level": 2,
+        "name": "swimming"
+      },
+      {
+        "level": 2,
+        "name": "firstaid"
+      },
+      {
+        "level": 5,
+        "name": "gun"
+      },
+      {
+        "level": 5,
+        "name": "rifle"
+      },
+      {
+        "level": 3,
+        "name": "melee"
+      },
+      {
+        "level": 2,
+        "name": "dodge"
+      },
+      {
+        "level": 2,
+        "name": "throw"
+      },
+      {
+        "level": 2,
+        "name": "survival"
+      },
+      {
+        "level": 2,
+        "name": "mechanics"
+      }
+    ],
+    "CBMs": [
+      "bio_str_enhancer",
+      "bio_weight",
+      "bio_adrenaline",
+      "bio_metabolics",
+      "bio_power_storage"
+    ],
     "items": {
       "both": {
         "items": [
@@ -108,17 +213,323 @@
           "molle_pack"
         ],
         "entries": [
-          { "item": "ballistic_vest_esapi" },
-          { "item": "ceramic_ballistic_plate" },
-          { "custom-flags": [ "no_auto_equip" ], "item": "ear_plugs" },
-          { "container-item": "sheath", "item": "knife_combat" },
-          { "ammo-item": "50bmg", "charges": 100, "custom-flags": [ "auto_wield" ], "item": "m2browning" },
-          { "ammo-item": "50bmg", "charges": 50, "item": "belt50" },
-          { "item": "bandages", "count": 2 }
+          {
+            "item": "ballistic_vest_esapi"
+          },
+          {
+            "item": "ceramic_ballistic_plate"
+          },
+          {
+            "custom-flags": [
+              "no_auto_equip"
+            ],
+            "item": "ear_plugs"
+          },
+          {
+            "container-item": "sheath",
+            "item": "knife_combat"
+          },
+          {
+            "ammo-item": "50bmg",
+            "charges": 100,
+            "custom-flags": [
+              "auto_wield"
+            ],
+            "item": "m2browning"
+          },
+          {
+            "ammo-item": "50bmg",
+            "charges": 50,
+            "item": "belt50"
+          },
+          {
+            "item": "bandages",
+            "count": 2
+          }
         ]
       },
-      "male": [ "boxer_shorts" ],
-      "female": [ "boy_shorts", "sports_bra" ]
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "boy_shorts",
+        "sports_bra"
+      ]
+    }
+  },
+  {
+    "type": "profession",
+    "id": "game_tester",
+    "name": "Game Tester",
+    "description": "A profession built purely for game testing: heavy power armor, maximum stats, the strongest mutations, and a full suite of upstream and Insane Oddities bionics. Not balanced, not fair, and not intended for a real run.",
+    "points": 50,
+    "traits": [
+      "MASSIVE_FRAME",
+      "STR_UP_4",
+      "DEX_UP_4",
+      "INT_UP_4",
+      "PER_UP_4",
+      "TOUGH3",
+      "MUT_TOUGH3",
+      "REGEN",
+      "QUICK",
+      "GOODCARDIO2",
+      "NIGHTVISION3",
+      "CHITIN_FUR3",
+      "CLAWS_ST",
+      "NOPAIN",
+      "POISRESIST",
+      "EAGLEEYED",
+      "GOODHEARING",
+      "ADRENALINE",
+      "RADIOGENIC",
+      "THICKSKIN",
+      "STRONGSTOMACH",
+      "OUTDOORSMAN",
+      "FLEET",
+      "PAINREC1"
+    ],
+    "forbidden_traits": [
+      "SMALL",
+      "SMALL_OK",
+      "SMALL2"
+    ],
+    "skills": [
+      {
+        "level": 10,
+        "name": "barter"
+      },
+      {
+        "level": 10,
+        "name": "speech"
+      },
+      {
+        "level": 10,
+        "name": "computer"
+      },
+      {
+        "level": 10,
+        "name": "firstaid"
+      },
+      {
+        "level": 10,
+        "name": "mechanics"
+      },
+      {
+        "level": 10,
+        "name": "traps"
+      },
+      {
+        "level": 10,
+        "name": "driving"
+      },
+      {
+        "level": 10,
+        "name": "swimming"
+      },
+      {
+        "level": 10,
+        "name": "fabrication"
+      },
+      {
+        "level": 10,
+        "name": "cooking"
+      },
+      {
+        "level": 10,
+        "name": "tailor"
+      },
+      {
+        "level": 10,
+        "name": "survival"
+      },
+      {
+        "level": 10,
+        "name": "electronics"
+      },
+      {
+        "level": 10,
+        "name": "archery"
+      },
+      {
+        "level": 10,
+        "name": "gun"
+      },
+      {
+        "level": 10,
+        "name": "launcher"
+      },
+      {
+        "level": 10,
+        "name": "pistol"
+      },
+      {
+        "level": 10,
+        "name": "rifle"
+      },
+      {
+        "level": 10,
+        "name": "shotgun"
+      },
+      {
+        "level": 10,
+        "name": "smg"
+      },
+      {
+        "level": 10,
+        "name": "throw"
+      },
+      {
+        "level": 10,
+        "name": "melee"
+      },
+      {
+        "level": 10,
+        "name": "bashing"
+      },
+      {
+        "level": 10,
+        "name": "cutting"
+      },
+      {
+        "level": 10,
+        "name": "dodge"
+      },
+      {
+        "level": 10,
+        "name": "stabbing"
+      },
+      {
+        "level": 10,
+        "name": "unarmed"
+      }
+    ],
+    "CBMs": [
+      "bio_power_storage_mkII",
+      "bio_power_storage",
+      "bio_ups",
+      "bio_advreactor",
+      "bio_atomic_battery",
+      "bio_str_enhancer",
+      "bio_dex_enhancer",
+      "bio_int_enhancer",
+      "bio_hydraulics",
+      "bio_weight",
+      "bio_armor_torso",
+      "bio_armor_head",
+      "bio_armor_arms",
+      "bio_armor_legs",
+      "bio_armor_eyes",
+      "bio_carbon",
+      "bio_ads",
+      "bio_uncanny_dodge",
+      "bio_speed",
+      "bio_time_freeze",
+      "bio_cloak",
+      "bio_teleport",
+      "bio_probability_travel",
+      "bio_nanobots",
+      "bio_leukocyte",
+      "bio_blood_filter",
+      "bio_radscrubber",
+      "bio_faraday",
+      "bio_climate",
+      "bio_heatsink",
+      "bio_power_armor_interface_mkII",
+      "bio_targeting",
+      "bio_eye_optic",
+      "bio_eye_enhancer",
+      "bio_night_vision",
+      "bio_ears",
+      "bio_painkiller",
+      "bio_adrenaline",
+      "bio_metabolics",
+      "bio_cable_mkII",
+      "bio_torsionratchet",
+      "bio_jointservo",
+      "bio_shock_absorber",
+      "bio_tools",
+      "bio_storage",
+      "bio_recycler",
+      "bio_digestion",
+      "bio_gills",
+      "bio_purifier",
+      "bio_synaptic_regen",
+      "bio_memory",
+      "bio_cqb",
+      "bio_pacesetter",
+      "bio_creeyncaggii",
+      "bio_kerenzikov_boost",
+      "bio_ballistic_coprocessor",
+      "bio_deepfield",
+      "bio_gorilla_arms",
+      "bio_combat_tail",
+      "bio_chainripp",
+      "bio_dragons_breath",
+      "bio_dense_marrow",
+      "bio_epimorphic_skeleton",
+      "bio_neofiber",
+      "bio_reinforced_limb",
+      "bio_countershell",
+      "bio_cam_o_skin",
+      "bio_freezeban",
+      "bio_black_mamba",
+      "bio_antiplague",
+      "bio_cyberliver",
+      "bio_quickclot",
+      "bio_metaheme",
+      "bio_kaloric",
+      "bio_synlungs",
+      "bio_reflex_coprocessor",
+      "bio_extra_jointed",
+      "bio_microrotors",
+      "bio_isometric",
+      "bio_recoil",
+      "bio_pitch_perfect",
+      "bio_handle_wrap",
+      "bio_catspaw",
+      "bio_leeroy",
+      "bio_leg_boosters",
+      "bio_extending_legs",
+      "bio_flashlight",
+      "bio_flashlight_highmode",
+      "bio_skill_chip_melee",
+      "bio_skill_chip_gun",
+      "bio_skill_chip_mechanics",
+      "bio_skill_chip_firstaid",
+      "bio_skill_chip_computer",
+      "bio_skill_chip_electronics",
+      "bio_skill_chip_survival",
+      "bio_explicit_memory",
+      "bio_interface_plugs",
+      "bio_microoptics",
+      "bio_nl_laser_reader",
+      "bio_tyrosine_injector",
+      "bio_appetite_controller",
+      "bio_taste_boost"
+    ],
+    "items": {
+      "both": {
+        "items": [
+          "under_armor_shorts",
+          "under_armor",
+          "socks",
+          "wristwatch",
+          "canteen",
+          "molle_pack",
+          "power_armor_exo_1",
+          "power_armor_plating_1",
+          "power_armor_helmet_heavy",
+          "heavy_power_armor_frame"
+        ]
+      },
+      "male": [
+        "boxer_shorts"
+      ],
+      "female": [
+        "boy_shorts",
+        "sports_bra"
+      ]
     }
   }
 ]
