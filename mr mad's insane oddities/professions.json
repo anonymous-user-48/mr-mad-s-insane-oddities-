@@ -261,7 +261,7 @@
     "type": "profession",
     "id": "game_tester",
     "name": "Game Tester",
-    "description": "A profession built purely for game testing: heavy power armor, maximum skills, and only armor, damage-reduction, and movement-speed mutations and bionics. Not balanced, not fair, and not intended for a real run.",
+    "description": "A profession built purely for game testing: heavy power armor, maximum skills, and only armor, damage-reduction, and movement-speed mutations and bionics, plus testing-only power storage and generation. Not balanced, not fair, and not intended for a real run.",
     "points": 50,
     "traits": [
       "QUICK",
@@ -403,7 +403,9 @@
       "bio_catspaw",
       "bio_leeroy",
       "bio_leg_boosters",
-      "bio_extending_legs"
+      "bio_extending_legs",
+      "bio_test_power_storage",
+      "bio_test_power_generator"
     ],
     "items": {
       "both": {
