@@ -60,5 +60,27 @@
         ]
       ]
     ]
+  },
+  {
+    "id": "deagle_44_black_chrome",
+    "copy-from": "deagle_44",
+    "type": "GUN",
+    "name": {
+      "str_sp": "black chrome Desert Eagle .44"
+    },
+    "description": "A Desert Eagle .44 finished in dark black chrome, with a threaded barrel made to take a suppressor. Under the finish it is the same large, heavy handgun, and its weight still helps tame the recoil.",
+    "weight": "1725 g",
+    "price": "2000 USD",
+    "price_postapoc": "125 USD",
+    "color": "dark_gray",
+    "magazines": [
+      [
+        "44",
+        [
+          "deaglemag_ext",
+          "deaglemag"
+        ]
+      ]
+    ]
   }
 ]

@@ -49,6 +49,14 @@
         "charges-min": 0,
         "charges-max": 0,
         "magazine": 100
+      },
+      {
+        "item": "deagle_44_black_chrome",
+        "prob": 2,
+        "charges-min": 0,
+        "charges-max": 0,
+        "magazine": 100,
+        "contents-item": "suppressor"
       }
     ]
   },
