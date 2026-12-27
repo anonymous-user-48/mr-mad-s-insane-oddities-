@@ -5,8 +5,8 @@
     "name": {
       "str": "Testing Power Storage"
     },
-    "description": "A testing-only power storage bionic holding 5,000,000 kJ of bionic power.  It does not spawn in the world and is not intended for a real run.",
-    "capacity": "5000000 kJ",
+    "description": "A testing-only power storage bionic holding 2,000,000 kJ of bionic power, near the maximum the game can represent.  It does not spawn in the world and is not intended for a real run.",
+    "capacity": "2000000 kJ",
     "flags": [
       "BIONIC_SHOCKPROOF"
     ]
@@ -19,7 +19,7 @@
       "str": "Testing Power Storage CBM"
     },
     "looks_like": "bio_power_storage_mkII",
-    "description": "A testing-only power storage bionic holding 5,000,000 kJ of bionic power.  It does not spawn in the world and is not intended for a real run.",
+    "description": "A testing-only power storage bionic holding 2,000,000 kJ of bionic power, near the maximum the game can represent.  It does not spawn in the world and is not intended for a real run.",
     "price": "0 USD",
     "weight": "400 g",
     "difficulty": 0
@@ -30,7 +30,7 @@
     "name": {
       "str": "Testing Power Generator"
     },
-    "description": "A testing-only generator producing an insane 5,000,000 kJ of bionic power per turn, enough to refill even Testing Power Storage in a single turn.  Passive and always on.  It does not spawn in the world and is not intended for a real run.",
+    "description": "A testing-only generator producing an insane 2,000,000 kJ of bionic power per turn, enough to refill even Testing Power Storage in a single turn.  Passive and always on.  It does not spawn in the world and is not intended for a real run.",
     "flags": [
       "BIONIC_SHOCKPROOF"
     ],
@@ -39,7 +39,7 @@
         "values": [
           {
             "value": "PASSIVE_BIONIC_POWER",
-            "add": 5000000000
+            "add": 2000000000
           }
         ]
       }
@@ -53,7 +53,7 @@
       "str": "Testing Power Generator CBM"
     },
     "looks_like": "bio_power_storage_mkII",
-    "description": "A testing-only generator producing an insane 5,000,000 kJ of bionic power per turn, enough to refill even Testing Power Storage in a single turn.  Passive and always on.  It does not spawn in the world and is not intended for a real run.",
+    "description": "A testing-only generator producing an insane 2,000,000 kJ of bionic power per turn, enough to refill even Testing Power Storage in a single turn.  Passive and always on.  It does not spawn in the world and is not intended for a real run.",
     "price": "0 USD",
     "weight": "400 g",
     "difficulty": 0
