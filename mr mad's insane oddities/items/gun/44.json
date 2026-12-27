@@ -10,6 +10,55 @@
     "weight": "1750 g",
     "price": "2500 USD",
     "price_postapoc": "150 USD",
-    "color": "yellow"
+    "color": "yellow",
+    "magazines": [
+      [
+        "44",
+        [
+          "deaglemag_ext",
+          "deaglemag"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "deagle_44",
+    "copy-from": "deagle_44",
+    "type": "GUN",
+    "name": {
+      "str_sp": "Desert Eagle .44"
+    },
+    "description": "One of the most recognizable handguns due to its popularity in movies and video games, the Desert Eagle is better known for its menacing appearance than its performance.  It's a large pistol, but its heavy weight reduces recoil.",
+    "magazines": [
+      [
+        "44",
+        [
+          "deaglemag",
+          "deaglemag_ext"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "deagle_44_gold_tiger",
+    "copy-from": "deagle_44_gold",
+    "type": "GUN",
+    "name": {
+      "str_sp": "gold tiger stripe Desert Eagle .44"
+    },
+    "description": "A Desert Eagle .44 in gold plating with black tiger stripes worked across the slide and frame, as subtle as a parade float. Under the finish it is the same large, heavy handgun, and its weight still helps tame the recoil.",
+    "weight": "1750 g",
+    "price": "3000 USD",
+    "price_postapoc": "175 USD",
+    "color": "yellow",
+    "magazines": [
+      [
+        "44",
+        [
+          "deaglemag_ext",
+          "deaglemag"
+        ]
+      ]
+    ]
   }
 ]
