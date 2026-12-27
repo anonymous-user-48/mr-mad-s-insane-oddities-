@@ -261,7 +261,7 @@
     "type": "profession",
     "id": "game_tester",
     "name": "Game Tester",
-    "description": "A profession built purely for game testing: heavy power armor, maximum skills, and only armor, damage-reduction, and movement-speed mutations and bionics, plus testing-only power storage and generation. Not balanced, not fair, and not intended for a real run.",
+    "description": "A profession built purely for game testing: weightless testing armor, maximum skills, and only armor, damage-reduction, and movement-speed mutations and bionics, plus testing-only power storage and generation. Not balanced, not fair, and not intended for a real run.",
     "points": 1000,
     "traits": [
       "QUICK",
@@ -410,16 +410,11 @@
     "items": {
       "both": {
         "items": [
-          "under_armor_shorts",
-          "under_armor",
           "socks",
           "wristwatch",
           "canteen",
           "molle_pack",
-          "power_armor_exo_1",
-          "power_armor_plating_1",
-          "power_armor_helmet_heavy",
-          "heavy_power_armor_frame"
+          "test_armor"
         ]
       },
       "male": [
