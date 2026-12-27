@@ -1,7 +1,5 @@
 [GUNS]
 (add chem launcher)
-( add 39 round magazine for the 1911)
-( add conversion for m1911a1 to make it the lebman m1911a1 )
 
 [PROFESSIONS]
 
