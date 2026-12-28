@@ -35,18 +35,6 @@
       {
         "group": "nested_wz35_museum",
         "prob": 2
-      },
-      {
-        "group": "nested_deagle_44_gold_empty",
-        "prob": 3
-      },
-      {
-        "group": "nested_deagle_44_gold_tiger_empty",
-        "prob": 3
-      },
-      {
-        "group": "nested_deagle_44_black_chrome_empty",
-        "prob": 3
       }
     ]
   },
