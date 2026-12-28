@@ -6,7 +6,7 @@
       "str": "Compendium of Fabrication",
       "str_pl": "copies of Compendium of Fabrication"
     },
-    "description": "An enormous, extremely in-depth compendium containing everything there is to know about fabrication: every technique, theory, and hard-won lesson on the subject, explored in exhaustive detail and bound into one oversized tome. That depth is why it takes so long to read — even a single study session runs about two hours — but there is nothing about fabrication it does not cover.",
+    "description": "An enormous, extremely in-depth compendium containing everything there is to know about fabrication: every technique, theory, and hard-won lesson on the subject, explored in exhaustive detail and bound into one oversized tome. That depth is why it takes so long to read \u2014 even a single study session runs about two hours \u2014 but there is nothing about fabrication it does not cover.",
     "copy-from": "paperback_novel",
     "weight": "3500 g",
     "volume": "3500 ml",
@@ -18,5 +18,25 @@
     "skill": "fabrication",
     "required_level": 0,
     "max_level": 10
+  },
+  {
+    "id": "exotic_ammos",
+    "type": "BOOK",
+    "name": {
+      "str": "Exotic Ammos",
+      "str_pl": "copies of Exotic Ammos"
+    },
+    "description": "A dense technical manual covering exotic and oversized cartridges: case dimensions, primers, powder charges, and projectile construction for ammunition no ordinary reloading guide touches. It teaches fabrication up to level 8 and contains recipes for every exotic cartridge in this mod.",
+    "copy-from": "paperback_novel",
+    "weight": "800 g",
+    "volume": "750 ml",
+    "price": "80 USD",
+    "price_postapoc": "15 USD",
+    "intelligence": 8,
+    "time": "60 m",
+    "fun": -1,
+    "skill": "fabrication",
+    "required_level": 4,
+    "max_level": 8
   }
 ]

@@ -23,6 +23,10 @@
       [
         "compendium_fabrication",
         8
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -92,6 +96,10 @@
       [
         "compendium_fabrication",
         5
+      ],
+      [
+        "exotic_ammos",
+        5
       ]
     ],
     "charges": 1,
@@ -156,6 +164,10 @@
       ],
       [
         "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
         8
       ]
     ],
@@ -228,6 +240,10 @@
       [
         "compendium_fabrication",
         8
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -298,6 +314,10 @@
       ],
       [
         "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
         8
       ]
     ],
@@ -382,6 +402,10 @@
       [
         "compendium_fabrication",
         6
+      ],
+      [
+        "exotic_ammos",
+        6
       ]
     ],
     "charges": 1,
@@ -446,6 +470,10 @@
       ],
       [
         "compendium_fabrication",
+        6
+      ],
+      [
+        "exotic_ammos",
         6
       ]
     ],
@@ -518,6 +546,10 @@
       [
         "compendium_fabrication",
         6
+      ],
+      [
+        "exotic_ammos",
+        6
       ]
     ],
     "charges": 1,
@@ -588,6 +620,10 @@
       ],
       [
         "compendium_fabrication",
+        6
+      ],
+      [
+        "exotic_ammos",
         6
       ]
     ],
@@ -672,6 +708,10 @@
       [
         "compendium_fabrication",
         9
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -743,6 +783,10 @@
       [
         "compendium_fabrication",
         9
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -814,6 +858,10 @@
       [
         "compendium_fabrication",
         9
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -897,6 +945,10 @@
       [
         "compendium_fabrication",
         8
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -968,6 +1020,10 @@
       [
         "compendium_fabrication",
         9
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -1045,6 +1101,10 @@
       [
         "compendium_fabrication",
         8
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -1116,6 +1176,10 @@
       [
         "compendium_fabrication",
         9
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -1205,6 +1269,10 @@
       [
         "compendium_fabrication",
         8
+      ],
+      [
+        "exotic_ammos",
+        8
       ]
     ],
     "charges": 1,
@@ -1275,6 +1343,10 @@
       ],
       [
         "compendium_fabrication",
+        7
+      ],
+      [
+        "exotic_ammos",
         7
       ]
     ],
@@ -1353,6 +1425,10 @@
       [
         "compendium_fabrication",
         6
+      ],
+      [
+        "exotic_ammos",
+        6
       ]
     ],
     "charges": 1,
@@ -1390,6 +1466,1116 @@
         [
           "copper",
           6
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "12.7x55_ap",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 7,
+    "skills_required": [
+      "gun",
+      6
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        6
+      ],
+      [
+        "compendium_fabrication",
+        6
+      ],
+      [
+        "exotic_ammos",
+        7
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        12
+      ],
+      [
+        "ammo_bullet",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "12.7x55_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          25
+        ]
+      ],
+      [
+        [
+          "copper",
+          6
+        ]
+      ],
+      [
+        [
+          "scrap",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "12.7x55_incendiary",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 7,
+    "skills_required": [
+      "gun",
+      6
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        6
+      ],
+      [
+        "compendium_fabrication",
+        6
+      ],
+      [
+        "exotic_ammos",
+        7
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        12
+      ],
+      [
+        "ammo_bullet",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "12.7x55_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          25
+        ]
+      ],
+      [
+        [
+          "copper",
+          6
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "12.7x55_explosive",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 7,
+    "skills_required": [
+      "gun",
+      6
+    ],
+    "time": "4 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        6
+      ],
+      [
+        "compendium_fabrication",
+        6
+      ],
+      [
+        "exotic_ammos",
+        7
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        12
+      ],
+      [
+        "ammo_bullet",
+        8
+      ]
+    ],
+    "components": [
+      [
+        [
+          "12.7x55_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          25
+        ]
+      ],
+      [
+        [
+          "copper",
+          6
+        ]
+      ],
+      [
+        [
+          "military_explosive",
+          3,
+          "LIST"
+        ],
+        [
+          "stable_explosive",
+          3,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "14.5x114_b32",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        7
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "14.5x114_bs41",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 10,
+    "skills_required": [
+      "gun",
+      9
+    ],
+    "time": "3 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        21
+      ],
+      [
+        "ammo_bullet",
+        15
+      ]
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "14.5x114_bzt",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        7
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          30
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "14.5x114_mdz",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 10,
+    "skills_required": [
+      "gun",
+      9
+    ],
+    "time": "4 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        21
+      ],
+      [
+        "ammo_bullet",
+        15
+      ]
+    ],
+    "components": [
+      [
+        [
+          "14.5x114_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          45
+        ]
+      ],
+      [
+        [
+          "copper",
+          10
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ],
+      [
+        [
+          "military_explosive",
+          3,
+          "LIST"
+        ],
+        [
+          "stable_explosive",
+          3,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "20x102_ap",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        7
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "20x102_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          60
+        ]
+      ],
+      [
+        [
+          "copper",
+          16
+        ]
+      ],
+      [
+        [
+          "scrap",
+          2
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "20x102_incendiary",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "20x102_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          60
+        ]
+      ],
+      [
+        [
+          "copper",
+          16
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          40
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "20x102_explosive",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "4 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "20x102_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          60
+        ]
+      ],
+      [
+        [
+          "copper",
+          16
+        ]
+      ],
+      [
+        [
+          "military_explosive",
+          4,
+          "LIST"
+        ],
+        [
+          "stable_explosive",
+          4,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "20x138_ap",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 10,
+    "skills_required": [
+      "gun",
+      9
+    ],
+    "time": "3 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        24
+      ],
+      [
+        "ammo_bullet",
+        16
+      ]
+    ],
+    "components": [
+      [
+        [
+          "20x138_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          80
+        ]
+      ],
+      [
+        [
+          "copper",
+          18
+        ]
+      ],
+      [
+        [
+          "scrap",
+          3
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "20x138_he",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 10,
+    "skills_required": [
+      "gun",
+      9
+    ],
+    "time": "5 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        24
+      ],
+      [
+        "ammo_bullet",
+        16
+      ]
+    ],
+    "components": [
+      [
+        [
+          "20x138_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          80
+        ]
+      ],
+      [
+        [
+          "copper",
+          18
+        ]
+      ],
+      [
+        [
+          "military_explosive",
+          6,
+          "LIST"
+        ],
+        [
+          "stable_explosive",
+          6,
+          "LIST"
+        ]
+      ],
+      [
+        [
+          "impact_fuze",
+          1
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "7.92x107_ds",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        7
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        18
+      ],
+      [
+        "ammo_bullet",
+        12
+      ]
+    ],
+    "components": [
+      [
+        [
+          "7.92x107_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          35
+        ]
+      ],
+      [
+        [
+          "copper",
+          4
+        ]
+      ],
+      [
+        [
+          "lead",
+          6
+        ]
+      ]
+    ]
+  },
+  {
+    "result": "950jdj",
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "difficulty": 10,
+    "skills_required": [
+      "gun",
+      9
+    ],
+    "time": "3 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "book_learn": [
+      [
+        "recipe_bullets",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ],
+      [
+        "exotic_ammos",
+        8
+      ]
+    ],
+    "charges": 1,
+    "reversible": true,
+    "using": [
+      [
+        "rifle_bullet_forming",
+        24
+      ],
+      [
+        "ammo_bullet",
+        16
+      ]
+    ],
+    "components": [
+      [
+        [
+          "950jdj_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          70
+        ]
+      ],
+      [
+        [
+          "copper",
+          20
+        ]
+      ],
+      [
+        [
+          "scrap",
+          4
         ]
       ]
     ]
