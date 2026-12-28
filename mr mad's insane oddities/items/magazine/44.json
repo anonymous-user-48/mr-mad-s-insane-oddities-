@@ -6,7 +6,7 @@
     "name": {
       "str": "Desert Eagle extended magazine"
     },
-    "description": "An extended 15-round steel box magazine for use with the IMI Desert Eagle. It sticks well out of the grip.",
+    "description": "An extended 11-round steel box magazine for use with the IMI Desert Eagle. It sticks well out of the grip.",
     "weight": "160 g",
     "volume": "500 ml",
     "price": "120 USD",
@@ -15,7 +15,7 @@
     "symbol": "#",
     "color": "light_gray",
     "ammo_type": "44",
-    "capacity": 15,
+    "capacity": 11,
     "reliability": 7,
     "flags": [
       "MAG_BULKY"
