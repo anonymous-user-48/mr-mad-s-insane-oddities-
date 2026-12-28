@@ -163,7 +163,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_ssk950_110lb_museum",
+    "id": "nested_ssk950_110lb_empty",
     "//": "SSK .950 rifle, 110 lb version, museum display: unloaded, no ammo.",
     "subtype": "collection",
     "entries": [ { "item": "ssk950_110lb", "charges": [ 0, 0 ] } ]
@@ -184,7 +184,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_ssk950_50lb_museum",
+    "id": "nested_ssk950_50lb_empty",
     "//": "SSK .950 rifle, 50 lb version, museum display: unloaded, no ammo.",
     "subtype": "collection",
     "entries": [ { "item": "ssk950_50lb", "charges": [ 0, 0 ] } ]
@@ -222,7 +222,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_ptrs41_museum",
+    "id": "nested_ptrs41_empty",
     "//": "PTRS-41, museum display: unloaded, empty en-bloc clips, no ammo.",
     "subtype": "collection",
     "entries": [
@@ -249,7 +249,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_lahti_museum",
+    "id": "nested_lahti_empty",
     "//": "Lahti L-39 with ski mount, museum display: unloaded, empty magazines, no ammo.",
     "subtype": "collection",
     "entries": [
@@ -289,7 +289,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_ptrd41_museum",
+    "id": "nested_ptrd41_empty",
     "//": "PTRD-41, museum display: unloaded, no ammo.",
     "subtype": "collection",
     "entries": [ { "item": "ptrd41", "charges": [ 0, 0 ] } ]
@@ -310,7 +310,7 @@
   },
   {
     "type": "item_group",
-    "id": "nested_wz35_museum",
+    "id": "nested_wz35_empty",
     "//": "kb ppanc wz. 35, museum display: unloaded, empty magazines, no ammo.",
     "subtype": "collection",
     "entries": [

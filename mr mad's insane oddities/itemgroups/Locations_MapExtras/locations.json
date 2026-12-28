@@ -13,27 +13,27 @@
         "prob": 3
       },
       {
-        "group": "nested_ssk950_110lb_museum",
+        "group": "nested_ssk950_110lb_empty",
         "prob": 2
       },
       {
-        "group": "nested_ssk950_50lb_museum",
+        "group": "nested_ssk950_50lb_empty",
         "prob": 1
       },
       {
-        "group": "nested_ptrs41_museum",
+        "group": "nested_ptrs41_empty",
         "prob": 2
       },
       {
-        "group": "nested_lahti_museum",
+        "group": "nested_lahti_empty",
         "prob": 2
       },
       {
-        "group": "nested_ptrd41_museum",
+        "group": "nested_ptrd41_empty",
         "prob": 3
       },
       {
-        "group": "nested_wz35_museum",
+        "group": "nested_wz35_empty",
         "prob": 2
       }
     ]
