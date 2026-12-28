@@ -35,8 +35,14 @@
   {
     "type": "item_group",
     "id": "nested_lewis",
+    "//": "Lewis gun, museum display: unloaded, empty magazines, no ammo.",
     "subtype": "collection",
-    "entries": [ { "item": "lewis" }, { "item": "lewis47" }, { "item": "lewis47", "prob": 50 }, { "item": "lewis97", "prob": 30 } ]
+    "entries": [
+      { "item": "lewis", "charges": [ 0, 0 ] },
+      { "item": "lewis47", "charges": [ 0, 0 ] },
+      { "item": "lewis47", "prob": 50, "charges": [ 0, 0 ] },
+      { "item": "lewis97", "prob": 30, "charges": [ 0, 0 ] }
+    ]
   },
   {
     "type": "item_group",
@@ -157,6 +163,13 @@
   },
   {
     "type": "item_group",
+    "id": "nested_ssk950_110lb_museum",
+    "//": "SSK .950 rifle, 110 lb version, museum display: unloaded, no ammo.",
+    "subtype": "collection",
+    "entries": [ { "item": "ssk950_110lb", "charges": [ 0, 0 ] } ]
+  },
+  {
+    "type": "item_group",
     "id": "nested_ssk950_50lb",
     "//": "SSK .950 rifle, 50 lb version (rarer), with a few .950 JDJ rounds.",
     "subtype": "collection",
@@ -166,6 +179,13 @@
     "type": "item_group",
     "id": "nested_ssk950_50lb_store",
     "//": "SSK .950 rifle, 50 lb version, gun store display: unloaded, no loose ammo.",
+    "subtype": "collection",
+    "entries": [ { "item": "ssk950_50lb", "charges": [ 0, 0 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_ssk950_50lb_museum",
+    "//": "SSK .950 rifle, 50 lb version, museum display: unloaded, no ammo.",
     "subtype": "collection",
     "entries": [ { "item": "ssk950_50lb", "charges": [ 0, 0 ] } ]
   },
@@ -202,6 +222,18 @@
   },
   {
     "type": "item_group",
+    "id": "nested_ptrs41_museum",
+    "//": "PTRS-41, museum display: unloaded, empty en-bloc clips, no ammo.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "ptrs41", "charges": [ 0, 0 ] },
+      { "item": "ptrs41_clip", "charges": [ 0, 0 ] },
+      { "item": "ptrs41_clip", "charges": [ 0, 0 ] },
+      { "item": "ptrs41_clip", "prob": 50, "charges": [ 0, 0 ] }
+    ]
+  },
+  {
+    "type": "item_group",
     "id": "nested_lahti",
     "//": "Lahti L-39 with ski mount, spare magazine and some 20x138mmB ammo.",
     "subtype": "collection",
@@ -213,6 +245,18 @@
       { "item": "lahti_mag10", "prob": 50 },
       { "item": "20x138_ap", "charges": [ 10, 20 ] },
       { "item": "20x138_he", "prob": 50, "charges": [ 5, 10 ] }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_lahti_museum",
+    "//": "Lahti L-39 with ski mount, museum display: unloaded, empty magazines, no ammo.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "lahti_l39", "charges": [ 0, 0 ] },
+      { "item": "lahti_skis" },
+      { "item": "lahti_mag10", "charges": [ 0, 0 ] },
+      { "item": "lahti_mag10", "prob": 50, "charges": [ 0, 0 ] }
     ]
   },
   {
@@ -245,6 +289,13 @@
   },
   {
     "type": "item_group",
+    "id": "nested_ptrd41_museum",
+    "//": "PTRD-41, museum display: unloaded, no ammo.",
+    "subtype": "collection",
+    "entries": [ { "item": "ptrd41", "charges": [ 0, 0 ] } ]
+  },
+  {
+    "type": "item_group",
     "id": "nested_wz35",
     "//": "kb ppanc wz. 35 with spare magazines and some 7.92x107mm DS ammo.",
     "subtype": "collection",
@@ -255,6 +306,18 @@
       { "item": "wz35_mag4" },
       { "item": "wz35_mag4", "prob": 50 },
       { "item": "7.92x107_ds", "charges": [ 12, 24 ] }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_wz35_museum",
+    "//": "kb ppanc wz. 35, museum display: unloaded, empty magazines, no ammo.",
+    "subtype": "collection",
+    "entries": [
+      { "item": "wz35", "charges": [ 0, 0 ] },
+      { "item": "wz35_mag4", "charges": [ 0, 0 ] },
+      { "item": "wz35_mag4", "charges": [ 0, 0 ] },
+      { "item": "wz35_mag4", "prob": 50, "charges": [ 0, 0 ] }
     ]
   },
   {
