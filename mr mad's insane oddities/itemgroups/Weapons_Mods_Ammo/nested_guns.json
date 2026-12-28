@@ -266,5 +266,29 @@
       { "item": "minigun_9mm", "charges": [ 250, 500 ] },
       { "item": "minigun_drum500", "charges": [ 250, 500 ] }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_deagle_44_gold_empty",
+    "//": "Gold-plated Desert Eagle .44, unloaded, empty extended magazine inserted.",
+    "subtype": "collection",
+    "magazine": 100,
+    "entries": [ { "item": "deagle_44_gold", "charges": [ 0, 0 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_deagle_44_gold_tiger_empty",
+    "//": "Gold tiger stripe Desert Eagle .44, unloaded, empty extended magazine inserted.",
+    "subtype": "collection",
+    "magazine": 100,
+    "entries": [ { "item": "deagle_44_gold_tiger", "charges": [ 0, 0 ] } ]
+  },
+  {
+    "type": "item_group",
+    "id": "nested_deagle_44_black_chrome_empty",
+    "//": "Black chrome Desert Eagle .44 with suppressor, unloaded, empty extended magazine inserted.",
+    "subtype": "collection",
+    "magazine": 100,
+    "entries": [ { "item": "deagle_44_black_chrome", "charges": [ 0, 0 ], "contents-item": "suppressor" } ]
   }
 ]

@@ -27,8 +27,7 @@
         "charges": [
           8,
           15
-        ],
-        "magazine": 100
+        ]
       },
       {
         "item": "deagle_44_gold_tiger",
@@ -36,8 +35,7 @@
         "charges": [
           8,
           15
-        ],
-        "magazine": 100
+        ]
       },
       {
         "item": "deagle_44_black_chrome",
@@ -46,7 +44,6 @@
           8,
           15
         ],
-        "magazine": 100,
         "contents-item": "suppressor"
       }
     ]

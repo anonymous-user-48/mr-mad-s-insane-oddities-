@@ -37,26 +37,16 @@
         "prob": 2
       },
       {
-        "item": "deagle_44_gold",
-        "prob": 3,
-        "charges-min": 0,
-        "charges-max": 0,
-        "magazine": 100
+        "group": "nested_deagle_44_gold_empty",
+        "prob": 3
       },
       {
-        "item": "deagle_44_gold_tiger",
-        "prob": 3,
-        "charges-min": 0,
-        "charges-max": 0,
-        "magazine": 100
+        "group": "nested_deagle_44_gold_tiger_empty",
+        "prob": 3
       },
       {
-        "item": "deagle_44_black_chrome",
-        "prob": 3,
-        "charges-min": 0,
-        "charges-max": 0,
-        "magazine": 100,
-        "contents-item": "suppressor"
+        "group": "nested_deagle_44_black_chrome_empty",
+        "prob": 3
       }
     ]
   },
