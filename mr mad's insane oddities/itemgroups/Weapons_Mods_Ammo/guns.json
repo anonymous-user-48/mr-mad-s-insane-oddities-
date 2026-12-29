@@ -76,6 +76,10 @@
       {
         "group": "nested_ssk950_50lb_store",
         "prob": 1
+      },
+      {
+        "group": "nested_tyrannosaurus_2bore_store",
+        "prob": 1
       }
     ]
   },

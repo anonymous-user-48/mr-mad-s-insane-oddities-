@@ -35,6 +35,10 @@
       {
         "group": "nested_wz35_empty",
         "prob": 2
+      },
+      {
+        "group": "nested_tyrannosaurus_2bore_empty",
+        "prob": 1
       }
     ]
   },

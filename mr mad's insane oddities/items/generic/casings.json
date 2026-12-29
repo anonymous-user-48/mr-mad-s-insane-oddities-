@@ -3,7 +3,9 @@
     "id": "20x102_casing",
     "copy-from": "casing",
     "type": "GENERIC",
-    "name": { "str": "20x102mm casing" },
+    "name": {
+      "str": "20x102mm casing"
+    },
     "description": "An empty casing from a 20x102mm round.",
     "weight": "122 g",
     "volume": "38 ml"
@@ -13,7 +15,9 @@
     "copy-from": "casing",
     "looks_like": "223_casing",
     "type": "GENERIC",
-    "name": { "str": ".50 Beowulf casing" },
+    "name": {
+      "str": ".50 Beowulf casing"
+    },
     "description": "An empty casing from a .50 Beowulf round.",
     "weight": "12 g",
     "volume": "7 ml"
@@ -23,7 +27,9 @@
     "copy-from": "casing",
     "looks_like": "22_casing",
     "type": "GENERIC",
-    "name": { "str": "2.7mm Kolibri casing" },
+    "name": {
+      "str": "2.7mm Kolibri casing"
+    },
     "description": "An empty casing from a 2.7mm Kolibri round, the smallest commercially produced centerfire cartridge.",
     "weight": "1 g",
     "volume": "1 ml"
@@ -33,7 +39,9 @@
     "copy-from": "casing",
     "looks_like": "44_casing",
     "type": "GENERIC",
-    "name": { "str": ".551 Jericho casing" },
+    "name": {
+      "str": ".551 Jericho casing"
+    },
     "description": "An empty casing from a .551 Jericho round.",
     "weight": "15 g",
     "volume": "6 ml"
@@ -43,7 +51,9 @@
     "copy-from": "casing",
     "looks_like": "308_casing",
     "type": "GENERIC",
-    "name": { "str": "12.7x55mm casing" },
+    "name": {
+      "str": "12.7x55mm casing"
+    },
     "description": "An empty casing from a 12.7x55mm round.",
     "weight": "18 g",
     "volume": "12 ml"
@@ -53,7 +63,9 @@
     "copy-from": "casing",
     "looks_like": "50_casing",
     "type": "GENERIC",
-    "name": { "str": ".950 JDJ casing" },
+    "name": {
+      "str": ".950 JDJ casing"
+    },
     "description": "An empty casing from a .950 JDJ round, made from a shortened 20mm Vulcan case.",
     "weight": "100 g",
     "volume": "38 ml"
@@ -62,7 +74,9 @@
     "id": "20x138_casing",
     "copy-from": "casing",
     "type": "GENERIC",
-    "name": { "str": "20x138mmB casing" },
+    "name": {
+      "str": "20x138mmB casing"
+    },
     "description": "An empty casing from a 20x138mmB Long Solothurn round.",
     "weight": "140 g",
     "volume": "45 ml"
@@ -71,7 +85,9 @@
     "id": "14.5x114_casing",
     "copy-from": "casing",
     "type": "GENERIC",
-    "name": { "str": "14.5x114mm casing" },
+    "name": {
+      "str": "14.5x114mm casing"
+    },
     "description": "An empty casing from a 14.5x114mm round.",
     "weight": "110 g",
     "volume": "40 ml"
@@ -80,9 +96,23 @@
     "id": "7.92x107_casing",
     "copy-from": "casing",
     "type": "GENERIC",
-    "name": { "str": "7.92x107mm DS casing" },
+    "name": {
+      "str": "7.92x107mm DS casing"
+    },
     "description": "An empty casing from a 7.92x107mm DS round.",
     "weight": "35 g",
     "volume": "20 ml"
+  },
+  {
+    "id": "2bore_casing",
+    "copy-from": "casing",
+    "looks_like": "50_casing",
+    "type": "GENERIC",
+    "name": {
+      "str": "2 bore casing"
+    },
+    "description": "An empty hand-made 2-bore casing.",
+    "weight": "60 g",
+    "volume": "150 ml"
   }
 ]

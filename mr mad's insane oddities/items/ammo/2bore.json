@@ -1,0 +1,63 @@
+[
+  {
+    "id": "2bore",
+    "type": "AMMO",
+    "name": {
+      "str": "2 bore"
+    },
+    "description": "A hand-made 2-bore cartridge for the Tyrannosaurus rifle, launching a 2,500-grain lead slug at about 1,450 feet per second. Each cartridge originally cost about $100.",
+    "weight": "250 g",
+    "volume": "400 ml",
+    "price": "100 USD",
+    "price_postapoc": "80 USD",
+    "material": [
+      "brass",
+      "powder",
+      "lead"
+    ],
+    "symbol": "=",
+    "color": "dark_gray",
+    "count": 1,
+    "stack_size": 2,
+    "ammo_type": "2bore",
+    "casing": "2bore_casing",
+    "range": 40,
+    "loudness": 180,
+    "speed": 442,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 140,
+      "armor_penetration": 10
+    },
+    "dispersion": 100,
+    "recoil": 9000,
+    "effects": [
+      "COOKOFF",
+      "NEVER_MISFIRES"
+    ]
+  },
+  {
+    "id": "2bore_reloaded",
+    "copy-from": "2bore",
+    "type": "AMMO",
+    "name": {
+      "str": "2 bore, handmade"
+    },
+    "description": "Hand-loaded 2-bore ammunition for the Tyrannosaurus rifle.",
+    "proportional": {
+      "price": 0.7,
+      "price_postapoc": 0.7,
+      "damage": {
+        "damage_type": "bullet",
+        "amount": 0.9,
+        "armor_penetration": 0.6
+      },
+      "dispersion": 1.1
+    },
+    "extend": {
+      "effects": [
+        "RECYCLED"
+      ]
+    }
+  }
+]
