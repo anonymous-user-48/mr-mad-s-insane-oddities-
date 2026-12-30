@@ -64,11 +64,5 @@
     "type": "ammunition_type",
     "name": "7.92x107mm DS",
     "default": "7.92x107_ds"
-  },
-  {
-    "id": "2bore",
-    "type": "ammunition_type",
-    "name": "2 bore",
-    "default": "2bore"
   }
 ]

@@ -102,17 +102,5 @@
     "description": "An empty casing from a 7.92x107mm DS round.",
     "weight": "35 g",
     "volume": "20 ml"
-  },
-  {
-    "id": "2bore_casing",
-    "copy-from": "casing",
-    "looks_like": "50_casing",
-    "type": "GENERIC",
-    "name": {
-      "str": "2 bore casing"
-    },
-    "description": "An empty hand-made 2-bore casing.",
-    "weight": "60 g",
-    "volume": "150 ml"
   }
 ]

@@ -888,55 +888,5 @@
         "contents-item": "suppressor"
       }
     ]
-  },
-  {
-    "type": "item_group",
-    "id": "nested_tyrannosaurus_2bore",
-    "//": "Tyrannosaurus 2-bore rifle with a few cartridges.",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "tyrannosaurus_2bore",
-        "charges-min": 0,
-        "charges-max": 1
-      },
-      {
-        "item": "2bore",
-        "charges": [
-          2,
-          4
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "nested_tyrannosaurus_2bore_store",
-    "//": "Tyrannosaurus 2-bore rifle, gun store display: unloaded, no loose ammo.",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "tyrannosaurus_2bore",
-        "charges": [
-          0,
-          0
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "nested_tyrannosaurus_2bore_empty",
-    "//": "Tyrannosaurus 2-bore rifle, museum display: unloaded, no ammo.",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "tyrannosaurus_2bore",
-        "charges": [
-          0,
-          0
-        ]
-      }
-    ]
   }
 ]
