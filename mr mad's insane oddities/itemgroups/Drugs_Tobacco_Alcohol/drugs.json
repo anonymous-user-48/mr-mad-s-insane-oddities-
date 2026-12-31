@@ -15,5 +15,10 @@
       { "item": "suicide_bag", "prob": 6 },
       { "item": "military_trauma_bag", "prob": 1 }
     ]
+  },
+  {
+    "type": "item_group",
+    "id": "softdrugs",
+    "items": [ [ "truckstop_viagra", 15 ] ]
   }
 ]
