@@ -5,7 +5,7 @@
     "name": {
       "str": "packaged ALL FOODS Burrito XXL"
     },
-    "description": "A huge sealed ALL FOODS Burrito XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge sealed ALL FOODS Burrito XXL vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -88,7 +88,7 @@
     "name": {
       "str": "packaged ALL FOODS plant-based Burrito XXL"
     },
-    "description": "A huge sealed ALL FOODS plant-based Burrito XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge sealed ALL FOODS plant-based Burrito XXL vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
@@ -166,7 +166,7 @@
     "name": {
       "str": "packaged ALL FOODS Chimichanga XXL"
     },
-    "description": "A huge sealed ALL FOODS Chimichanga XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge sealed ALL FOODS Chimichanga XXL vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
