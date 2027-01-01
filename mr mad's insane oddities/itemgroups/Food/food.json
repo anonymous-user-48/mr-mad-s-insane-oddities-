@@ -12,6 +12,26 @@
   },
   {
     "type": "item_group",
+    "id": "all_foods_chorizo_breakfast_xxl_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_chorizo_breakfast_xxl_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "all_foods_breakfast_xxl_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_breakfast_xxl_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
     "id": "all_foods_burrito_xxl_contents",
     "subtype": "collection",
     "items": [
@@ -48,6 +68,22 @@
       {
         "item": "milk_plus_cereal_box",
         "prob": 20
+      },
+      {
+        "item": "milk_plus_cereal_box_fruity",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_chocolate",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_frosted",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_peanut_butter",
+        "prob": 10
       }
     ]
   },
@@ -71,6 +107,30 @@
       {
         "item": "all_foods_chimichanga_xxl_packaged",
         "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_fruity",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_chocolate",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_frosted",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_peanut_butter",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_breakfast_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_chorizo_breakfast_xxl_packaged",
+        "prob": 10
       }
     ]
   },
@@ -92,6 +152,30 @@
       },
       {
         "item": "all_foods_chimichanga_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "milk_plus_cereal_box_fruity",
+        "prob": 5
+      },
+      {
+        "item": "milk_plus_cereal_box_chocolate",
+        "prob": 5
+      },
+      {
+        "item": "milk_plus_cereal_box_frosted",
+        "prob": 5
+      },
+      {
+        "item": "milk_plus_cereal_box_peanut_butter",
+        "prob": 5
+      },
+      {
+        "item": "all_foods_breakfast_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_chorizo_breakfast_xxl_packaged",
         "prob": 10
       }
     ]

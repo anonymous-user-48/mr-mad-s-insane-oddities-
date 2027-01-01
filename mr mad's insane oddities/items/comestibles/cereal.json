@@ -2,13 +2,17 @@
   {
     "type": "GENERIC",
     "id": "milk_plus_cereal_box",
-    "name": { "str": "small Milk+ cereal box" },
+    "name": {
+      "str": "small Milk+ cereal box"
+    },
     "description": "A small single-serving FASTCO box containing both whole-grain cereal and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
     "volume": "750 ml",
     "price": "3 USD",
     "price_postapoc": "5 USD",
-    "material": [ "paper" ],
+    "material": [
+      "paper"
+    ],
     "symbol": "%",
     "color": "light_red",
     "category": "food",
@@ -18,18 +22,26 @@
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
-    "flags": [ "NO_REPAIR", "NO_SALVAGE" ]
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
   },
   {
     "type": "COMESTIBLE",
     "id": "bowl_of_cereal",
-    "name": { "str": "cold cereal in its box" },
+    "name": {
+      "str": "cold cereal in its box"
+    },
     "description": "FASTCO whole-grain cereal swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
     "weight": "310 g",
     "volume": "500 ml",
     "price": "3 USD",
     "price_postapoc": "5 USD",
-    "material": [ "wheat", "milk" ],
+    "material": [
+      "wheat",
+      "milk"
+    ],
     "symbol": "%",
     "color": "yellow",
     "comestible_type": "FOOD",
@@ -40,13 +52,370 @@
     "calories": 312,
     "fun": 9,
     "vitamins": [
-      [ "vitA", 10 ],
-      [ "vitB", 6 ],
-      [ "vitC", 11 ],
-      [ "calcium", 27 ],
-      [ "iron", 9 ],
-      [ "wheat_allergen", 1 ],
-      [ "milk_allergen", 1 ]
+      [
+        "vitA",
+        10
+      ],
+      [
+        "vitB",
+        6
+      ],
+      [
+        "vitC",
+        11
+      ],
+      [
+        "calcium",
+        27
+      ],
+      [
+        "iron",
+        9
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "milk_plus_cereal_box_fruity",
+    "name": {
+      "str": "small Milk+ fruity rice pebble cereal box"
+    },
+    "description": "A small single-serving FASTCO box containing both brightly colored fruity rice pebbles and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
+    "weight": "350 g",
+    "volume": "750 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "paper"
+    ],
+    "symbol": "%",
+    "color": "magenta",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "bowl_of_cereal_fruity",
+      "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "bowl_of_cereal_fruity",
+    "name": {
+      "str": "cold fruity rice pebble cereal in its box"
+    },
+    "description": "FASTCO brightly colored fruity rice pebbles swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "weight": "310 g",
+    "volume": "500 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "wheat",
+      "milk"
+    ],
+    "symbol": "%",
+    "color": "magenta",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "90 days",
+    "quench": 15,
+    "healthy": 0,
+    "calories": 330,
+    "fun": 11,
+    "vitamins": [
+      [
+        "vitA",
+        10
+      ],
+      [
+        "vitB",
+        6
+      ],
+      [
+        "vitC",
+        11
+      ],
+      [
+        "calcium",
+        27
+      ],
+      [
+        "iron",
+        9
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "milk_plus_cereal_box_chocolate",
+    "name": {
+      "str": "small Milk+ chocolate cereal box"
+    },
+    "description": "A small single-serving FASTCO box containing both chocolate-flavored cereal pieces and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
+    "weight": "350 g",
+    "volume": "750 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "paper"
+    ],
+    "symbol": "%",
+    "color": "brown",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "bowl_of_cereal_chocolate",
+      "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "bowl_of_cereal_chocolate",
+    "name": {
+      "str": "cold chocolate cereal in its box"
+    },
+    "description": "FASTCO chocolate-flavored cereal pieces swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "weight": "310 g",
+    "volume": "500 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "wheat",
+      "milk"
+    ],
+    "symbol": "%",
+    "color": "brown",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "90 days",
+    "quench": 15,
+    "healthy": -1,
+    "calories": 340,
+    "fun": 11,
+    "vitamins": [
+      [
+        "vitA",
+        10
+      ],
+      [
+        "vitB",
+        6
+      ],
+      [
+        "vitC",
+        11
+      ],
+      [
+        "calcium",
+        27
+      ],
+      [
+        "iron",
+        9
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "milk_plus_cereal_box_frosted",
+    "name": {
+      "str": "small Milk+ frosted cereal box"
+    },
+    "description": "A small single-serving FASTCO box containing both frosted whole-grain flakes and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
+    "weight": "350 g",
+    "volume": "750 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "paper"
+    ],
+    "symbol": "%",
+    "color": "white",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "bowl_of_cereal_frosted",
+      "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "bowl_of_cereal_frosted",
+    "name": {
+      "str": "cold frosted cereal in its box"
+    },
+    "description": "FASTCO frosted whole-grain flakes swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "weight": "310 g",
+    "volume": "500 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "wheat",
+      "milk"
+    ],
+    "symbol": "%",
+    "color": "white",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "90 days",
+    "quench": 15,
+    "healthy": -1,
+    "calories": 350,
+    "fun": 10,
+    "vitamins": [
+      [
+        "vitA",
+        10
+      ],
+      [
+        "vitB",
+        6
+      ],
+      [
+        "vitC",
+        11
+      ],
+      [
+        "calcium",
+        27
+      ],
+      [
+        "iron",
+        9
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "milk_plus_cereal_box_peanut_butter",
+    "name": {
+      "str": "small Milk+ peanut butter cereal box"
+    },
+    "description": "A small single-serving FASTCO box containing both peanut butter cereal pieces and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
+    "weight": "350 g",
+    "volume": "750 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "paper"
+    ],
+    "symbol": "%",
+    "color": "yellow",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "bowl_of_cereal_peanut_butter",
+      "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "bowl_of_cereal_peanut_butter",
+    "name": {
+      "str": "cold peanut butter cereal in its box"
+    },
+    "description": "FASTCO peanut butter cereal pieces swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "weight": "310 g",
+    "volume": "500 ml",
+    "price": "3 USD",
+    "price_postapoc": "5 USD",
+    "material": [
+      "wheat",
+      "milk"
+    ],
+    "symbol": "%",
+    "color": "yellow",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "90 days",
+    "quench": 15,
+    "healthy": 1,
+    "calories": 380,
+    "fun": 10,
+    "vitamins": [
+      [
+        "vitA",
+        10
+      ],
+      [
+        "vitB",
+        6
+      ],
+      [
+        "vitC",
+        11
+      ],
+      [
+        "calcium",
+        27
+      ],
+      [
+        "iron",
+        9
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ],
+      [
+        "nut_allergen",
+        1
+      ]
     ]
   }
 ]
