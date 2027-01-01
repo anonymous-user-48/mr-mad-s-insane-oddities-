@@ -1,7 +1,7 @@
 [
   {
     "type": "GENERIC",
-    "id": "milk_plus_cereal_box",
+    "id": "fastco_cereal_whole_grain",
     "name": {
       "str": "small cereal box"
     },
@@ -18,7 +18,7 @@
     "category": "food",
     "use_action": {
       "type": "transform",
-      "target": "bowl_of_cereal",
+      "target": "fastco_cereal_whole_grain_cold",
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
@@ -29,7 +29,7 @@
   },
   {
     "type": "COMESTIBLE",
-    "id": "bowl_of_cereal",
+    "id": "fastco_cereal_whole_grain_cold",
     "name": {
       "str": "cold cereal in its box"
     },
@@ -84,7 +84,7 @@
   },
   {
     "type": "GENERIC",
-    "id": "milk_plus_cereal_box_fruity",
+    "id": "fastco_cereal_fruity_bits",
     "name": {
       "str": "small fruity bits cereal box"
     },
@@ -101,7 +101,7 @@
     "category": "food",
     "use_action": {
       "type": "transform",
-      "target": "bowl_of_cereal_fruity",
+      "target": "fastco_cereal_fruity_bits_cold",
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
@@ -112,7 +112,7 @@
   },
   {
     "type": "COMESTIBLE",
-    "id": "bowl_of_cereal_fruity",
+    "id": "fastco_cereal_fruity_bits_cold",
     "name": {
       "str": "cold fruity bits cereal in its box"
     },
@@ -167,7 +167,7 @@
   },
   {
     "type": "GENERIC",
-    "id": "milk_plus_cereal_box_chocolate",
+    "id": "fastco_cereal_chocolate",
     "name": {
       "str": "small chocolate cereal box"
     },
@@ -184,7 +184,7 @@
     "category": "food",
     "use_action": {
       "type": "transform",
-      "target": "bowl_of_cereal_chocolate",
+      "target": "fastco_cereal_chocolate_cold",
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
@@ -195,7 +195,7 @@
   },
   {
     "type": "COMESTIBLE",
-    "id": "bowl_of_cereal_chocolate",
+    "id": "fastco_cereal_chocolate_cold",
     "name": {
       "str": "cold chocolate cereal in its box"
     },
@@ -250,7 +250,7 @@
   },
   {
     "type": "GENERIC",
-    "id": "milk_plus_cereal_box_frosted",
+    "id": "fastco_cereal_frosted",
     "name": {
       "str": "small frosted cereal box"
     },
@@ -267,7 +267,7 @@
     "category": "food",
     "use_action": {
       "type": "transform",
-      "target": "bowl_of_cereal_frosted",
+      "target": "fastco_cereal_frosted_cold",
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
@@ -278,7 +278,7 @@
   },
   {
     "type": "COMESTIBLE",
-    "id": "bowl_of_cereal_frosted",
+    "id": "fastco_cereal_frosted_cold",
     "name": {
       "str": "cold frosted cereal in its box"
     },
@@ -333,7 +333,7 @@
   },
   {
     "type": "GENERIC",
-    "id": "milk_plus_cereal_box_peanut_butter",
+    "id": "fastco_cereal_peanut_butter",
     "name": {
       "str": "small peanut butter cereal box"
     },
@@ -350,7 +350,7 @@
     "category": "food",
     "use_action": {
       "type": "transform",
-      "target": "bowl_of_cereal_peanut_butter",
+      "target": "fastco_cereal_peanut_butter_cold",
       "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
       "moves": 100
     },
@@ -361,7 +361,7 @@
   },
   {
     "type": "COMESTIBLE",
-    "id": "bowl_of_cereal_peanut_butter",
+    "id": "fastco_cereal_peanut_butter_cold",
     "name": {
       "str": "cold peanut butter cereal in its box"
     },

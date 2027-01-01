@@ -76,23 +76,23 @@
     "subtype": "distribution",
     "items": [
       {
-        "item": "milk_plus_cereal_box",
+        "item": "fastco_cereal_whole_grain",
         "prob": 20
       },
       {
-        "item": "milk_plus_cereal_box_fruity",
+        "item": "fastco_cereal_fruity_bits",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_chocolate",
+        "item": "fastco_cereal_chocolate",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_frosted",
+        "item": "fastco_cereal_frosted",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_peanut_butter",
+        "item": "fastco_cereal_peanut_butter",
         "prob": 10
       }
     ]
@@ -103,7 +103,7 @@
     "subtype": "distribution",
     "items": [
       {
-        "item": "milk_plus_cereal_box",
+        "item": "fastco_cereal_whole_grain",
         "prob": 20
       },
       {
@@ -119,19 +119,19 @@
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_fruity",
+        "item": "fastco_cereal_fruity_bits",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_chocolate",
+        "item": "fastco_cereal_chocolate",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_frosted",
+        "item": "fastco_cereal_frosted",
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_peanut_butter",
+        "item": "fastco_cereal_peanut_butter",
         "prob": 10
       },
       {
@@ -153,7 +153,7 @@
     "id": "vending_food_items",
     "items": [
       {
-        "item": "milk_plus_cereal_box",
+        "item": "fastco_cereal_whole_grain",
         "prob": 10
       },
       {
@@ -169,19 +169,19 @@
         "prob": 10
       },
       {
-        "item": "milk_plus_cereal_box_fruity",
+        "item": "fastco_cereal_fruity_bits",
         "prob": 5
       },
       {
-        "item": "milk_plus_cereal_box_chocolate",
+        "item": "fastco_cereal_chocolate",
         "prob": 5
       },
       {
-        "item": "milk_plus_cereal_box_frosted",
+        "item": "fastco_cereal_frosted",
         "prob": 5
       },
       {
-        "item": "milk_plus_cereal_box_peanut_butter",
+        "item": "fastco_cereal_peanut_butter",
         "prob": 5
       },
       {
