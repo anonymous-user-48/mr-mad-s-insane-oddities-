@@ -1,0 +1,296 @@
+[
+  {
+    "id": "50_premium",
+    "copy-from": "50bmg",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium"
+    },
+    "description": "Premium .50 BMG ammunition manufactured by Black Market Co. with tighter tolerances, a harder penetrator, and a hotter, more consistent powder charge than standard ball. Sold only as individually packaged rounds.",
+    "price": "75 USD",
+    "price_postapoc": "75 USD",
+    "count": 1,
+    "range": 120,
+    "loudness": 165,
+    "speed": 980,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 115,
+      "armor_penetration": 55
+    },
+    "dispersion": 100,
+    "recoil": 4500
+  },
+  {
+    "id": "50_premium_guerilla_warfare",
+    "copy-from": "50bmg",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium Guerilla Warfare FMJ-BT"
+    },
+    "description": "Premium Black Market Co. Guerilla Warfare .50 BMG ammunition with a 660 grain FMJ-BT bullet, tighter tolerances, and a hotter, more consistent powder charge than standard ball. Sold only as individually packaged rounds.",
+    "price": "60 USD",
+    "price_postapoc": "60 USD",
+    "count": 1,
+    "range": 115,
+    "loudness": 165,
+    "speed": 960,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 110,
+      "armor_penetration": 50
+    },
+    "dispersion": 120,
+    "recoil": 4700
+  },
+  {
+    "id": "50_premium_hero_tracer_ap",
+    "copy-from": "50_tracer_ap",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium HERO tracer AP"
+    },
+    "description": "Premium Black Market Co. HERO armor-piercing .50 BMG ammunition with a tracer element, a harder penetrator, and a hotter, more consistent powder charge than standard tracer AP. Sold only as individually packaged rounds.",
+    "price": "65 USD",
+    "price_postapoc": "65 USD",
+    "count": 1,
+    "range": 115,
+    "loudness": 167,
+    "speed": 970,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 98,
+      "armor_penetration": 82
+    },
+    "dispersion": 300,
+    "recoil": 4700
+  },
+  {
+    "id": "50_premium_m1_incendiary",
+    "copy-from": "50_m1_incendiary",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium M1 incendiary"
+    },
+    "description": "Premium Black Market Co. M1 incendiary .50 BMG ammunition that ignites on contact with a sufficiently rigid target and burns fiercely, loaded hotter and more consistently than standard M1 incendiary. Sold only as individually packaged rounds.",
+    "price": "60 USD",
+    "price_postapoc": "60 USD",
+    "count": 1,
+    "range": 115,
+    "loudness": 165,
+    "speed": 960,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 110,
+      "armor_penetration": 50
+    },
+    "dispersion": 180,
+    "recoil": 4700
+  },
+  {
+    "id": "50_premium_mr_shells",
+    "copy-from": "50match",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium MR.SHELLS A-Max"
+    },
+    "description": "Premium Black Market Co. MR.SHELLS .50 BMG ammunition with an A-Max boat tail match bullet, manufactured with tighter tolerances and a more consistent powder charge than standard match ammunition. Sold only as individually packaged rounds.",
+    "price": "65 USD",
+    "price_postapoc": "65 USD",
+    "count": 1,
+    "range": 120,
+    "loudness": 166,
+    "speed": 940,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 110,
+      "armor_penetration": 48
+    },
+    "dispersion": 70,
+    "recoil": 4700
+  },
+  {
+    "id": "50_premium_ldn_marksboy",
+    "copy-from": "50match",
+    "type": "AMMO",
+    "name": {
+      "str": ".50 BMG premium LDN Marksboy"
+    },
+    "description": "Premium Black Market Co. LDN Marksboy .50 BMG match ammunition, manufactured with tighter tolerances and a more consistent powder charge than standard match ammunition. Sold only as individually packaged rounds.",
+    "price": "60 USD",
+    "price_postapoc": "60 USD",
+    "count": 1,
+    "range": 118,
+    "loudness": 166,
+    "speed": 930,
+    "damage": {
+      "damage_type": "bullet",
+      "amount": 108,
+      "armor_penetration": 47
+    },
+    "dispersion": 75,
+    "recoil": 4750
+  },
+  {
+    "id": "bmc_50_guerilla_warfare",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. Guerilla Warfare .50 BMG premium FMJ-BT"
+    },
+    "description": "One premium 660 grain FMJ-BT .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "red",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_guerilla_warfare_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "id": "bmc_50_hero",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. HERO .50 BMG premium tracer AP"
+    },
+    "description": "One premium tracer armor-piercing .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "light_red",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_hero_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "id": "bmc_50_m1_incendiary",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. M1 .50 BMG premium incendiary"
+    },
+    "description": "One premium M1 incendiary .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "cyan",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_m1_incendiary_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "id": "bmc_50_arms_farm",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. arms-farm .50 BMG premium"
+    },
+    "description": "One premium .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "magenta",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_arms_farm_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "id": "bmc_50_mr_shells",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. MR.SHELLS .50 BMG premium A-Max"
+    },
+    "description": "One premium A-Max boat tail match .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "light_green",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_mr_shells_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "id": "bmc_50_ldn_marksboy",
+    "type": "GENERIC",
+    "category": "other",
+    "name": {
+      "str": "packaged Black Market Co. LDN Marksboy .50 BMG premium"
+    },
+    "description": "One premium Marksboy match .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
+    "weight": "130 g",
+    "volume": "300 ml",
+    "price": "30 USD",
+    "price_postapoc": "30 USD",
+    "material": [
+      "plastic",
+      "brass"
+    ],
+    "symbol": "=",
+    "color": "yellow",
+    "use_action": {
+      "type": "unpack",
+      "group": "bmc_50_ldn_marksboy_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  }
+]

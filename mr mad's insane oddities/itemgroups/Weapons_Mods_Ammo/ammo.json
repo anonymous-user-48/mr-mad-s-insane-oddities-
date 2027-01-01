@@ -30,8 +30,28 @@
         ]
       },
       {
-        "group": "black_market_co_50_packaged",
-        "prob": 12
+        "item": "bmc_50_guerilla_warfare",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_hero",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_m1_incendiary",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_arms_farm",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_mr_shells",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_ldn_marksboy",
+        "prob": 2
       }
     ]
   },
@@ -205,128 +225,6 @@
   },
   {
     "type": "item_group",
-    "id": "black_market_co_50_packaged",
-    "//": "Individually packaged Black Market Co. .50 BMG rounds; unpackable items.",
-    "subtype": "distribution",
-    "entries": [
-      {
-        "item": "bmc_50_guerilla_warfare",
-        "prob": 1
-      },
-      {
-        "item": "bmc_50_hero",
-        "prob": 1
-      },
-      {
-        "item": "bmc_50_m1_incendiary",
-        "prob": 1
-      },
-      {
-        "item": "bmc_50_arms_farm",
-        "prob": 1
-      },
-      {
-        "item": "bmc_50_mr_shells",
-        "prob": 1
-      },
-      {
-        "item": "bmc_50_ldn_marksboy",
-        "prob": 1
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_guerilla_warfare_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium_guerilla_warfare",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_hero_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium_hero_tracer_ap",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_m1_incendiary_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium_m1_incendiary",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_arms_farm_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_mr_shells_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium_mr_shells",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
-    "id": "bmc_50_ldn_marksboy_contents",
-    "subtype": "collection",
-    "entries": [
-      {
-        "item": "50_premium_ldn_marksboy",
-        "prob": 100,
-        "charges": [
-          1,
-          1
-        ]
-      }
-    ]
-  },
-  {
-    "type": "item_group",
     "id": "ammo_rifle_milspec",
     "subtype": "distribution",
     "entries": [
@@ -347,8 +245,28 @@
         ]
       },
       {
-        "group": "black_market_co_50_packaged",
-        "prob": 30
+        "item": "bmc_50_guerilla_warfare",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_hero",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_m1_incendiary",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_arms_farm",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_mr_shells",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_ldn_marksboy",
+        "prob": 5
       }
     ]
   }

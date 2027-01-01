@@ -1,0 +1,92 @@
+[
+  {
+    "type": "item_group",
+    "id": "bmc_50_guerilla_warfare_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium_guerilla_warfare",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_hero_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium_hero_tracer_ap",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_m1_incendiary_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium_m1_incendiary",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_arms_farm_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_mr_shells_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium_mr_shells",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_ldn_marksboy_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium_ldn_marksboy",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  }
+]
