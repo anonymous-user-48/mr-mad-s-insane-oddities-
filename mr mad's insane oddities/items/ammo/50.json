@@ -35,7 +35,7 @@
     "name": {
       "str": ".50 BMG premium"
     },
-    "description": "Premium .50 BMG ammunition manufactured by BMCO (Black Market Co.) with tighter tolerances, a harder penetrator, and a hotter, more consistent powder charge than standard ball. Sold only as individually packaged rounds.",
+    "description": "Premium .50 BMG ammunition manufactured by Black Market Co. with tighter tolerances, a harder penetrator, and a hotter, more consistent powder charge than standard ball. Sold only as individually packaged rounds.",
     "price": "75 USD",
     "price_postapoc": "75 USD",
     "count": 1,
@@ -55,9 +55,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO Guerilla Warfare .50 BMG FMJ-BT"
+      "str": "packaged Black Market Co. Guerilla Warfare .50 BMG FMJ-BT"
     },
-    "description": "One 660 grain FMJ-BT .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One 660 grain FMJ-BT .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
@@ -82,9 +82,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO HERO .50 BMG tracer AP"
+      "str": "packaged Black Market Co. HERO .50 BMG tracer AP"
     },
-    "description": "One tracer armor-piercing .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One tracer armor-piercing .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
@@ -109,9 +109,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO M1 .50 BMG incendiary"
+      "str": "packaged Black Market Co. M1 .50 BMG incendiary"
     },
-    "description": "One M1 incendiary .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One M1 incendiary .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
@@ -136,9 +136,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO arms-farm .50 BMG premium"
+      "str": "packaged Black Market Co. arms-farm .50 BMG premium"
     },
-    "description": "One premium .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One premium .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
@@ -163,9 +163,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO MR.SHELLS .50 BMG A-Max"
+      "str": "packaged Black Market Co. MR.SHELLS .50 BMG A-Max"
     },
-    "description": "One A-Max boat tail match .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One A-Max boat tail match .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
@@ -190,9 +190,9 @@
     "type": "GENERIC",
     "category": "other",
     "name": {
-      "str": "packaged BMCO LDN Marksboy .50 BMG"
+      "str": "packaged Black Market Co. LDN Marksboy .50 BMG"
     },
-    "description": "One Marksboy match .50 BMG cartridge sealed in individual BMCO packaging. Activate to unpack it.",
+    "description": "One Marksboy match .50 BMG cartridge sealed in individual Black Market Co. packaging. Activate to unpack it.",
     "weight": "130 g",
     "volume": "300 ml",
     "price": "30 USD",
