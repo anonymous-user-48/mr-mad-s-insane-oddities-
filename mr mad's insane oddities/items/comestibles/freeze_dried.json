@@ -1,0 +1,87 @@
+[
+  {
+    "type": "GENERIC",
+    "id": "fastco_freeze_dried_cheesecake_can",
+    "name": {
+      "str": "can of FASTCO freeze-dried cheesecake",
+      "str_pl": "cans of FASTCO freeze-dried cheesecake"
+    },
+    "description": "A large sealed FASTCO can of freeze-dried cheesecake, rated for a 25-year shelf life. Activate it to open and rehydrate the whole cheesecake; once rehydrated it will only keep for about a week.",
+    "weight": "900 g",
+    "volume": "3 L",
+    "price": "102 USD",
+    "price_postapoc": "25 USD",
+    "material": [
+      "steel"
+    ],
+    "symbol": "%",
+    "color": "white",
+    "category": "food",
+    "use_action": {
+      "type": "unpack",
+      "group": "fastco_freeze_dried_cheesecake_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "fastco_cheesecake",
+    "name": {
+      "str": "FASTCO cheesecake",
+      "str_pl": "FASTCO cheesecakes"
+    },
+    "description": "A whole FASTCO cheesecake, rehydrated from freeze-dried. Dense, sweet, and surprisingly close to fresh, with a crumb crust. Eat it within about a week.",
+    "weight": "110 g",
+    "volume": "250 ml",
+    "price": "102 USD",
+    "price_postapoc": "25 USD",
+    "material": [
+      "wheat",
+      "milk",
+      "egg"
+    ],
+    "symbol": "%",
+    "color": "light_gray",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "7 days",
+    "charges": 12,
+    "quench": -5,
+    "healthy": -2,
+    "calories": 320,
+    "fun": 12,
+    "vitamins": [
+      [
+        "vitA",
+        8
+      ],
+      [
+        "vitC",
+        4
+      ],
+      [
+        "calcium",
+        16
+      ],
+      [
+        "iron",
+        10
+      ],
+      [
+        "wheat_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ],
+      [
+        "egg_allergen",
+        1
+      ]
+    ]
+  }
+]
