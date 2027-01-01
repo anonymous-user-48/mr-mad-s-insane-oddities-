@@ -1,0 +1,252 @@
+[
+  {
+    "type": "GENERIC",
+    "id": "all_foods_burrito_xxl_packaged",
+    "name": {
+      "str": "packaged ALL FOODS Burrito XXL"
+    },
+    "description": "A huge sealed ALL FOODS Burrito XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "12 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "junk"
+    ],
+    "symbol": "%",
+    "color": "brown",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "all_foods_burrito_xxl_hot",
+      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "all_foods_burrito_xxl_hot",
+    "name": {
+      "str": "hot ALL FOODS Burrito XXL"
+    },
+    "description": "A huge ALL FOODS Burrito XXL, steaming hot from its FASTWARM tab. Beef, cheese, rice and beans packed into an oversized tortilla. It's big.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "12 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "flesh",
+      "junk",
+      "milk"
+    ],
+    "primary_material": "processed_food",
+    "symbol": "%",
+    "color": "brown",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "12 hours",
+    "quench": -20,
+    "healthy": -3,
+    "calories": 1200,
+    "fun": 10,
+    "vitamins": [
+      [
+        "vitC",
+        5
+      ],
+      [
+        "calcium",
+        30
+      ],
+      [
+        "iron",
+        20
+      ],
+      [
+        "meat_allergen",
+        1
+      ],
+      [
+        "junk_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ],
+    "flags": [
+      "EATEN_HOT",
+      "NO_COOKING_BUFF"
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "all_foods_burrito_xxl_plant_packaged",
+    "name": {
+      "str": "packaged ALL FOODS plant-based Burrito XXL"
+    },
+    "description": "A huge sealed ALL FOODS plant-based Burrito XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "13 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "junk"
+    ],
+    "symbol": "%",
+    "color": "green",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "all_foods_burrito_xxl_plant_hot",
+      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "all_foods_burrito_xxl_plant_hot",
+    "name": {
+      "str": "hot ALL FOODS plant-based Burrito XXL"
+    },
+    "description": "A huge ALL FOODS plant-based Burrito XXL, steaming hot from its FASTWARM tab. Seasoned plant protein, rice, beans and vegetables packed into an oversized tortilla. It's big.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "13 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "veggy",
+      "junk"
+    ],
+    "primary_material": "processed_food",
+    "symbol": "%",
+    "color": "green",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "12 hours",
+    "quench": -18,
+    "healthy": 0,
+    "calories": 1050,
+    "fun": 9,
+    "vitamins": [
+      [
+        "vitC",
+        15
+      ],
+      [
+        "calcium",
+        20
+      ],
+      [
+        "iron",
+        15
+      ],
+      [
+        "veggy_allergen",
+        1
+      ],
+      [
+        "junk_allergen",
+        1
+      ]
+    ],
+    "flags": [
+      "EATEN_HOT",
+      "NO_COOKING_BUFF"
+    ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "all_foods_chimichanga_xxl_packaged",
+    "name": {
+      "str": "packaged ALL FOODS Chimichanga XXL"
+    },
+    "description": "A huge sealed ALL FOODS Chimichanga XXL in its rigid retail tray, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "13 USD",
+    "price_postapoc": "16 USD",
+    "material": [
+      "junk"
+    ],
+    "symbol": "%",
+    "color": "brown",
+    "category": "food",
+    "use_action": {
+      "type": "transform",
+      "target": "all_foods_chimichanga_xxl_hot",
+      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
+      "moves": 100
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "all_foods_chimichanga_xxl_hot",
+    "name": {
+      "str": "hot ALL FOODS Chimichanga XXL"
+    },
+    "description": "A huge ALL FOODS Chimichanga XXL, steaming hot from its FASTWARM tab. A deep-fried oversized burrito of beef, cheese, rice and beans, crisped and greasy. It's big.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "13 USD",
+    "price_postapoc": "16 USD",
+    "material": [
+      "flesh",
+      "junk",
+      "milk"
+    ],
+    "primary_material": "processed_food",
+    "symbol": "%",
+    "color": "brown",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "12 hours",
+    "quench": -22,
+    "healthy": -4,
+    "calories": 1300,
+    "fun": 11,
+    "vitamins": [
+      [
+        "vitC",
+        5
+      ],
+      [
+        "calcium",
+        30
+      ],
+      [
+        "iron",
+        20
+      ],
+      [
+        "meat_allergen",
+        1
+      ],
+      [
+        "junk_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ],
+    "flags": [
+      "EATEN_HOT",
+      "NO_COOKING_BUFF"
+    ]
+  }
+]

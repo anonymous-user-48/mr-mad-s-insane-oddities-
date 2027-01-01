@@ -3,29 +3,77 @@
     "type": "item_group",
     "id": "vending_drink",
     "subtype": "collection",
-    "items": [ { "item": "fuckit_energy_drink_sealed", "prob": 2 } ]
+    "items": [
+      {
+        "item": "fuckit_energy_drink_sealed",
+        "prob": 2
+      }
+    ]
   },
   {
     "type": "item_group",
     "id": "milk_plus_cereal_box_contents",
     "subtype": "collection",
-    "items": [ { "item": "bowl_of_cereal" } ]
+    "items": [
+      {
+        "item": "bowl_of_cereal"
+      }
+    ]
   },
   {
     "type": "item_group",
     "id": "groce_cereal",
     "subtype": "distribution",
-    "items": [ { "item": "milk_plus_cereal_box", "prob": 20 } ]
+    "items": [
+      {
+        "item": "milk_plus_cereal_box",
+        "prob": 20
+      }
+    ]
   },
   {
     "type": "item_group",
     "id": "kitchen",
     "subtype": "distribution",
-    "items": [ { "item": "milk_plus_cereal_box", "prob": 20 } ]
+    "items": [
+      {
+        "item": "milk_plus_cereal_box",
+        "prob": 20
+      },
+      {
+        "item": "all_foods_burrito_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_burrito_xxl_plant_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_chimichanga_xxl_packaged",
+        "prob": 10
+      }
+    ]
   },
   {
     "type": "item_group",
     "id": "vending_food_items",
-    "items": [ { "item": "milk_plus_cereal_box", "prob": 10 } ]
+    "items": [
+      {
+        "item": "milk_plus_cereal_box",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_burrito_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_burrito_xxl_plant_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_chimichanga_xxl_packaged",
+        "prob": 10
+      }
+    ]
   }
 ]
