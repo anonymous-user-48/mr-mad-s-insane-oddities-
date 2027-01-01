@@ -45,7 +45,7 @@
     "fatigue_mod": 300,
     "addiction_potential": 60,
     "addiction_type": "amphetamine",
-    "flags": [ "EATEN_COLD", "NO_COOKING_BUFF" ],
+    "flags": [ "NO_COOKING_BUFF" ],
     "use_action": {
       "type": "consume_drug",
       "activation_message": "You crack the frosted can and chug the FUCKIT. You won't regret a thing.",

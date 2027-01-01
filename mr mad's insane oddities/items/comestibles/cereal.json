@@ -47,7 +47,6 @@
       [ "iron", 9 ],
       [ "wheat_allergen", 1 ],
       [ "milk_allergen", 1 ]
-    ],
-    "flags": [ "EATEN_COLD" ]
+    ]
   }
 ]

@@ -78,7 +78,6 @@
       ]
     ],
     "flags": [
-      "EATEN_HOT",
       "NO_COOKING_BUFF"
     ]
   },
@@ -156,7 +155,6 @@
       ]
     ],
     "flags": [
-      "EATEN_HOT",
       "NO_COOKING_BUFF"
     ]
   },
@@ -239,7 +237,6 @@
       ]
     ],
     "flags": [
-      "EATEN_HOT",
       "NO_COOKING_BUFF"
     ]
   }
