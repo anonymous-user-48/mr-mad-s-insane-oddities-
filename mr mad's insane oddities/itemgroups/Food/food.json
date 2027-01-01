@@ -22,6 +22,36 @@
   },
   {
     "type": "item_group",
+    "id": "all_foods_burrito_xxl_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_burrito_xxl_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "all_foods_burrito_xxl_plant_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_burrito_xxl_plant_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "all_foods_chimichanga_xxl_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_chimichanga_xxl_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
     "id": "groce_cereal",
     "subtype": "distribution",
     "items": [

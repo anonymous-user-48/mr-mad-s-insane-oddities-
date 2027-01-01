@@ -17,10 +17,8 @@
     "color": "brown",
     "category": "food",
     "use_action": {
-      "type": "transform",
-      "target": "all_foods_burrito_xxl_hot",
-      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
-      "moves": 100
+      "type": "unpack",
+      "group": "all_foods_burrito_xxl_contents"
     },
     "flags": [
       "NO_REPAIR",
@@ -102,10 +100,8 @@
     "color": "green",
     "category": "food",
     "use_action": {
-      "type": "transform",
-      "target": "all_foods_burrito_xxl_plant_hot",
-      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
-      "moves": 100
+      "type": "unpack",
+      "group": "all_foods_burrito_xxl_plant_contents"
     },
     "flags": [
       "NO_REPAIR",
@@ -182,10 +178,8 @@
     "color": "brown",
     "category": "food",
     "use_action": {
-      "type": "transform",
-      "target": "all_foods_chimichanga_xxl_hot",
-      "msg": "You pull the FASTWARM tab. The package heats up in your hands, steam curling from the seal.",
-      "moves": 100
+      "type": "unpack",
+      "group": "all_foods_chimichanga_xxl_contents"
     },
     "flags": [
       "NO_REPAIR",
