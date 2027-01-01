@@ -12,16 +12,6 @@
   },
   {
     "type": "item_group",
-    "id": "milk_plus_cereal_box_contents",
-    "subtype": "collection",
-    "items": [
-      {
-        "item": "bowl_of_cereal"
-      }
-    ]
-  },
-  {
-    "type": "item_group",
     "id": "all_foods_burrito_xxl_contents",
     "subtype": "collection",
     "items": [

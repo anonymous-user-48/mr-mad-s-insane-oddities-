@@ -12,14 +12,19 @@
     "symbol": "%",
     "color": "light_red",
     "category": "food",
-    "use_action": { "type": "unpack", "group": "milk_plus_cereal_box_contents" },
+    "use_action": {
+      "type": "transform",
+      "target": "bowl_of_cereal",
+      "msg": "You pull the FASTCOOL tab. The box frosts over in your hand as the milk inside turns ice-cold.",
+      "moves": 100
+    },
     "flags": [ "NO_REPAIR", "NO_SALVAGE" ]
   },
   {
     "type": "COMESTIBLE",
     "id": "bowl_of_cereal",
     "name": { "str": "cold cereal in its box" },
-    "description": "FASTCO whole-grain cereal swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "description": "FASTCO whole-grain cereal swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
     "weight": "310 g",
     "volume": "500 ml",
     "price": "3 USD",
@@ -29,7 +34,7 @@
     "color": "yellow",
     "comestible_type": "FOOD",
     "category": "food",
-    "spoils_in": "14 days",
+    "spoils_in": "90 days",
     "quench": 15,
     "healthy": 1,
     "calories": 312,
