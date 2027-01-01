@@ -86,9 +86,9 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box_fruity",
     "name": {
-      "str": "small Milk+ fruity rice pebble cereal box"
+      "str": "small Milk+ fruity bits cereal box"
     },
-    "description": "A small single-serving FASTCO box containing both brightly colored fruity rice pebbles and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
+    "description": "A small single-serving FASTCO box containing both brightly colored fruity bits and shelf-stable 2% Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
     "volume": "750 ml",
     "price": "3 USD",
@@ -114,9 +114,9 @@
     "type": "COMESTIBLE",
     "id": "bowl_of_cereal_fruity",
     "name": {
-      "str": "cold fruity rice pebble cereal in its box"
+      "str": "cold fruity bits cereal in its box"
     },
-    "description": "FASTCO brightly colored fruity rice pebbles swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "description": "FASTCO brightly colored fruity bits swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
     "weight": "310 g",
     "volume": "500 ml",
     "price": "3 USD",
