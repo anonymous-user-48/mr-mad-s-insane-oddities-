@@ -3,7 +3,7 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box",
     "name": {
-      "str": "small Milk+ cereal box"
+      "str": "small cereal box"
     },
     "description": "A small single-serving FASTCO box containing both whole-grain cereal and shelf-stable whole Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
@@ -86,7 +86,7 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box_fruity",
     "name": {
-      "str": "small Milk+ fruity bits cereal box"
+      "str": "small fruity bits cereal box"
     },
     "description": "A small single-serving FASTCO box containing both brightly colored fruity bits and shelf-stable whole Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
@@ -169,7 +169,7 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box_chocolate",
     "name": {
-      "str": "small Milk+ chocolate cereal box"
+      "str": "small chocolate cereal box"
     },
     "description": "A small single-serving FASTCO box containing both chocolate-flavored cereal pieces and shelf-stable whole Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
@@ -252,7 +252,7 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box_frosted",
     "name": {
-      "str": "small Milk+ frosted cereal box"
+      "str": "small frosted cereal box"
     },
     "description": "A small single-serving FASTCO box containing both frosted whole-grain flakes and shelf-stable whole Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
@@ -335,7 +335,7 @@
     "type": "GENERIC",
     "id": "milk_plus_cereal_box_peanut_butter",
     "name": {
-      "str": "small Milk+ peanut butter cereal box"
+      "str": "small peanut butter cereal box"
     },
     "description": "A small single-serving FASTCO box containing both peanut butter cereal pieces and shelf-stable whole Milk+ in the same box. The label instructs: pull tab to activate FASTCOOL, allow five seconds for cooling. Activate it to fast-cool the milk, mix it with the cereal, and eat straight out of the box — no bowl needed.",
     "weight": "350 g",
