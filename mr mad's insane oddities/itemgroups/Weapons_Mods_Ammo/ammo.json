@@ -241,7 +241,7 @@
     "subtype": "collection",
     "entries": [
       {
-        "item": "50bmg",
+        "item": "50_premium_guerilla_warfare",
         "prob": 100,
         "charges": [
           1,
@@ -256,7 +256,7 @@
     "subtype": "collection",
     "entries": [
       {
-        "item": "50_tracer_ap",
+        "item": "50_premium_hero_tracer_ap",
         "prob": 100,
         "charges": [
           1,
@@ -271,7 +271,7 @@
     "subtype": "collection",
     "entries": [
       {
-        "item": "50_m1_incendiary",
+        "item": "50_premium_m1_incendiary",
         "prob": 100,
         "charges": [
           1,
@@ -301,7 +301,7 @@
     "subtype": "collection",
     "entries": [
       {
-        "item": "50match",
+        "item": "50_premium_mr_shells",
         "prob": 100,
         "charges": [
           1,
@@ -316,7 +316,7 @@
     "subtype": "collection",
     "entries": [
       {
-        "item": "50match",
+        "item": "50_premium_ldn_marksboy",
         "prob": 100,
         "charges": [
           1,
