@@ -3,9 +3,9 @@
     "type": "GENERIC",
     "id": "all_foods_burrito_xxl_packaged",
     "name": {
-      "str": "packaged ALL FOODS Burrito XXL"
+      "str": "packaged FASTCO Burrito XXL"
     },
-    "description": "A huge ALL FOODS Burrito XXL by FASTCO, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge FASTCO Burrito XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -29,9 +29,9 @@
     "type": "COMESTIBLE",
     "id": "all_foods_burrito_xxl_hot",
     "name": {
-      "str": "hot ALL FOODS Burrito XXL"
+      "str": "hot FASTCO Burrito XXL"
     },
-    "description": "A huge ALL FOODS Burrito XXL by FASTCO, steaming hot from its FASTWARM tab. Beef, cheese, rice and beans packed into an oversized tortilla. It's big.",
+    "description": "A huge FASTCO Burrito XXL, steaming hot from its FASTWARM tab. Beef, cheese, rice and beans packed into an oversized tortilla. It's big.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -85,9 +85,9 @@
     "type": "GENERIC",
     "id": "all_foods_burrito_xxl_plant_packaged",
     "name": {
-      "str": "packaged ALL FOODS plant-based Burrito XXL"
+      "str": "packaged FASTCO plant-based Burrito XXL"
     },
-    "description": "A huge ALL FOODS plant-based Burrito XXL by FASTCO, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge FASTCO plant-based Burrito XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
@@ -111,9 +111,9 @@
     "type": "COMESTIBLE",
     "id": "all_foods_burrito_xxl_plant_hot",
     "name": {
-      "str": "hot ALL FOODS plant-based Burrito XXL"
+      "str": "hot FASTCO plant-based Burrito XXL"
     },
-    "description": "A huge ALL FOODS plant-based Burrito XXL by FASTCO, steaming hot from its FASTWARM tab. Seasoned plant protein, rice, beans and vegetables packed into an oversized tortilla. It's big.",
+    "description": "A huge FASTCO plant-based Burrito XXL, steaming hot from its FASTWARM tab. Seasoned plant protein, rice, beans and vegetables packed into an oversized tortilla. It's big.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
@@ -162,9 +162,9 @@
     "type": "GENERIC",
     "id": "all_foods_chimichanga_xxl_packaged",
     "name": {
-      "str": "packaged ALL FOODS Chimichanga XXL"
+      "str": "packaged FASTCO Chimichanga XXL"
     },
-    "description": "A huge ALL FOODS Chimichanga XXL by FASTCO, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge FASTCO Chimichanga XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
@@ -188,9 +188,9 @@
     "type": "COMESTIBLE",
     "id": "all_foods_chimichanga_xxl_hot",
     "name": {
-      "str": "hot ALL FOODS Chimichanga XXL"
+      "str": "hot FASTCO Chimichanga XXL"
     },
-    "description": "A huge ALL FOODS Chimichanga XXL by FASTCO, steaming hot from its FASTWARM tab. A deep-fried oversized burrito of beef, cheese, rice and beans, crisped and greasy. It's big.",
+    "description": "A huge FASTCO Chimichanga XXL, steaming hot from its FASTWARM tab. A deep-fried oversized burrito of beef, cheese, rice and beans, crisped and greasy. It's big.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "13 USD",
@@ -244,9 +244,9 @@
     "type": "GENERIC",
     "id": "all_foods_breakfast_xxl_packaged",
     "name": {
-      "str": "packaged ALL FOODS Breakfast Burrito XXL"
+      "str": "packaged FASTCO Breakfast Burrito XXL"
     },
-    "description": "A huge ALL FOODS Breakfast Burrito XXL by FASTCO, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge FASTCO Breakfast Burrito XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -270,9 +270,9 @@
     "type": "COMESTIBLE",
     "id": "all_foods_breakfast_xxl_hot",
     "name": {
-      "str": "hot ALL FOODS Breakfast Burrito XXL"
+      "str": "hot FASTCO Breakfast Burrito XXL"
     },
-    "description": "A huge ALL FOODS Breakfast Burrito XXL by FASTCO, steaming hot from its FASTWARM tab. Egg, sausage, cheese and potato packed into an oversized tortilla. It's big.",
+    "description": "A huge FASTCO Breakfast Burrito XXL, steaming hot from its FASTWARM tab. Egg, sausage, cheese and potato packed into an oversized tortilla. It's big.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -330,9 +330,9 @@
     "type": "GENERIC",
     "id": "all_foods_chorizo_breakfast_xxl_packaged",
     "name": {
-      "str": "packaged ALL FOODS chorizo Breakfast Burrito XXL"
+      "str": "packaged FASTCO chorizo Breakfast Burrito XXL"
     },
-    "description": "A huge ALL FOODS chorizo Breakfast Burrito XXL by FASTCO, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "description": "A huge FASTCO chorizo Breakfast Burrito XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
@@ -356,9 +356,9 @@
     "type": "COMESTIBLE",
     "id": "all_foods_chorizo_breakfast_xxl_hot",
     "name": {
-      "str": "hot ALL FOODS chorizo Breakfast Burrito XXL"
+      "str": "hot FASTCO chorizo Breakfast Burrito XXL"
     },
-    "description": "A huge ALL FOODS chorizo Breakfast Burrito XXL by FASTCO, steaming hot from its FASTWARM tab. Egg, spicy chorizo, cheese and potato packed into an oversized tortilla. It's big.",
+    "description": "A huge FASTCO chorizo Breakfast Burrito XXL, steaming hot from its FASTWARM tab. Egg, spicy chorizo, cheese and potato packed into an oversized tortilla. It's big.",
     "weight": "450 g",
     "volume": "750 ml",
     "price": "12 USD",
