@@ -28,6 +28,30 @@
           2,
           5
         ]
+      },
+      {
+        "item": "bmc_50_guerilla_warfare",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_hero",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_m1_incendiary",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_arms_farm",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_mr_shells",
+        "prob": 2
+      },
+      {
+        "item": "bmc_50_ldn_marksboy",
+        "prob": 2
       }
     ]
   },
@@ -179,6 +203,159 @@
         "charges": [
           5,
           15
+        ]
+      },
+      {
+        "item": "50_tracer_ap",
+        "prob": 3,
+        "charges": [
+          5,
+          15
+        ]
+      },
+      {
+        "item": "50_m1_incendiary",
+        "prob": 3,
+        "charges": [
+          5,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_guerilla_warfare_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50bmg",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_hero_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_tracer_ap",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_m1_incendiary_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_m1_incendiary",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_arms_farm_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50_premium",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_mr_shells_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50match",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "bmc_50_ldn_marksboy_contents",
+    "subtype": "collection",
+    "entries": [
+      {
+        "item": "50match",
+        "prob": 100,
+        "charges": [
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "type": "item_group",
+    "id": "ammo_rifle_milspec",
+    "subtype": "distribution",
+    "entries": [
+      {
+        "item": "bmc_50_guerilla_warfare",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_hero",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_m1_incendiary",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_arms_farm",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_mr_shells",
+        "prob": 5
+      },
+      {
+        "item": "bmc_50_ldn_marksboy",
+        "prob": 5
+      },
+      {
+        "item": "50_tracer_ap",
+        "prob": 5,
+        "charges": [
+          1,
+          20
+        ]
+      },
+      {
+        "item": "50_m1_incendiary",
+        "prob": 5,
+        "charges": [
+          1,
+          20
         ]
       }
     ]

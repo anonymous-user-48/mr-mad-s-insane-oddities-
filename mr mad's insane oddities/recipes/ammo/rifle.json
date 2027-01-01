@@ -2579,5 +2579,153 @@
         ]
       ]
     ]
+  },
+  {
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "charges": 1,
+    "reversible": true,
+    "result": "50_tracer_ap",
+    "difficulty": 9,
+    "skills_required": [
+      "gun",
+      8
+    ],
+    "book_learn": [
+      [
+        "exotic_ammos",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        9
+      ]
+    ],
+    "using": [
+      [
+        "rifle_bullet_forming",
+        21
+      ],
+      [
+        "ammo_bullet",
+        15
+      ]
+    ],
+    "components": [
+      [
+        [
+          "50_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          30
+        ]
+      ],
+      [
+        [
+          "scrap",
+          1
+        ]
+      ],
+      [
+        [
+          "copper",
+          6
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ]
+  },
+  {
+    "type": "recipe",
+    "category": "CC_AMMO",
+    "subcategory": "CSC_AMMO_RIFLE",
+    "skill_used": "fabrication",
+    "time": "2 m",
+    "batch_time_factors": [
+      60,
+      5
+    ],
+    "charges": 1,
+    "reversible": true,
+    "result": "50_m1_incendiary",
+    "difficulty": 8,
+    "skills_required": [
+      "gun",
+      7
+    ],
+    "book_learn": [
+      [
+        "exotic_ammos",
+        8
+      ],
+      [
+        "compendium_fabrication",
+        8
+      ]
+    ],
+    "using": [
+      [
+        "rifle_bullet_forming",
+        21
+      ],
+      [
+        "ammo_bullet",
+        15
+      ]
+    ],
+    "components": [
+      [
+        [
+          "50_casing",
+          1
+        ]
+      ],
+      [
+        [
+          "lgrifle_primer",
+          1
+        ]
+      ],
+      [
+        [
+          "gunpowder",
+          30
+        ]
+      ],
+      [
+        [
+          "copper",
+          6
+        ]
+      ],
+      [
+        [
+          "incendiary",
+          20
+        ]
+      ]
+    ]
   }
 ]
