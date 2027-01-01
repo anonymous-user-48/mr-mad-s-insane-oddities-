@@ -411,5 +411,87 @@
     "flags": [
       "NO_COOKING_BUFF"
     ]
+  },
+  {
+    "type": "GENERIC",
+    "id": "all_foods_chili_burrito_xxl_packaged",
+    "name": {
+      "str": "packaged FASTCO chili Burrito XXL"
+    },
+    "description": "A huge FASTCO chili Burrito XXL, vacuum-sealed in a glossy foil-and-plastic package, cold and dense as a brick. The label instructs: pull tab to activate FASTWARM, allow a few seconds for heating, open package. Activate it to warm it before eating.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "12 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "junk"
+    ],
+    "symbol": "%",
+    "color": "red",
+    "category": "food",
+    "use_action": {
+      "type": "unpack",
+      "group": "all_foods_chili_burrito_xxl_contents"
+    },
+    "flags": [
+      "NO_REPAIR",
+      "NO_SALVAGE"
+    ]
+  },
+  {
+    "type": "COMESTIBLE",
+    "id": "all_foods_chili_burrito_xxl_hot",
+    "name": {
+      "str": "hot FASTCO chili Burrito XXL"
+    },
+    "description": "A huge FASTCO chili Burrito XXL, steaming hot from its FASTWARM tab. Beef chili, cheese, rice and beans packed into an oversized tortilla. It's big.",
+    "weight": "450 g",
+    "volume": "750 ml",
+    "price": "12 USD",
+    "price_postapoc": "15 USD",
+    "material": [
+      "flesh",
+      "junk",
+      "milk"
+    ],
+    "primary_material": "processed_food",
+    "symbol": "%",
+    "color": "red",
+    "comestible_type": "FOOD",
+    "category": "food",
+    "spoils_in": "12 hours",
+    "quench": -11,
+    "healthy": -3,
+    "calories": 1250,
+    "fun": 11,
+    "vitamins": [
+      [
+        "vitC",
+        5
+      ],
+      [
+        "calcium",
+        30
+      ],
+      [
+        "iron",
+        20
+      ],
+      [
+        "meat_allergen",
+        1
+      ],
+      [
+        "junk_allergen",
+        1
+      ],
+      [
+        "milk_allergen",
+        1
+      ]
+    ],
+    "flags": [
+      "NO_COOKING_BUFF"
+    ]
   }
 ]

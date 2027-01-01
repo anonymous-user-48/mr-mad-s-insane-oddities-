@@ -12,6 +12,16 @@
   },
   {
     "type": "item_group",
+    "id": "all_foods_chili_burrito_xxl_contents",
+    "subtype": "collection",
+    "items": [
+      {
+        "item": "all_foods_chili_burrito_xxl_hot"
+      }
+    ]
+  },
+  {
+    "type": "item_group",
     "id": "all_foods_chorizo_breakfast_xxl_contents",
     "subtype": "collection",
     "items": [
@@ -131,6 +141,10 @@
       {
         "item": "all_foods_chorizo_breakfast_xxl_packaged",
         "prob": 10
+      },
+      {
+        "item": "all_foods_chili_burrito_xxl_packaged",
+        "prob": 10
       }
     ]
   },
@@ -176,6 +190,10 @@
       },
       {
         "item": "all_foods_chorizo_breakfast_xxl_packaged",
+        "prob": 10
+      },
+      {
+        "item": "all_foods_chili_burrito_xxl_packaged",
         "prob": 10
       }
     ]
