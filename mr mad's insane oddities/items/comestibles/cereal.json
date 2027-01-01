@@ -19,7 +19,7 @@
     "type": "COMESTIBLE",
     "id": "bowl_of_cereal",
     "name": { "str": "cold cereal in its box" },
-    "description": "FASTCO whole-grain cereal swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The milk and cereal were both in the same box, and you eat it straight out of that box. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
+    "description": "FASTCO whole-grain cereal swimming in ice-cold shelf-stable 2% Milk+, chilled by the box's FASTCOOL tab. The shelf-stable milk keeps it good far longer than fresh milk would, though it will still eventually go soggy.",
     "weight": "310 g",
     "volume": "500 ml",
     "price": "3 USD",
