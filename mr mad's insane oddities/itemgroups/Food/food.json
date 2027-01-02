@@ -16,7 +16,8 @@
     "subtype": "collection",
     "items": [
       {
-        "item": "fastco_cheesecake"
+        "item": "fastco_cheesecake",
+        "count": 12
       }
     ]
   },

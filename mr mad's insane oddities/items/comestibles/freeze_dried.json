@@ -6,7 +6,7 @@
       "str": "can of FASTCO freeze-dried cheesecake",
       "str_pl": "cans of FASTCO freeze-dried cheesecake"
     },
-    "description": "A large sealed FASTCO can of freeze-dried cheesecake, rated for a 25-year shelf life. Activate it to open and rehydrate the whole cheesecake; once rehydrated it will only keep for about a week.",
+    "description": "A large sealed FASTCO can of freeze-dried cheesecake, rated for a 25-year shelf life. Activate it to open and rehydrate 12 slices of cheesecake; once rehydrated they will only keep for about a week.",
     "weight": "900 g",
     "volume": "3 L",
     "price": "102 USD",
@@ -30,14 +30,14 @@
     "type": "COMESTIBLE",
     "id": "fastco_cheesecake",
     "name": {
-      "str": "FASTCO cheesecake",
-      "str_pl": "FASTCO cheesecakes"
+      "str": "slice of FASTCO cheesecake",
+      "str_pl": "slices of FASTCO cheesecake"
     },
-    "description": "A whole FASTCO cheesecake, rehydrated from freeze-dried. Dense, sweet, and surprisingly close to fresh, with a crumb crust. Eat it within about a week.",
+    "description": "A slice of FASTCO cheesecake, rehydrated from freeze-dried. Dense, sweet, and surprisingly close to fresh, with a crumb crust. Eat it within about a week.",
     "weight": "110 g",
     "volume": "250 ml",
-    "price": "102 USD",
-    "price_postapoc": "25 USD",
+    "price": "8.50 USD",
+    "price_postapoc": "2 USD",
     "material": [
       "wheat",
       "milk",
@@ -48,7 +48,6 @@
     "comestible_type": "FOOD",
     "category": "food",
     "spoils_in": "7 days",
-    "charges": 12,
     "quench": -5,
     "healthy": -2,
     "calories": 320,
