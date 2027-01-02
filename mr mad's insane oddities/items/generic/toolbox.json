@@ -8,7 +8,7 @@
       "str_pl": "Adam's Extreme Toolboxes"
     },
     "description": "A toolbox that contains every conceivable tool you'll ever need. Activate it to unpack it.",
-    "weight": "15 kg",
+    "weight": "147020 g",
     "volume": "15 L",
     "price": "2500 USD",
     "price_postapoc": "250 USD",
@@ -34,7 +34,7 @@
       "str_pl": "toolboxes"
     },
     "description": "A toolbox that contains every conceivable tool you'll ever need, combining the tool qualities of all of them so crafting and construction can draw on every one from this single box.",
-    "weight": "15 kg",
+    "weight": "147020 g",
     "volume": "15 L",
     "price": "2500 USD",
     "price_postapoc": "250 USD",
